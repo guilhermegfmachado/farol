@@ -32,7 +32,7 @@ sections:
   - label: "PLNM — enquadramento específico"
     items:
       - "As regras estão no artigo 12.º da Portaria 223-A/2018, na redação da Portaria 29/2025/1 (básico), e na Portaria 86/2025/1 (secundário). Há três níveis de proficiência: <strong>iniciação</strong> (A1, A2), <strong>intermédio</strong> (B1, B2) e <strong>avançado</strong> (C1), e ainda um <strong>nível zero</strong> para quem desconhece a língua e o alfabeto portugueses. O Despacho 2044/2022 foi revogado.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-9\">9</a></sup>"
-      - "Do nível zero ao B1, os alunos frequentam PLNM como equivalente a Português; em B2 e C1, frequentam Português. Nas restantes disciplinas, a classificação não deve penalizar a língua quando o objetivo é avaliar conhecimento de conteúdo.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-9\">9</a></sup>"
+      - "Do nível zero ao B1, os alunos frequentam PLNM como equivalente a Português; em B2 e C1, frequentam Português.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-9\">9</a></sup> Nas restantes disciplinas, é boa prática não penalizar a língua quando o objetivo é avaliar conhecimento de conteúdo."
       - "Para recém-chegados no nível zero ou na iniciação, a escola pode mobilizar medidas de suporte, sob proposta da EMAEI, adaptar a avaliação e integrar o aluno progressivamente no currículo, sempre com matrícula numa turma do seu ano.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-9\">9</a></sup>"
   - label: "O que guardar como referência rápida"
     items:
