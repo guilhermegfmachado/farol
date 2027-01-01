@@ -272,14 +272,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Minors' data are subject to reinforced protection (Art. 8 GDPR). Consent from parents/guardians is mandatory.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Minors' data are subject to reinforced protection (Art. 8 GDPR). Where an online service relies on consent, a parent or guardian must give it below the national age limit (13 to 16); the school must always have a legal basis.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Check where the tool stores data — European servers, non-European, anonymised or not.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Never enter full names, addresses, ID numbers, or clinical diagnoses into generative AI tools.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguish institutional use (the school signs a contract) from a teacher's personal use (individual responsibility).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emotion recognition is <strong>prohibited</strong> in education — every level, in person or online, whatever the students' age. The only exception is use for medical or safety reasons (Art. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Four school uses are classified <strong>high risk</strong>: admission, evaluating learning outcomes, deciding the level of education a student can access, and monitoring for prohibited behaviour during tests. The obligations apply from 2 December 2027 (Annex III, point 3): the original deadline, 2 August 2026, was postponed by the EU's Digital Omnibus package, adopted in June 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Four school uses are classified <strong>high risk</strong>: admission, evaluating learning outcomes, deciding the level of education a student can access, and monitoring for prohibited behaviour during tests. The obligations apply from 2 December 2027 (Annex III, point 3): the original deadline, 2 August 2026, was postponed by Regulation (EU) 2026/1744 (Digital Omnibus on AI).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparency: anyone interacting with an AI system must be told so, and AI-generated content must be identified as such (Art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "The school is the <em>deployer</em>: it must take measures to support the development of staff AI literacy (Art. 4) — without having to guarantee a specific level for each person — and, for high-risk tools, carry out a fundamental rights impact assessment (Art. 27) alongside the data protection impact assessment the GDPR requires (Art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -318,7 +318,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Framing — the problem of the mixed-needs classroom and why more of the same does not work.",
-        "<strong>10–25 min:</strong> Map of the profiles — presenting Farol's six cards, with real (anonymised) cases.",
+        "<strong>10–25 min:</strong> Map of the profiles — presenting Farol's seven cards, with real (anonymised) cases.",
         "<strong>25–45 min:</strong> Practical demonstration — three tools, three use cases, three distinct profiles.",
         "<strong>45–75 min:</strong> Pair work — each pair adapts an existing material for a specific profile.",
         "<strong>75–85 min:</strong> Quick share — each pair shows its product in 1 minute.",
@@ -339,9 +339,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "UN Convention on the Rights of Persons with Disabilities (UNCRPD, 2006), ratified by Ireland and all EU Member States; establishes inclusive education as a right under Article 24.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "EU Strategy for the Rights of Persons with Disabilities 2021–2030, commits Member States to accessible education, reasonable accommodation, and anti-discrimination measures.",
-        "Education for Persons with Special Educational Needs Act 2004 (EPSEN Act), Ireland's primary SEN legislation; establishes the right to an inclusive education and to an Individual Education Plan (IEP).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Education for Persons with Special Educational Needs Act 2004 (EPSEN Act), Ireland's primary SEN legislation: it provides for inclusive education and established the NCSE. The sections creating a statutory right to assessment and to an Individual Education Plan (IEP) have never been commenced.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "National Council for Special Education (NCSE), statutory body that allocates Special Education Teachers (SET) and Special Needs Assistants (SNA) to schools; publishes guidelines and policies.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Special Education Teacher (SET) hours are allocated on a profile-based model set out in the staffing circular issued for each school year — Circular 0011/2026 for 2026/27, not the original Circular 0014/2017. The school manages the hours flexibly; check the current year's circular, because the profile is recalculated.",
+        "Special Education Teacher (SET) hours are allocated on a profile-based model set out in a circular issued for each school year: for 2026/27, Circular 0011/2026 (primary) and 0012/2026 (post-primary), not the original Circulars 0013/2017 and 0014/2017. The school manages the hours flexibly; check the current year's circular, because the profile is recalculated.",
         "Review of the EPSEN Act, published June 2025 after one of the department's largest consultations, and the Implementation Plan published in 2026 setting out how its 51 recommendations will be delivered across 16 themes. The Act itself still stands: the plan changes practice and policy first, legislation later."
       ]},
       { items: [
@@ -353,24 +353,24 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Consult the Special Education Teacher (SET) when a student is not responding to whole-class strategies after a reasonable period.",
         "A Student Support Team (SST) meeting can be convened to review the student's profile and decide on targeted or intensive supports.",
-        "An Individual Education Plan (IEP) is developed collaboratively (teacher, SET, SENO, parents/guardians, and where appropriate the student) for students with complex needs.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "A Student Support Plan (in some schools still called an IEP) is developed collaboratively (teacher, SET, SENO, parents/guardians, and where appropriate the student) for students with complex needs.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Refer to an Educational Psychologist (NEPS) via the school's NEPS plan when a formal assessment is required to inform the level of support.",
         "For students with significant and complex needs, a Special Educational Needs Organiser (SENO) from the NCSE is the key external contact.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
         "There is no specific legislation for gifted education in Ireland; however, the EPSEN Act's provisions apply where giftedness co-occurs with a special educational need (twice-exceptional).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "The NCSE policy advice (2017) acknowledges that highly able students may need differentiated provision; schools are encouraged to use SET time flexibly to support extension and enrichment.",
+        "The NCCA's 2007 draft guidelines on exceptionally able students remain the main reference; a Department working group set up in 2023 has been reviewing them. Schools can plan extension and enrichment within ordinary differentiation.",
         "Teachers should document evidence of advanced ability and ensure challenge tasks are embedded in planning, not treated as extras.",
       ]},
       { items: [
-        "EAL (English as an Additional Language) learners are supported under the DES EAL/Intercultural guidelines and allocated EAL teaching hours based on proficiency level.",
+        "EAL (English as an Additional Language) learners are supported under the Department of Education and Youth's EAL and intercultural guidelines and allocated EAL teaching hours based on proficiency level.",
         "EAL teachers conduct an initial language assessment (using CEFR-aligned assessment materials) to determine the level of language support needed.",
         "Language support must be separated from SEN assessment: a student's language profile does not indicate a learning difficulty.",
         "Schools with significant EAL populations should have an Intercultural Education policy referencing the NCCA Intercultural Education framework.",
       ]},
       { items: [
         "Key contacts: Special Education Teacher (SET), Special Educational Needs Organiser (SENO/NCSE), NEPS Educational Psychologist, EAL Support Teacher.",
-        "Key documents to know: IEP (Individual Education Plan), Student Support File, School Inclusion Policy, EPSEN Act 2004.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Key documents to know: Student Support Plan / IEP, Student Support File, School Inclusion Policy, EPSEN Act 2004.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "First step when concerned about a student: document, discuss with SET, contact parents/guardians, in that order.",
         "Data protection: all student support data is subject to GDPR and the Data Protection Act 2018; do not share sensitive information outside the student support team without consent.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
@@ -378,7 +378,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     references: [
       "<em>UN Convention on the Rights of Persons with Disabilities</em> (UNCRPD, 2006), ratified by Ireland in 2018; Article 24 establishes inclusive education as a right. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
       "<em>Education Act 1998</em>; the general statutory framework for the education system, giving parents statutory rights and obliging schools to provide for a diversity of needs. <a href=\"https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
-      "<em>Education for Persons with Special Educational Needs Act 2004</em> (EPSEN Act); Ireland's primary SEN legislation, establishing the National Council for Special Education (NCSE) and the right to an inclusive education and an Individual Education Plan (IEP). <a href=\"https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
+      "<em>Education for Persons with Special Educational Needs Act 2004</em> (EPSEN Act); Ireland's primary SEN legislation, establishing the National Council for Special Education (NCSE) and providing for inclusive education; its sections on assessment and Individual Education Plans have not been commenced. <a href=\"https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
       "<em>Disability Act 2005</em> and the <em>Equal Status Acts 2000–2018</em>; place statutory obligations on public service providers and prohibit discrimination in the provision of educational services. <a href=\"https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
       "<em>Data Protection Act 2018</em>, which gives effect to the General Data Protection Regulation (GDPR) in Ireland; all student data is protected and must not be shared without consent. <a href=\"https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
     ] },
@@ -704,14 +704,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Los datos de menores están sujetos a una protección reforzada (Art. 8 RGPD). El consentimiento de los tutores legales es obligatorio.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Los datos de menores están sujetos a una protección reforzada (Art. 8 RGPD). Si un servicio en línea se basa en el consentimiento, por debajo de la edad fijada en cada país (13 a 16 años) deben darlo los tutores legales; el centro siempre necesita una base jurídica.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Comprobar dónde almacena los datos la herramienta: servidores europeos, no europeos, anonimizados o no.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Nunca introducir nombres completos, domicilios, números de identificación ni diagnósticos clínicos en herramientas de IA generativa.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguir el uso institucional (el centro firma un contrato) del uso personal del docente (responsabilidad individual).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "El reconocimiento de emociones está <strong>prohibido</strong> en el ámbito educativo — en todos los niveles, presencial o en línea, sea cual sea la edad del alumnado. La única excepción es el uso por razones médicas o de seguridad (art. 5, apdo. 1, letra f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Cuatro usos escolares se clasifican como <strong>alto riesgo</strong>: admisión, evaluación de resultados de aprendizaje, decisión sobre el nivel educativo al que accede el alumno y detección de comportamientos prohibidos durante los exámenes. Las obligaciones se aplican a partir del 2 de diciembre de 2027 (anexo III, punto 3): el plazo inicial, el 2 de agosto de 2026, fue aplazado por el paquete Digital Omnibus de la UE, adoptado en junio de 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Cuatro usos escolares se clasifican como <strong>alto riesgo</strong>: admisión, evaluación de resultados de aprendizaje, decisión sobre el nivel educativo al que accede el alumno y detección de comportamientos prohibidos durante los exámenes. Las obligaciones se aplican a partir del 2 de diciembre de 2027 (anexo III, punto 3): el plazo inicial, el 2 de agosto de 2026, fue aplazado por el Reglamento (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparencia: quien interactúa con un sistema de IA debe ser informado de ello, y los contenidos generados por IA deben identificarse como tales (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "El centro es el <em>responsable del despliegue</em>: debe adoptar medidas para apoyar el desarrollo de la alfabetización en IA del personal (art. 4) — sin tener que garantizar un nivel concreto a cada persona — y, para herramientas de alto riesgo, realizar una evaluación de impacto sobre los derechos fundamentales (art. 27), junto a la evaluación de impacto en protección de datos que exige el RGPD (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -722,7 +722,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "El objetivo es aumentar la autonomía del alumno, no sustituir el trabajo cognitivo que la desarrolla.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Distinguir la <strong>herramienta de acceso</strong> (text-to-speech para un alumno con dislexia) de la <strong>herramienta de sustitución</strong> (ChatGPT escribiendo la redacción).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Distinguir la <strong>herramienta de acceso</strong> (texto a voz para un alumno con dislexia) de la <strong>herramienta de sustitución</strong> (ChatGPT escribiendo la redacción).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Evaluar con regularidad: ¿el alumno está desarrollando competencia o está desarrollando dependencia de la herramienta?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -750,7 +750,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Encuadre — el problema del aula heterogénea y por qué más de lo mismo no funciona.",
-        "<strong>10–25 min:</strong> Mapa de perfiles — presentación de las seis tarjetas de Farol, con casos reales (anonimizados).",
+        "<strong>10–25 min:</strong> Mapa de perfiles — presentación de las siete tarjetas de Farol, con casos reales (anonimizados).",
         "<strong>25–45 min:</strong> Demostración práctica — tres herramientas, tres casos de uso, tres perfiles distintos.",
         "<strong>45–75 min:</strong> Trabajo en parejas — cada pareja adapta un material existente a un perfil específico.",
         "<strong>75–85 min:</strong> Puesta en común rápida — cada pareja muestra su producto en 1 minuto.",
@@ -771,10 +771,10 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Convención de la ONU sobre los Derechos de las Personas con Discapacidad (CDPD, 2006), ratificada por España; el artículo 24 establece la educación inclusiva como derecho.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ley Orgánica 3/2020, de 29 de diciembre (LOMLOE), marco normativo vigente del sistema educativo español; incorpora el enfoque DUA (Diseño Universal para el Aprendizaje) y refuerza la equidad e inclusión.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Real Decreto 984/2021, regula la evaluación y promoción del alumnado; establece que las medidas de respuesta educativa se recogen en un plan específico personalizado para el alumnado con necesidades específicas de apoyo educativo (ACNEAE).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Real Decreto 126/2014 y decretos autonómicos de desarrollo curricular, la educación es competencia compartida; cada comunidad autónoma regula los procedimientos de identificación y atención al ACNEAE.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
-        "Resolución de la Secretaría de Estado de Educación sobre orientación educativa, establece los equipos de orientación educativa (EOE) en primaria y los departamentos de orientación en secundaria como referentes del proceso de evaluación psicopedagógica.",
-        "La LOMLOE, en su disposición adicional cuarta, compromete al Gobierno a un plan a diez años para que los centros ordinarios puedan atender al alumnado con discapacidad, y para que los centros de educación especial pasen a ser centros de referencia y apoyo de la red ordinaria."
+        "La evaluación y la promoción se rigen hoy por los Reales Decretos 157/2022 (Primaria), 217/2022 (ESO) y 243/2022 (Bachillerato), que derogaron el RD 984/2021; el «plan específico personalizado» es el que acompaña a quien permanece un año más en el mismo curso.<sup class=\"cite\"><a href=\"#ref-3\">3</a>,<a href=\"#ref-4\">4</a></sup>",
+        "Esos mismos reales decretos fijan las enseñanzas mínimas y los decretos autonómicos las desarrollan: la educación es competencia compartida, y cada comunidad autónoma regula los procedimientos de identificación y atención al ACNEAE.<sup class=\"cite\"><a href=\"#ref-3\">3</a>,<a href=\"#ref-4\">4</a></sup>",
+        "Real Decreto 1052/2026, en vigor desde el 2 de enero de 2027: revisa las ratios máximas y prevé que el alumnado con necesidades educativas especiales en aulas ordinarias compute, con carácter general, como dos plazas. La orientación educativa la organiza cada comunidad autónoma.",
+        "La LOMLOE, en su disposición adicional cuarta, compromete al Gobierno a un plan a diez años para que los centros ordinarios puedan atender al alumnado con discapacidad, y para que los centros de educación especial, además de escolarizar a quien necesita atención muy especializada, sean centros de referencia y apoyo de la red ordinaria."
       ]},
       { items: [
         "Aplicar el Diseño Universal para el Aprendizaje (DUA): ofrecer múltiples formas de representación, acción, expresión e implicación para todo el alumnado.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
@@ -786,7 +786,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Consultar con el orientador/a educativo/a cuando un alumno/a no responde a las estrategias de aula tras un período razonable.",
         "La Comisión de Coordinación Pedagógica (CCP) o el equipo docente puede solicitar una evaluación psicopedagógica al departamento de orientación.",
         "El Dictamen de Escolarización es el documento técnico que determina las necesidades del alumno y las medidas ordinarias, específicas o extraordinarias de respuesta educativa.",
-        "El plan específico personalizado, equivalente al plan individualizado, es elaborado conjuntamente por el equipo docente, el orientador/a y las familias.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "La adaptación curricular o el plan de actuación individualizado (el nombre varía según la comunidad autónoma) lo elabora el equipo docente con el asesoramiento del orientador/a y la participación de la familia.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Para necesidades complejas o cambio de modalidad de escolarización, interviene la inspección educativa y, en su caso, la administración autonómica.",
       ]},
       { items: [
@@ -802,7 +802,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Figuras clave: orientador/a educativo/a, tutor/a, jefe/a de estudios, equipo de orientación educativa (EOE) de zona.",
-        "Documentos clave: informe psicopedagógico, Dictamen de Escolarización, plan específico personalizado, actas del equipo docente.",
+        "Documentos clave: informe psicopedagógico, Dictamen de Escolarización, adaptación curricular o plan individualizado, actas del equipo docente.",
         "Primer paso ante una preocupación por un alumno/a: registrar, hablar con el orientador/a, contactar con las familias, en ese orden.",
         "Protección de datos: todos los datos del alumnado están sujetos al RGPD y a la Ley Orgánica 3/2018 (LOPDGDD); no compartir información sensible fuera del equipo sin consentimiento.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
@@ -810,8 +810,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     references: [
       "<em>Convención sobre los Derechos de las Personas con Discapacidad</em> (ONU, 2006), ratificada por España (BOE de 21 de abril de 2008); su artículo 24 reconoce el derecho a la educación inclusiva. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
       "<em>Ley Orgánica 3/2020, de 29 de diciembre, por la que se modifica la Ley Orgánica 2/2006, de 3 de mayo, de Educación</em> (LOMLOE); marco vigente del sistema educativo, incorpora el Diseño Universal para el Aprendizaje y refuerza la equidad e inclusión, reconociendo al alumnado con altas capacidades como ACNEAE. <a href=\"https://www.boe.es/eli/es/lo/2020/12/29/3/con\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
-      "<em>Real Decreto 984/2021, de 16 de noviembre</em>, por el que se regulan la evaluación y la promoción en la educación primaria, así como la evaluación, la promoción y la titulación en la ESO, el bachillerato y la formación profesional. <a href=\"https://www.boe.es/eli/es/rd/2021/11/16/984/con\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
-      "<em>Real Decreto 126/2014, de 28 de febrero</em>, por el que se establece el currículo básico de la Educación Primaria, desarrollado por los decretos autonómicos; la educación es competencia compartida con las comunidades autónomas. <a href=\"https://www.boe.es/eli/es/rd/2014/02/28/126/con\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
+      "<em>Real Decreto 217/2022, de 29 de marzo</em>, por el que se establece la ordenación y las enseñanzas mínimas de la Educación Secundaria Obligatoria; para el Bachillerato rige el Real Decreto 243/2022, de 5 de abril. <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2022-4975\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
+      "<em>Real Decreto 157/2022, de 1 de marzo</em>, por el que se establecen la ordenación y las enseñanzas mínimas de la Educación Primaria, desarrollado por los decretos autonómicos; la educación es competencia compartida con las comunidades autónomas. <a href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2022-3296\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
       "<em>Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales</em> (LOPDGDD), en aplicación del Reglamento General de Protección de Datos (RGPD). <a href=\"https://www.boe.es/eli/es/lo/2018/12/05/3/con\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
     ] },
     diferenciacao: { sections: [
@@ -1136,14 +1136,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Les données des mineurs font l'objet d'une protection renforcée (art. 8 RGPD). Le consentement des responsables légaux est obligatoire.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Les données des mineurs font l'objet d'une protection renforcée (art. 8 RGPD). Si un service en ligne repose sur le consentement, celui des responsables légaux est requis en dessous de l'âge fixé par chaque pays (13 à 16 ans) ; l'établissement doit toujours disposer d'une base légale.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Vérifier où l'outil stocke les données : serveurs européens, non européens, anonymisés ou non.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ne jamais saisir de noms complets, d'adresses, de numéros d'identification ni de diagnostics cliniques dans des outils d'IA générative.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguer l'usage institutionnel (l'établissement signe un contrat) de l'usage personnel de l'enseignant (responsabilité individuelle).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "La reconnaissance des émotions est <strong>interdite</strong> en milieu éducatif — à tous les niveaux, en présentiel ou en ligne, quel que soit l'âge des élèves. La seule exception est l'usage pour des raisons médicales ou de sécurité (art. 5, § 1, point f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Quatre usages scolaires sont classés à <strong>haut risque</strong> : admission, évaluation des acquis d'apprentissage, décision sur le niveau d'enseignement auquel l'élève accède, et détection de comportements interdits pendant les examens. Les obligations s'appliquent à partir du 2 décembre 2027 (annexe III, point 3) : le délai initial, le 2 août 2026, a été reporté par le paquet Digital Omnibus de l'UE, adopté en juin 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Quatre usages scolaires sont classés à <strong>haut risque</strong> : admission, évaluation des acquis d'apprentissage, décision sur le niveau d'enseignement auquel l'élève accède, et détection de comportements interdits pendant les examens. Les obligations s'appliquent à partir du 2 décembre 2027 (annexe III, point 3) : le délai initial, le 2 août 2026, a été reporté par le règlement (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparence : toute personne qui interagit avec un système d'IA doit en être informée, et les contenus générés par IA doivent être identifiés comme tels (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "L'établissement est le <em>déployeur</em> : il doit prendre des mesures pour soutenir le développement de la maîtrise de l'IA de son personnel (art. 4) — sans avoir à garantir un niveau précis à chaque personne — et, pour les outils à haut risque, réaliser une analyse d'impact sur les droits fondamentaux (art. 27), en plus de l'analyse d'impact relative à la protection des données exigée par le RGPD (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -1154,7 +1154,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "L'objectif est d'accroître l'autonomie de l'élève, et non de remplacer le travail cognitif qui la développe.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Distinguer l'<strong>outil d'accès</strong> (text-to-speech pour un élève dyslexique) de l'<strong>outil de substitution</strong> (ChatGPT qui rédige la dissertation).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Distinguer l'<strong>outil d'accès</strong> (synthèse vocale pour un élève dyslexique) de l'<strong>outil de substitution</strong> (ChatGPT qui rédige la dissertation).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Évaluer régulièrement : l'élève développe-t-il une compétence ou développe-t-il une dépendance à l'outil ?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -1182,7 +1182,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Cadrage — le problème de la classe hétérogène et pourquoi « plus de la même chose » ne fonctionne pas.",
-        "<strong>10–25 min:</strong> Cartographie des profils — présentation des six cartes de Farol, avec des cas réels (anonymisés).",
+        "<strong>10–25 min:</strong> Cartographie des profils — présentation des sept cartes de Farol, avec des cas réels (anonymisés).",
         "<strong>25–45 min:</strong> Démonstration pratique — trois outils, trois cas d’usage, trois profils distincts.",
         "<strong>45–75 min:</strong> Travail en binômes — chaque binôme adapte un support existant à un profil précis.",
         "<strong>75–85 min:</strong> Partage rapide — chaque binôme présente son produit en 1 minute.",
@@ -1205,7 +1205,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Loi du 11 février 2005 pour l'égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées, texte fondateur de la scolarisation inclusive en France ; crée le droit à la scolarisation en milieu ordinaire et institue la MDPH (Maison Départementale des Personnes Handicapées).<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Loi du 8 juillet 2013 d'orientation et de programmation pour la refondation de l'École de la République, renforce l'école inclusive et la lutte contre les inégalités ; crée l'ESPE (devenu INSPE).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Loi du 26 juillet 2019 pour une école de la confiance, inscrit l'école inclusive dans le code de l'éducation ; généralise les ULIS (Unités Localisées pour l'Inclusion Scolaire) et les PIAL (Pôles Inclusifs d'Accompagnement Localisé) pour la gestion des AESH.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
-        "Circulaire du 3 mai 2017 relative à l'instruction obligatoire, rappelle que tout enfant a droit à l'instruction, y compris les EANA (élèves allophones nouvellement arrivés).",
+        "Circulaire n° 2012-141 du 2 octobre 2012 relative à la scolarité des élèves allophones nouvellement arrivés (EANA) : leur scolarisation relève du droit commun et de l'obligation scolaire.",
         "Les pôles d'appui à la scolarité (PAS) remplacent progressivement les PIAL : l'appui arrive dans l'école sans attendre une notification MDPH. L'Assemblée nationale a rejeté leur généralisation le 11 mai 2026, mais les rectorats poursuivent le déploiement ; la couverture varie donc d'un département à l'autre, vérifier ce qui existe dans le sien."
       ]},
       { items: [
@@ -1222,7 +1222,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "L'équipe éducative se réunit pour faire le point sur la situation d'un élève et décider d'une orientation vers le Psy-EN, la MDPH ou un autre dispositif.",
       ]},
       { items: [
-        "Il n'existe pas en France de statut légal spécifique pour les élèves à haut potentiel intellectuel (HPI) ; cependant, la circulaire du 1er août 2019 encourage leur identification et leur accompagnement adapté.",
+        "Il n'existe pas en France de statut légal spécifique pour les élèves à haut potentiel intellectuel (HPI) ; cependant, la circulaire n° 2007-158 du 17 octobre 2007 et le vademecum ministériel de 2019 encouragent leur identification et leur accompagnement adapté.",
         "Les élèves HPI peuvent bénéficier d'un PAP ou d'un PPS si le haut potentiel est associé à un trouble ou à une difficulté scolaire significative (profil dys-HPI, 2e).",
         "Les équipes pédagogiques sont encouragées à proposer des activités d'enrichissement, des groupes de niveau disciplinaires et, si nécessaire, un saut de classe (accélération) après avis du conseil de classe et du Psy-EN.",
       ]},
@@ -1568,14 +1568,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "I dati dei minori sono soggetti a una protezione rafforzata (art. 8 GDPR). Il consenso di chi esercita la responsabilità genitoriale è obbligatorio.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "I dati dei minori sono soggetti a una protezione rafforzata (art. 8 GDPR). Se un servizio online si basa sul consenso, sotto l'età fissata da ciascun Paese (13-16 anni) serve quello di chi esercita la responsabilità genitoriale; la scuola deve sempre avere una base giuridica.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Verificare dove lo strumento archivia i dati: server europei, non europei, anonimizzati o meno.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Non inserire mai nomi completi, indirizzi, numeri identificativi o diagnosi cliniche negli strumenti di IA generativa.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguere l'uso istituzionale (la scuola firma un contratto) dall'uso personale del docente (responsabilità individuale).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Il riconoscimento delle emozioni è <strong>vietato</strong> in ambito scolastico — a ogni livello, in presenza o online, qualunque sia l'età degli studenti. L'unica eccezione è l'uso per motivi medici o di sicurezza (art. 5, par. 1, lett. f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Quattro usi scolastici sono classificati ad <strong>alto rischio</strong>: ammissione, valutazione dei risultati di apprendimento, decisione sul livello di istruzione a cui lo studente accede e rilevamento di comportamenti vietati durante le prove. Gli obblighi si applicano dal 2 dicembre 2027 (allegato III, punto 3): il termine iniziale, il 2 agosto 2026, è stato rinviato dal pacchetto Digital Omnibus dell'UE, adottato a giugno 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Quattro usi scolastici sono classificati ad <strong>alto rischio</strong>: ammissione, valutazione dei risultati di apprendimento, decisione sul livello di istruzione a cui lo studente accede e rilevamento di comportamenti vietati durante le prove. Gli obblighi si applicano dal 2 dicembre 2027 (allegato III, punto 3): il termine iniziale, il 2 agosto 2026, è stato rinviato dal Regolamento (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Trasparenza: chi interagisce con un sistema di IA deve esserne informato, e i contenuti generati dall'IA devono essere identificati come tali (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "La scuola è il <em>deployer</em>: deve adottare misure per sostenere lo sviluppo dell'alfabetizzazione sull'IA del personale (art. 4) — senza dover garantire un livello specifico a ciascuna persona — e, per gli strumenti ad alto rischio, svolgere una valutazione d'impatto sui diritti fondamentali (art. 27), oltre alla valutazione d'impatto sulla protezione dei dati richiesta dal GDPR (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -1586,7 +1586,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "L'obiettivo è aumentare l'autonomia dell'alunno, non sostituire il lavoro cognitivo che la sviluppa.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Distinguere lo <strong>strumento di accesso</strong> (text-to-speech per un alunno con dislessia) dallo <strong>strumento di sostituzione</strong> (ChatGPT che scrive il tema).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Distinguere lo <strong>strumento di accesso</strong> (sintesi vocale per un alunno con dislessia) dallo <strong>strumento di sostituzione</strong> (ChatGPT che scrive il tema).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Valutare regolarmente: l'alunno sta sviluppando una competenza o sta sviluppando una dipendenza dallo strumento?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -1614,7 +1614,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Inquadramento — il problema della classe eterogenea e perché «più della stessa cosa» non funziona.",
-        "<strong>10–25 min:</strong> Mappa dei profili — presentazione delle sei schede di Farol, con casi reali (anonimizzati).",
+        "<strong>10–25 min:</strong> Mappa dei profili — presentazione delle sette schede di Farol, con casi reali (anonimizzati).",
         "<strong>25–45 min:</strong> Dimostrazione pratica — tre strumenti, tre casi d’uso, tre profili diversi.",
         "<strong>45–75 min:</strong> Lavoro in coppia — ogni coppia adatta un materiale esistente a un profilo specifico.",
         "<strong>75–85 min:</strong> Condivisione rapida — ogni coppia mostra il proprio prodotto in 1 minuto.",
@@ -1638,7 +1638,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Legge 170/2010 (Nuove norme in materia di disturbi specifici di apprendimento in ambito scolastico), riconosce ufficialmente dislessia, disgrafia, disortografia e discalculia (DSA); obbliga le scuole a predisporre il Piano Didattico Personalizzato (PDP) per questi alunni.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "D.Lgs. 66/2017 e successive modifiche (D.Lgs. 96/2019), riformano l'inclusione scolastica degli alunni con disabilità; introducono il Profilo di Funzionamento (in sostituzione della diagnosi funzionale) e ridefiniscono il PEI secondo un approccio bio-psico-sociale (ICF).<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Direttiva MIUR del 27 dicembre 2012 e Circolare 8/2013, ampliano le tutele ai Bisogni Educativi Speciali (BES), includendo difficoltà socio-economiche, linguistiche e culturali; ogni scuola elabora un Piano Annuale per l'Inclusione (PAI, oggi Piano per l’Inclusione).<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Il modello nazionale di PEI è fissato per decreto interministeriale: il DI 182/2020, annullato dal Consiglio di Stato, è stato sostituito dal DI 153/2023, che resta il riferimento per la compilazione del PEI su base ICF."
+        "Il modello nazionale di PEI è fissato dal DI 182/2020, confermato dal Consiglio di Stato nel 2022 e corretto dal DI 153/2023. Il DL 170/2026, convertito dalla Legge 219/2026, ha cambiato i tempi: PEI definitivo entro giugno per chi è già seguito nella stessa scuola, entro il 15 ottobre per nuove iscrizioni o certificazioni."
       ]},
       { items: [
         "Applicare i principi della Progettazione Universale per l'Apprendimento (UDL): offrire molteplici modalità di rappresentazione, azione ed espressione per tutti gli alunni.",
@@ -1649,13 +1649,13 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Consultare il referente BES o il coordinatore del GLI (Gruppo di Lavoro per l'Inclusione) quando un alunno non risponde alle strategie di classe dopo un periodo ragionevole.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
         "Il Consiglio di Classe può elaborare un PDP per alunni con DSA (su segnalazione della famiglia con diagnosi di uno specialista) o per altri BES (con delibera motivata anche in assenza di diagnosi).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Per gli alunni con disabilità certificata (Legge 104), la certificazione è rilasciata dall'unità di valutazione multidisciplinare dell'ASL; il PEI è redatto collegialmente da insegnanti, insegnante di sostegno, famiglia e figure sanitarie.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Il GLO (Gruppo di Lavoro Operativo per l'inclusione) si riunisce almeno una volta l'anno per verificare e aggiornare il PEI; la partecipazione delle famiglie è prevista per legge.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Per gli alunni con disabilità, dal 1° gennaio 2027 l'accertamento (valutazione di base, D.Lgs. 62/2024) spetta all'INPS in tutta Italia e parte dal certificato medico introduttivo; l'unità di valutazione multidisciplinare dell'ASL redige il Profilo di Funzionamento e il GLO, con la famiglia, elabora il PEI.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Il GLO (Gruppo di Lavoro Operativo per l'inclusione) si riunisce di norma almeno tre volte l'anno: per approvare il PEI, per una verifica intermedia e per la verifica finale entro il 30 giugno; i genitori ne fanno parte.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Per situazioni complesse o per il passaggio di grado, è possibile richiedere la consulenza del CTS (Centro Territoriale di Supporto) o dello sportello di consulenza dell'USR (Ufficio Scolastico Regionale).",
       ]},
       { items: [
         "Non esiste in Italia una legge specifica per gli alunni plusdotati o ad alto potenziale; tuttavia, la Direttiva BES del 2012 consente di attivare un PDP per questi alunni se si riscontrano difficoltà scolastiche significative.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Il MIUR ha avviato progetti pilota per l'identificazione e il supporto degli alunni con alto potenziale cognitivo (APC); alcune regioni hanno linee guida specifiche.",
+        "Il Ministero (oggi MIM) ha avviato progetti pilota per l'identificazione e il supporto degli alunni con alto potenziale cognitivo (APC); alcune regioni hanno linee guida specifiche.",
         "I docenti sono incoraggiati a documentare le evidenze di capacità avanzate e a proporre attività di arricchimento e approfondimento; l'anticipo scolastico è possibile su richiesta motivata delle famiglie.",
       ]},
       { items: [
@@ -2001,14 +2001,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Daten Minderjähriger unterliegen einem verstärkten Schutz (Art. 8 DSGVO). Die Einwilligung der Erziehungsberechtigten ist verpflichtend.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Daten Minderjähriger unterliegen einem verstärkten Schutz (Art. 8 DSGVO). Beruht ein Online-Dienst auf Einwilligung, müssen unterhalb der nationalen Altersgrenze (13 bis 16 Jahre) die Erziehungsberechtigten zustimmen; die Schule braucht immer eine Rechtsgrundlage.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Prüfen Sie, wo das Werkzeug die Daten speichert – auf europäischen oder außereuropäischen Servern, anonymisiert oder nicht.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Geben Sie niemals vollständige Namen, Adressen, Identifikationsnummern oder klinische Diagnosen in generative KI-Werkzeuge ein.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Unterscheiden Sie zwischen institutioneller Nutzung (die Schule schließt einen Vertrag ab) und privater Nutzung durch die Lehrkraft (individuelle Verantwortung).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emotionserkennung ist im Bildungsbereich <strong>verboten</strong> — auf allen Stufen, in Präsenz oder online, unabhängig vom Alter der Schülerinnen und Schüler. Die einzige Ausnahme ist die Nutzung aus medizinischen oder Sicherheitsgründen (Art. 5 Abs. 1 Buchst. f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Vier schulische Anwendungen gelten als <strong>Hochrisiko</strong>: Zulassung, Bewertung von Lernergebnissen, Entscheidung über das Bildungsniveau, zu dem eine Person Zugang erhält, und Überwachung unzulässigen Verhaltens während Prüfungen. Die Pflichten gelten ab dem 2. Dezember 2027 (Anhang III Nummer 3): Die ursprüngliche Frist, der 2. August 2026, wurde durch das Digital-Omnibus-Paket der EU verschoben, das im Juni 2026 verabschiedet wurde.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Vier schulische Anwendungen gelten als <strong>Hochrisiko</strong>: Zulassung, Bewertung von Lernergebnissen, Entscheidung über das Bildungsniveau, zu dem eine Person Zugang erhält, und Überwachung unzulässigen Verhaltens während Prüfungen. Die Pflichten gelten ab dem 2. Dezember 2027 (Anhang III Nummer 3): Die ursprüngliche Frist, der 2. August 2026, wurde durch die Verordnung (EU) 2026/1744 (Digital Omnibus) verschoben.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparenz: Wer mit einem KI-System interagiert, muss darüber informiert werden, und KI-generierte Inhalte müssen als solche gekennzeichnet sein (Art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Die Schule ist der <em>Betreiber</em>: Sie muss Maßnahmen ergreifen, um die Entwicklung der KI-Kompetenz des Personals zu fördern (Art. 4) — ohne jeder Person ein bestimmtes Niveau garantieren zu müssen — und für Hochrisiko-Werkzeuge eine Grundrechte-Folgenabschätzung durchführen (Art. 27), zusätzlich zur Datenschutz-Folgenabschätzung nach DSGVO (Art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -2019,7 +2019,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Das Ziel ist es, die Autonomie der Schülerin oder des Schülers zu stärken, nicht die kognitive Arbeit zu ersetzen, die diese Autonomie entwickelt.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Unterscheiden Sie zwischen einem <strong>Zugangswerkzeug</strong> (Text-to-Speech für eine Schülerin oder einen Schüler mit Legasthenie) und einem <strong>Ersatzwerkzeug</strong> (ChatGPT, das den Aufsatz schreibt).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Unterscheiden Sie zwischen einem <strong>Zugangswerkzeug</strong> (Vorlesefunktion für eine Schülerin oder einen Schüler mit Legasthenie) und einem <strong>Ersatzwerkzeug</strong> (ChatGPT, das den Aufsatz schreibt).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Bewerten Sie regelmäßig: Entwickelt die Schülerin oder der Schüler Kompetenz oder eine Abhängigkeit vom Werkzeug?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -2047,7 +2047,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 Min.:</strong> Einstieg – das Problem der heterogenen Lerngruppe und warum „mehr vom Gleichen“ nicht funktioniert.",
-        "<strong>10–25 Min.:</strong> Profilkarte – Vorstellung der sechs Farol-Karten anhand realer (anonymisierter) Fälle.",
+        "<strong>10–25 Min.:</strong> Profilkarte – Vorstellung der sieben Farol-Karten anhand realer (anonymisierter) Fälle.",
         "<strong>25–45 Min.:</strong> Praktische Demonstration – drei Werkzeuge, drei Anwendungsfälle, drei unterschiedliche Profile.",
         "<strong>45–75 Min.:</strong> Partnerarbeit – jedes Paar passt ein vorhandenes Material an ein bestimmtes Profil an.",
         "<strong>75–85 Min.:</strong> Kurzer Austausch – jedes Paar stellt sein Ergebnis in einer Minute vor.",
@@ -2066,18 +2066,18 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ]},
     legislacao: { sections: [
       { items: [
-        "Kerngesetze: UN-BRK (UN-Behindertenrechtskonvention, ratifiziert 2009), KMK-Empfehlungen zur inklusiven Bildung (2011/2020), jedes Bundesland hat ein eigenes Schulgesetz (z. B. SchulG NRW §20, BayEUG Art. 41).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Kerngesetze: UN-BRK (UN-Behindertenrechtskonvention, ratifiziert 2009), KMK-Empfehlungen zur inklusiven Bildung (2011), jedes Bundesland hat ein eigenes Schulgesetz (z. B. SchulG NRW §20, BayEUG Art. 41).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
         "Die Schulgesetze der Länder regeln die konkrete Umsetzung inklusiver Bildung, der Handlungsspielraum variiert je nach Bundesland.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Inklusive Bildung ist ein Rechtsanspruch, der sich aus der UN-BRK ergibt; die Ausgestaltung liegt bei den Bundesländern.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Die Kultusministerkonferenz heißt nach ihrer Reform Bildungsministerkonferenz. Die Empfehlungen von 2011 bleiben der Rahmen; ergänzend gelten neuere Empfehlungen zu einzelnen Förderschwerpunkten, unter anderem zur emotionalen und sozialen Entwicklung und zum Förderschwerpunkt Lernen."
+        "Die Kultusministerkonferenz (KMK) besteht als Dach fort; für Schulfragen ist darin seit Oktober 2024 die Bildungsministerkonferenz zuständig. Die Empfehlungen von 2011 bleiben der Rahmen; ergänzend gelten neuere Empfehlungen zu den Schwerpunkten Lernen (2019), geistige Entwicklung (2021) sowie emotionale und soziale Entwicklung (2024)."
       ]},
       { items: [
-        "Nachteilsausgleich: zeitliche, räumliche oder materielle Kompensationsmaßnahmen, die alle Lehrkräfte ohne formale Diagnose anwenden können.",
+        "Individuelle Unterstützung im Unterricht (mehr Übungszeit, andere Materialien, ruhiger Platz) ist ohne Diagnose möglich. Ein förmlicher Nachteilsausgleich bei Leistungsnachweisen wird dagegen in der Regel beantragt und von der Schulleitung entschieden; Nachweise und Verfahren regelt das Land.",
         "Differenzierter Unterricht und Lehrplan-Flexibilität sind Bestandteil des regulären Unterrichts.",
         "Förderplan: kann auf Grundlage pädagogischer Beobachtung ohne AO-SF-Verfahren erstellt werden.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
-        "Feststellung des sonderpädagogischen Förderbedarfs im AO-SF-Verfahren (z. B. in NRW) (Ausbildungsordnung sonderpädagogische Förderung), durchgeführt vom schulpsychologischen Dienst oder der Sonderpädagogin/dem Sonderpädagogen.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Den Bedarf an sonderpädagogischer Unterstützung stellt die Schulaufsicht fest, in NRW im AO-SF-Verfahren, auf Grundlage der Einschätzung von Lehrkräften der allgemeinen Schule und der sonderpädagogischen Förderung; in anderen Ländern gelten eigene Verfahren.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Förderplan als Grundlage individueller sonderpädagogischer Unterstützung.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Möglichkeit der Beschulung in der Regelschule mit sonderpädagogischer Unterstützung oder in der Förderschule, Eltern haben ein Wunsch- und Wahlrecht.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Der schulpsychologische Dienst (Schulpsychologin/Schulpsychologe) begleitet den Prozess und berät Eltern und Lehrkräfte.",
@@ -2096,17 +2096,17 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "UN-BRK (ratifiziert 2009)<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "KMK-Empfehlungen zur inklusiven Bildung 2011 und 2020<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "KMK-Empfehlungen zur inklusiven Bildung 2011, ergänzt 2019, 2021 und 2024<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Schulgesetze der Länder (§§ zu Inklusion, z. B. SchulG NRW §20, BayEUG Art. 41)<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "AO-SF (Ausbildungsordnung sonderpädagogische Förderung)<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "AO-SF (Ausbildungsordnung sonderpädagogische Förderung, NRW)<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Förderplan, schulpsychologischer Dienst; Datenschutz nach DSGVO und BDSG<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
     ],
     references: [
       "<em>Übereinkommen über die Rechte von Menschen mit Behinderungen</em> (UN-Behindertenrechtskonvention, UN-BRK, 2006), von Deutschland ratifiziert am 24. Februar 2009, in Kraft getreten am 26. März 2009 (BGBl. 2008 II S. 1419); Artikel 24 verbürgt das Recht auf inklusive Bildung. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Quelle öffnen\">↗</a>",
-      "<em>Empfehlungen der Kultusministerkonferenz (KMK) zur inklusiven Bildung von Kindern und Jugendlichen mit Behinderungen in Schulen</em> (Beschluss vom 20. Oktober 2011) sowie die nachfolgenden KMK-Empfehlungen (2020); konkretisieren die Umsetzung der UN-BRK im Schulwesen.",
+      "<em>Empfehlungen der Kultusministerkonferenz (KMK) zur inklusiven Bildung von Kindern und Jugendlichen mit Behinderungen in Schulen</em> (Beschluss vom 20. Oktober 2011) sowie die nachfolgenden KMK-Empfehlungen zu einzelnen Förderschwerpunkten (2019, 2021, 2024); konkretisieren die Umsetzung der UN-BRK im Schulwesen.",
       "<em>Schulgesetze der Länder</em>, die die schulische Inklusion eigenständig regeln, u. a. das <em>Schulgesetz für das Land Nordrhein-Westfalen (SchulG NRW)</em>, § 20 (Förderorte), und das <em>Bayerische Gesetz über das Erziehungs- und Unterrichtswesen (BayEUG)</em>, Art. 41; Bildung ist Ländersache.",
-      "<em>Verordnung über die sonderpädagogische Förderung, den Hausunterricht und die Schule für Kranke (AO-SF)</em> in der jeweiligen Landesfassung (z. B. NRW); regelt das Verfahren zur Feststellung des sonderpädagogischen Unterstützungsbedarfs.",
+      "<em>Verordnung über die sonderpädagogische Förderung, den Hausunterricht und die Schule für Kranke (AO-SF)</em> des Landes Nordrhein-Westfalen (andere Länder haben eigene Verordnungen); regelt das Verfahren zur Feststellung des sonderpädagogischen Unterstützungsbedarfs.",
       "<em>Datenschutz-Grundverordnung</em> (DSGVO, Verordnung (EU) 2016/679) und <em>Bundesdatenschutzgesetz</em> (BDSG vom 30. Juni 2017, in Kraft seit 25. Mai 2018) sowie die Landesdatenschutzgesetze; maßgeblich für den Umgang mit Schülerdaten. <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Quelle öffnen\">↗</a>",
     ] },
     diferenciacao: { sections: [
@@ -2211,13 +2211,13 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Kan hyperfocussen op wat hem of haar interesseert, waardoor de (verkeerde) indruk ontstaat dat hij of zij „het kan als hij of zij wil”; in werkelijkheid wisselt de prestatie met interesse en beloning.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
-        "<strong>Het is geen</strong> slechte manieren, luiheid of karakterfout: deze misvattingen stigmatiseren en vertragen de ondersteuning.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Het gaat niet om</strong> slechte manieren, luiheid of een karakterfout: deze misvattingen stigmatiseren en vertragen de ondersteuning.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>Het is niet</strong> altijd zichtbare hyperactiviteit — er bestaat een overwegend onoplettende verschijningsvorm, die vaker bij meisjes voorkomt en vaak ondergediagnosticeerd is.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-5\">5</a></sup>",
         "<strong>Het wordt niet opgelost</strong> met „meer je best doen”: de moeilijkheid ligt in de neurologische zelfregulatie, niet in de wil.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
         "Instructies opdelen: één voor één, schriftelijk op het bord, met een vastgestelde tijd — dit vermindert de belasting van het werkgeheugen.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Legitieme beweging toestaan (materialen uitdelen, het bord uitvegen, boodschappen doen).",
+        "Legitieme beweging toestaan (materialen uitdelen, het bord uitvegen, een boodschap overbrengen).",
         "Concurrerende prikkels verminderen (een plaats ver van het raam, van de deur, van de luidruchtigste groep).",
         "Onmiddellijke en frequente positieve bekrachtiging: bij ADHD is de beloningsgevoeligheid veranderd (afkeer van uitstel), waardoor onmiddellijke beloningen beter werken dan uitgestelde.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
@@ -2430,14 +2430,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Gegevens van minderjarigen zijn onderworpen aan verhoogde bescherming (art. 8 AVG). Toestemming van de wettelijke vertegenwoordigers is verplicht.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Gegevens van minderjarigen zijn onderworpen aan verhoogde bescherming (art. 8 AVG). Als een onlinedienst op toestemming berust, moeten onder de nationale leeftijdsgrens (13 tot 16 jaar) de wettelijke vertegenwoordigers die geven; de school heeft altijd een rechtsgrond nodig.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Controleer waar het hulpmiddel gegevens opslaat – op Europese of niet-Europese servers, geanonimiseerd of niet.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Voer nooit volledige namen, adressen, identificatienummers of klinische diagnoses in generatieve AI-hulpmiddelen in.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Maak onderscheid tussen institutioneel gebruik (de school sluit een contract af) en persoonlijk gebruik door de docent (individuele verantwoordelijkheid).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emotieherkenning is <strong>verboden</strong> in het onderwijs — op elk niveau, fysiek of online, ongeacht de leeftijd van de leerlingen. De enige uitzondering is gebruik om medische of veiligheidsredenen (art. 5, lid 1, punt f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Vier schoolse toepassingen gelden als <strong>hoog risico</strong>: toelating, beoordeling van leerresultaten, bepalen van het onderwijsniveau waartoe een leerling toegang krijgt, en het monitoren van verboden gedrag tijdens toetsen. De verplichtingen gelden vanaf 2 december 2027 (bijlage III, punt 3): de oorspronkelijke termijn, 2 augustus 2026, is uitgesteld door het Digital Omnibus-pakket van de EU, dat in juni 2026 is aangenomen.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Vier schoolse toepassingen gelden als <strong>hoog risico</strong>: toelating, beoordeling van leerresultaten, bepalen van het onderwijsniveau waartoe een leerling toegang krijgt, en het monitoren van verboden gedrag tijdens toetsen. De verplichtingen gelden vanaf 2 december 2027 (bijlage III, punt 3): de oorspronkelijke termijn, 2 augustus 2026, is uitgesteld door Verordening (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparantie: wie met een AI-systeem communiceert, moet dat te horen krijgen, en door AI gegenereerde inhoud moet als zodanig herkenbaar zijn (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "De school is de <em>gebruiksverantwoordelijke</em>: zij moet maatregelen nemen om de ontwikkeling van AI-geletterdheid bij het personeel te ondersteunen (art. 4) — zonder voor ieder individu een bepaald niveau te hoeven garanderen — en voor systemen met een hoog risico een grondrechteneffectbeoordeling uitvoeren (art. 27), naast de gegevensbeschermingseffectbeoordeling die de AVG vereist (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -2448,7 +2448,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Het doel is de autonomie van de leerling te vergroten, niet om het cognitieve werk te vervangen dat die autonomie ontwikkelt.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Maak onderscheid tussen een <strong>toegangshulpmiddel</strong> (text-to-speech voor een leerling met dyslexie) en een <strong>vervangingshulpmiddel</strong> (ChatGPT die het opstel schrijft).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Maak onderscheid tussen een <strong>toegangshulpmiddel</strong> (voorleesfunctie voor een leerling met dyslexie) en een <strong>vervangingshulpmiddel</strong> (ChatGPT dat het opstel schrijft).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Evalueer regelmatig: ontwikkelt de leerling competentie, of ontwikkelt hij of zij afhankelijkheid van het hulpmiddel?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -2476,7 +2476,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min.:</strong> Kadering – het probleem van de heterogene klas en waarom meer van hetzelfde niet werkt.",
-        "<strong>10–25 min.:</strong> Profielenkaart – presentatie van de zes Farol-kaarten, met echte (geanonimiseerde) gevallen.",
+        "<strong>10–25 min.:</strong> Profielenkaart – presentatie van de zeven Farol-kaarten, met echte (geanonimiseerde) gevallen.",
         "<strong>25–45 min.:</strong> Praktische demonstratie – drie tools, drie gebruiksscenario’s, drie verschillende profielen.",
         "<strong>45–75 min.:</strong> Werken in tweetallen – elk tweetal past bestaand materiaal aan voor een specifiek profiel.",
         "<strong>75–85 min.:</strong> Snelle uitwisseling – elk tweetal toont zijn resultaat in 1 minuut.",
@@ -2507,7 +2507,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Extra ondersteuning via het samenwerkingsverband: arrangement aanvragen bij de ondersteuningscoördinator.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Ontwikkelingsperspectief (OPP): verplicht bij leerlingen die de referentieniveaus niet zullen halen; opgesteld met ouders/verzorgers.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Ontwikkelingsperspectief (OPP): verplicht voor leerlingen die extra ondersteuning krijgen in het regulier onderwijs, en in het sbo, (v)so en praktijkonderwijs. Ouders moeten instemmen met het handelingsdeel; sinds 1 augustus 2025 heeft de leerling hoorrecht.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Toelaatbaarheidsverklaring (TLV): nodig voor plaatsing in het speciaal basisonderwijs (SBO) of speciaal onderwijs (SO).<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
         "De schoolpsycholoog of zorgcoördinator begeleidt het doorverwijzingsproces.",
       ]},
@@ -2858,14 +2858,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Dane osób niepełnoletnich podlegają wzmocnionej ochronie (art. 8 RODO). Zgoda opiekunów prawnych jest obowiązkowa.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Dane osób niepełnoletnich podlegają wzmocnionej ochronie (art. 8 RODO). Jeśli usługa internetowa opiera się na zgodzie, poniżej krajowej granicy wieku (13–16 lat) wyrażają ją opiekunowie prawni; szkoła zawsze musi mieć podstawę prawną.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Należy sprawdzić, gdzie narzędzie przechowuje dane — na serwerach europejskich, pozaeuropejskich, w formie zanonimizowanej lub nie.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Nigdy nie wprowadzaj pełnych imion i nazwisk, adresów, numerów identyfikacyjnych ani diagnoz klinicznych do narzędzi generatywnej SI.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Należy odróżniać użytkowanie instytucjonalne (szkoła podpisuje umowę) od osobistego użytkowania przez nauczyciela (odpowiedzialność indywidualna).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Rozpoznawanie emocji jest <strong>zakazane</strong> w kontekście edukacyjnym — na każdym poziomie, stacjonarnie i online, niezależnie od wieku uczniów. Jedynym wyjątkiem jest zastosowanie ze względów medycznych lub bezpieczeństwa (art. 5 ust. 1 lit. f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Cztery zastosowania szkolne uznano za <strong>wysokiego ryzyka</strong>: rekrutacja, ocena efektów uczenia się, decyzja o poziomie kształcenia dostępnym dla ucznia oraz wykrywanie zachowań niedozwolonych podczas sprawdzianów. Obowiązki obowiązują od 2 grudnia 2027 r. (załącznik III pkt 3): pierwotny termin, 2 sierpnia 2026 r., został przesunięty przez unijny pakiet Digital Omnibus, przyjęty w czerwcu 2026 r.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Cztery zastosowania szkolne uznano za <strong>wysokiego ryzyka</strong>: rekrutacja, ocena efektów uczenia się, decyzja o poziomie kształcenia dostępnym dla ucznia oraz wykrywanie zachowań niedozwolonych podczas sprawdzianów. Obowiązki obowiązują od 2 grudnia 2027 r. (załącznik III pkt 3): pierwotny termin, 2 sierpnia 2026 r., został przesunięty rozporządzeniem (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Przejrzystość: osoba wchodząca w interakcję z systemem AI musi zostać o tym poinformowana, a treści wygenerowane przez AI muszą być oznaczone jako takie (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Szkoła jest <em>podmiotem stosującym</em>: musi podjąć działania wspierające rozwój kompetencji personelu w zakresie AI (art. 4) — bez konieczności gwarantowania określonego poziomu każdej osobie —, a dla narzędzi wysokiego ryzyka przeprowadzić ocenę skutków dla praw podstawowych (art. 27), obok oceny skutków dla ochrony danych wymaganej przez RODO (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -2876,7 +2876,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Celem jest zwiększenie autonomii ucznia, a nie zastąpienie pracy poznawczej, która tę autonomię rozwija.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Należy odróżniać <strong>narzędzie dostępu</strong> (text-to-speech dla ucznia z dysleksją) od <strong>narzędzia zastępującego</strong> (ChatGPT piszący wypracowanie).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Należy odróżniać <strong>narzędzie dostępu</strong> (synteza mowy dla ucznia z dysleksją) od <strong>narzędzia zastępującego</strong> (ChatGPT piszący wypracowanie).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Regularnie oceniaj: czy uczeń rozwija kompetencję, czy też rozwija zależność od narzędzia?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -2904,7 +2904,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Wprowadzenie — problem zróżnicowanej klasy i dlaczego „więcej tego samego” nie działa.",
-        "<strong>10–25 min:</strong> Mapa profili — prezentacja sześciu kart Farol, z prawdziwymi (zanonimizowanymi) przypadkami.",
+        "<strong>10–25 min:</strong> Mapa profili — prezentacja siedmiu kart Farol, z prawdziwymi (zanonimizowanymi) przypadkami.",
         "<strong>25–45 min:</strong> Pokaz praktyczny — trzy narzędzia, trzy przypadki użycia, trzy różne profile.",
         "<strong>45–75 min:</strong> Praca w parach — każda para dostosowuje istniejący materiał do konkretnego profilu.",
         "<strong>75–85 min:</strong> Szybkie dzielenie się — każda para prezentuje swój produkt w 1 minutę.",
@@ -2940,15 +2940,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Wielospecjalistyczna ocena poziomu funkcjonowania ucznia przeprowadzana co najmniej dwa razy w roku.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
-        "Brak szczegółowej ustawy regulującej kształcenie uczniów zdolnych, zagadnienie ujęte w Krajowym Programie Wspierania Uczniów Zdolnych MEN.",
+        "Brak odrębnej ustawy o uczniach zdolnych; podstawą jest rozporządzenie MEN z 9 sierpnia 2017 r. w sprawie indywidualnego programu lub toku nauki (Dz.U. 2017 poz. 1569).",
         "Klasy autorskie i indywidualny tok nauki dostępne dla uczniów wybitnie zdolnych.",
         "Olimpiady przedmiotowe jako forma stymulacji i uznania zdolności uczniów.",
         "Możliwość wcześniejszego ukończenia szkoły lub przyspieszenia nauki za zgodą dyrektora i rodziców/opiekunów.",
       ]},
       { items: [
-        "Uczniowie cudzoziemcy nieznający języka polskiego: klasy przygotowawcze zgodnie z rozporządzeniem MEN 2017.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Uczniowie cudzoziemcy nieznający języka polskiego: oddziały przygotowawcze (art. 165 Prawa oświatowego i rozporządzenie MEN z 23 sierpnia 2017 r., ostatnio zmienione w 2026 r.).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Dodatkowe zajęcia z języka polskiego jako obcego organizowane przez szkołę.",
-        "Wsparcie asystenta kulturowego dla uczniów z trudnościami adaptacyjnymi.",
+        "Wsparcie asystenta międzykulturowego dla uczniów cudzoziemskich, w tym w kontaktach szkoły z rodzicami.",
         "Bariera językowa nie uzasadnia sama w sobie orzeczenia o kształceniu specjalnym.",
       ]},
       { items: [
@@ -3286,14 +3286,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Datele minorilor beneficiază de o protecție sporită (art. 8 RGPD). Consimțământul reprezentanților legali este obligatoriu.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Datele minorilor beneficiază de o protecție sporită (art. 8 RGPD). Dacă un serviciu online se bazează pe consimțământ, sub limita națională de vârstă (13–16 ani) acesta este dat de reprezentanții legali; școala trebuie să aibă întotdeauna un temei juridic.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Verificați unde stochează instrumentul datele: servere europene, neeuropene, anonimizate sau nu.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Nu introduceți niciodată nume complete, adrese, numere de identificare sau diagnostice clinice în instrumentele de IA generativă.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distingeți utilizarea instituțională (școala semnează un contract) de utilizarea personală a cadrului didactic (răspundere individuală).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Recunoașterea emoțiilor este <strong>interzisă</strong> în context educațional — la toate nivelurile, în prezență sau online, indiferent de vârsta elevilor. Singura excepție este utilizarea din motive medicale sau de siguranță (art. 5 alin. (1) lit. (f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Patru utilizări școlare sunt clasificate drept <strong>risc ridicat</strong>: admiterea, evaluarea rezultatelor învățării, decizia privind nivelul de învățământ la care are acces elevul și monitorizarea comportamentelor interzise în timpul testelor. Obligațiile se aplică de la 2 decembrie 2027 (anexa III, punctul 3): termenul inițial, 2 august 2026, a fost amânat prin pachetul Digital Omnibus al UE, adoptat în iunie 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Patru utilizări școlare sunt clasificate drept <strong>risc ridicat</strong>: admiterea, evaluarea rezultatelor învățării, decizia privind nivelul de învățământ la care are acces elevul și monitorizarea comportamentelor interzise în timpul testelor. Obligațiile se aplică de la 2 decembrie 2027 (anexa III, punctul 3): termenul inițial, 2 august 2026, a fost amânat prin Regulamentul (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparență: persoana care interacționează cu un sistem de IA trebuie informată despre acest lucru, iar conținutul generat de IA trebuie identificat ca atare (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Școala este <em>implementatorul</em>: trebuie să ia măsuri pentru a sprijini dezvoltarea alfabetizării în domeniul IA a personalului (art. 4) — fără a fi obligată să garanteze un nivel anume fiecărei persoane — și, pentru instrumentele cu risc ridicat, să efectueze o evaluare a impactului asupra drepturilor fundamentale (art. 27), alături de evaluarea impactului asupra protecției datelor cerută de RGPD (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -3304,7 +3304,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Obiectivul este creșterea autonomiei elevului, nu înlocuirea muncii cognitive care o dezvoltă.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Distingeți <strong>instrumentul de acces</strong> (text-to-speech pentru un elev cu dislexie) de <strong>instrumentul de substituire</strong> (ChatGPT care scrie compunerea).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Distingeți <strong>instrumentul de acces</strong> (text transformat în vorbire pentru un elev cu dislexie) de <strong>instrumentul de substituire</strong> (ChatGPT care scrie compunerea).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Evaluați periodic: elevul își dezvoltă o competență sau își dezvoltă o dependență de instrument?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -3332,7 +3332,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Încadrare — problema clasei eterogene și de ce „mai mult din același lucru” nu funcționează.",
-        "<strong>10–25 min:</strong> Harta profilurilor — prezentarea celor șase cartonașe Farol, cu cazuri reale (anonimizate).",
+        "<strong>10–25 min:</strong> Harta profilurilor — prezentarea celor șapte cartonașe Farol, cu cazuri reale (anonimizate).",
         "<strong>25–45 min:</strong> Demonstrație practică — trei instrumente, trei cazuri de utilizare, trei profiluri diferite.",
         "<strong>45–75 min:</strong> Lucru în perechi — fiecare pereche adaptează un material existent la un profil specific.",
         "<strong>75–85 min:</strong> Împărtășire rapidă — fiecare pereche își prezintă produsul în 1 minut.",
@@ -3368,16 +3368,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Planul de intervenție personalizat (PIP): instrument de intervenție concretă în clasă, elaborat de echipa didactică.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
-        "Legea nr. 17/2007 privind educația tinerilor supradotați, capabili de performanță înaltă, reglementează sprijinul pentru elevii supradotați.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Centrele de Excelență oferă programe de accelerare sau îmbogățire curriculară.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Programele de accelerare (trecerea mai rapidă prin ani de studiu) și îmbogățire (aprofundare, extindere) sunt prevăzute legal.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "Legea nr. 198/2023 reglementează și sprijinul pentru elevii capabili de performanță înaltă; ea a abrogat, din 3 septembrie 2023, Legea nr. 17/2007 privind educația tinerilor supradotați.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Centrele de Excelență oferă programe de accelerare sau îmbogățire curriculară.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Elevii capabili de performanță înaltă pot promova doi ani de studii într-un an școlar, conform metodologiei aprobate prin Ordinul nr. 7.839/2024.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-5\">5</a></sup>",
         "Identificarea supradotării se realizează prin evaluare psihologică la CJRAE sau cabinete specializate.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
         "Elevii alofoni beneficiază de suport lingvistic în limba română și pot fi incluși în clase de inițiere.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "CJRAE coordonează protocoalele de primire a elevilor cu altă limbă maternă.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Mediatorul școlar sprijină comunicarea cu familiile din comunități rome sau imigrante.",
-        "Nu există un regim juridic separat pentru alofoni, sprijinul se acordă prin mecanismele generale de incluziune.",
+        "Pentru minorii străini care nu cunosc limba română, Ordinul nr. 6127/2022 reglementează cursul de inițiere în limba română și școlarizarea; verificați forma actualizată. În rest se aplică mecanismele generale de incluziune.",
       ]},
       { items: [
         "Legea învățământului preuniversitar nr. 198/2023<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
@@ -3392,7 +3392,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "Legea învățământului preuniversitar nr. 198/2023 (publicată în M. Of. nr. 613 din 5 iulie 2023) — cadrul legal în vigoare al învățământului preuniversitar; reglementează educația elevilor cu cerințe educaționale speciale (CES) și educația specială. A abrogat Legea Educației Naționale nr. 1/2011.",
       "Ordinul comun nr. 1985/1305/5805/2016 (MMFPSPV, MS, MENCS) privind aprobarea metodologiei pentru evaluarea și intervenția integrată în vederea încadrării copiilor cu dizabilități în grad de handicap, a orientării școlare și profesionale a copiilor cu CES — stabilește rolul CJRAE/COSP, certificatul de orientare școlară și profesională, PSI și PIP.",
       "Legea nr. 272/2004 privind protecția și promovarea drepturilor copilului (republicată) — garantează dreptul copilului la educație și la măsuri de protecție.",
-      "Legea nr. 17/2007 privind educația tinerilor supradotați, capabili de performanță înaltă — reglementează identificarea, formarea diferențiată și programele de accelerare și îmbogățire pentru elevii supradotați.",
+      "Ordinul ministrului educației nr. 7.839/2024 pentru aprobarea Metodologiei privind promovarea a 2 ani de studii într-un an școlar în învățământul preuniversitar (M. Of. nr. 4 din 8 ianuarie 2025) — stabilește condițiile de accelerare pentru elevii capabili de performanțe înalte.",
       "Legea nr. 190/2018 privind măsuri de punere în aplicare a Regulamentului (UE) 2016/679 (GDPR) — legea națională de implementare a GDPR; reglementează prelucrarea datelor cu caracter personal, inclusiv ale elevilor.",
     ] },
     diferenciacao: { sections: [
@@ -3562,10 +3562,10 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     autismo: { sections: [
       { items: [
         "Teškoće s nenajavljenim promjenama — promjena rasporeda, učionice, zamjenskog učitelja.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Doslovna komunikacija — promiču joj nijanse, ironija, idiomatski izrazi.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Doslovna komunikacija — promiču mu nijanse, ironija, idiomatski izrazi.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Senzorna osjetljivost — fluorescentno svjetlo, pozadinska buka, etikete na odjeći mogu biti nepodnošljivi.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Usredotočeni i duboki interesi za određene teme — povezani s kognitivnim stilom usmjerenim na detalje.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-4\">4</a></sup>",
-        "Kad je preopterećen, može djelovati nezainteresirano ili odsutno, a ne isključeno.",
+        "Može djelovati nezainteresirano ili odsutno kada je preopterećen — nije „isključen”.",
       ]},
       { items: [
         "<strong>Nije</strong> linearna ljestvica („više” ili „manje” autističan) — riječ je o višedimenzionalnom profilu s različitim profilima podrške u svakom području.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
@@ -3719,14 +3719,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Podaci maloljetnika podliježu pojačanoj zaštiti (čl. 8. GDPR). Privola zakonskih zastupnika je obvezna.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Podaci maloljetnika podliježu pojačanoj zaštiti (čl. 8. GDPR). Ako se internetska usluga temelji na privoli, ispod nacionalne dobne granice (13 do 16 godina) daju je zakonski zastupnici; škola uvijek mora imati pravnu osnovu.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Provjerite gdje alat pohranjuje podatke — na europskim poslužiteljima, neeuropskim, anonimizirano ili ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "U alate generativne AI nikada ne unosite puna imena, adrese, identifikacijske brojeve ni kliničke dijagnoze.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Razlikujte institucionalnu uporabu (ugovor sklapa škola) od osobne uporabe nastavnika (individualna odgovornost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Prepoznavanje emocija <strong>zabranjeno</strong> je u obrazovnom kontekstu — na svim razinama, uživo ili na internetu, bez obzira na dob učenika. Jedina je iznimka uporaba iz medicinskih ili sigurnosnih razloga (čl. 5. st. 1. t. (f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Četiri školske primjene svrstane su u <strong>visokorizične</strong>: upis, vrednovanje ishoda učenja, odlučivanje o razini obrazovanja kojoj učenik može pristupiti i praćenje zabranjenog ponašanja tijekom ispita. Obveze se primjenjuju od 2. prosinca 2027. (Prilog III., točka 3.): izvorni rok, 2. kolovoza 2026., odgođen je paketom Digital Omnibus EU-a, donesenim u lipnju 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Četiri školske primjene svrstane su u <strong>visokorizične</strong>: upis, vrednovanje ishoda učenja, odlučivanje o razini obrazovanja kojoj učenik može pristupiti i praćenje zabranjenog ponašanja tijekom ispita. Obveze se primjenjuju od 2. prosinca 2027. (Prilog III., točka 3.): izvorni rok, 2. kolovoza 2026., odgođen je Uredbom (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparentnost: onaj tko komunicira sa sustavom umjetne inteligencije mora o tome biti obaviješten, a sadržaj koji je generirala umjetna inteligencija mora biti označen kao takav (čl. 50.).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Škola je <em>subjekt koji uvodi sustav</em>: mora poduzeti mjere za potporu razvoju pismenosti osoblja u području umjetne inteligencije (čl. 4.) — bez obveze jamčenja određene razine svakoj osobi — i, za visokorizične alate, provesti procjenu učinka na temeljna prava (čl. 27.), uz procjenu učinka na zaštitu podataka koju traži GDPR (čl. 35.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -3737,7 +3737,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Cilj je povećati učenikovu samostalnost, a ne zamijeniti kognitivni rad koji je razvija.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Razlikujte <strong>alat za pristup</strong> (text-to-speech za učenika s disleksijom) od <strong>alata za zamjenu</strong> (ChatGPT koji piše sastavak).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Razlikujte <strong>alat za pristup</strong> (pretvaranje teksta u govor za učenika s disleksijom) od <strong>alata za zamjenu</strong> (ChatGPT koji piše sastavak).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Redovito procjenjujte: razvija li učenik kompetenciju ili razvija ovisnost o alatu?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -3765,7 +3765,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Uvod — problem heterogenog razreda i zašto „više istoga” ne funkcionira.",
-        "<strong>10–25 min:</strong> Karta profila — predstavljanje šest kartica Farol sa stvarnim (anonimiziranim) slučajevima.",
+        "<strong>10–25 min:</strong> Karta profila — predstavljanje sedam kartica Farol sa stvarnim (anonimiziranim) slučajevima.",
         "<strong>25–45 min:</strong> Praktični prikaz — tri alata, tri slučaja upotrebe, tri različita profila.",
         "<strong>45–75 min:</strong> Rad u parovima — svaki par prilagođava postojeći materijal određenom profilu.",
         "<strong>75–85 min:</strong> Brza razmjena — svaki par predstavlja svoj uradak u 1 minuti.",
@@ -3787,7 +3787,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Pravilnik o osnovnoškolskom i srednjoškolskom odgoju i obrazovanju učenika s teškoćama u razvoju (NN 24/2015), Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi (NN 87/2008 i izmjene)<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
         "Konvencija UN-a o pravima osoba s invaliditetom (2006.), ratificirala Hrvatska; uspostavlja inkluzivno obrazovanje kao pravo.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Zakon o odgoju i obrazovanju u osnovnoj i srednjoj školi, temelj hrvatskog obrazovnog sustava s obvezom inkluzije.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Strategija obrazovanja, znanosti i tehnologije RH, smjernice za inkluzivno obrazovanje i potporu učenicima s posebnim potrebama.",
+        "Nacionalni plan razvoja sustava obrazovanja za razdoblje do 2027. godine (NN 33/2023), s akcijskim planom do kraja 2027. (NN 131/2026), strateški je okvir razvoja obrazovnog sustava.",
         "Pravilnik o pomoćnicima u nastavi i stručnim komunikacijskim posrednicima uređuje pravo učenika s teškoćama u razvoju na potporu pomoćnika u nastavi, uvjete koje pomoćnici moraju ispuniti i postupak ostvarivanja tog prava."
       ]},
       { items: [
@@ -3809,7 +3809,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Učenici koji ne vladaju hrvatskim jezikom: integracijski program za novopridošle učenike, nastava hrvatskog kao J2.",
-        "Suradnja s MZO-om i AZOO-om za podršku učenicima s migracijskim iskustvom.",
+        "Suradnja s MZOM-om i AZOO-om za podršku učenicima s migracijskim iskustvom.",
         "Jezična barijera mora se jasno odvojiti od akademskih teškoća, učenik ne smije biti upućen na procjenu samo zbog nepoznavanja jezika.",
         "Škole s većim brojem učenika govornika drugih jezika trebaju imati plan interkulturalne podrške.",
       ]},
@@ -3817,7 +3817,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Brzi vodič: Pravilnik o teškoćama NN 24/2015, Zakon o OOŠ NN 87/2008, IOOP, pedagog/psiholog škole, integracijski program za HJ2.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
         "Ključni dokumenti: IOOP, pedagoška dokumentacija, školski plan inkluzivnog obrazovanja.",
         "Prvi korak pri zabrinutosti: dokumentirati, razgovarati s pedagogom/psihologom, kontaktirati roditelje, tim redoslijedom.",
-        "Zaštita podataka: svi podaci o potpori učenicima podliježu GDPR-u i Zakonu o zaštiti osobnih podataka.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "Zaštita podataka: svi podaci o potpori učenicima podliježu GDPR-u i Zakonu o provedbi Opće uredbe o zaštiti podataka (NN 42/2018).<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
     ],
     references: [
@@ -3992,10 +3992,10 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     autismo: { sections: [
       { items: [
         "Obtíže s neohlášenými změnami — změna rozvrhu, učebny, suplujícího učitele.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Doslovná komunikace — uniká jí nuance, ironie, idiomatické výrazy.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Doslovná komunikace — unikají mu nuance, ironie, idiomatické výrazy.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Smyslová citlivost — zářivkové světlo, hluk v pozadí, etikety na oblečení mohou být nesnesitelné.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Zaměřené a hluboké zájmy o konkrétní témata — spojené s kognitivním stylem orientovaným na detail.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-4\">4</a></sup>",
-        "Při přetížení může působit nezaujatě nebo odtažitě, nikoli však vypnutě.",
+        "Může působit nezúčastněně nebo odtažitě, když je přetížený — není „vypnutý“.",
       ]},
       { items: [
         "<strong>Není</strong> lineární škálou („více“ nebo „méně“ autistický) — je to vícerozměrný profil s odlišnými profily podpory v každé oblasti.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
@@ -4149,14 +4149,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Údaje nezletilých podléhají zvýšené ochraně (čl. 8 GDPR). Souhlas zákonných zástupců je povinný.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Údaje nezletilých podléhají zvýšené ochraně (čl. 8 GDPR). Pokud je online služba založena na souhlasu, pod vnitrostátní věkovou hranicí (13 až 16 let) jej dávají zákonní zástupci; škola musí mít vždy právní základ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ověřte, kde nástroj ukládá data — na evropských serverech, mimoevropských, anonymizovaně či nikoli.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Do nástrojů generativní AI nikdy nevkládejte celá jména, adresy, identifikační čísla ani klinické diagnózy.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Rozlišujte institucionální využití (smlouvu uzavírá škola) od osobního využití učitele (individuální odpovědnost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Rozpoznávání emocí je ve školním prostředí <strong>zakázáno</strong> — na všech stupních, prezenčně i online, bez ohledu na věk žáků. Jedinou výjimkou je použití ze zdravotních nebo bezpečnostních důvodů (čl. 5 odst. 1 písm. f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Čtyři školní použití jsou klasifikována jako <strong>vysoce riziková</strong>: přijímání, hodnocení výsledků učení, rozhodování o úrovni vzdělávání, k níž má žák přístup, a sledování nepovoleného chování při zkouškách. Povinnosti platí od 2. prosince 2027 (příloha III bod 3): původní lhůta, 2. srpna 2026, byla odložena balíčkem Digital Omnibus EU, přijatým v červnu 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Čtyři školní použití jsou klasifikována jako <strong>vysoce riziková</strong>: přijímání, hodnocení výsledků učení, rozhodování o úrovni vzdělávání, k níž má žák přístup, a sledování nepovoleného chování při zkouškách. Povinnosti platí od 2. prosince 2027 (příloha III bod 3): původní lhůta, 2. srpna 2026, byla odložena nařízením (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparentnost: kdo komunikuje se systémem AI, musí o tom být informován a obsah vytvořený AI musí být jako takový označen (čl. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Škola je <em>zavádějícím subjektem</em>: musí přijmout opatření na podporu rozvoje gramotnosti zaměstnanců v oblasti AI (čl. 4) — aniž by musela každé osobě zaručit určitou úroveň — a u vysoce rizikových nástrojů provést posouzení dopadů na základní práva (čl. 27) vedle posouzení vlivu na ochranu osobních údajů podle GDPR (čl. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -4167,7 +4167,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Cílem je posílit autonomii žáka, nikoli nahradit kognitivní práci, která ji rozvíjí.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Rozlišujte <strong>nástroj přístupu</strong> (text-to-speech pro žáka s dyslexií) od <strong>nástroje náhrady</strong> (ChatGPT píšící sloh).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Rozlišujte <strong>nástroj přístupu</strong> (převod textu na řeč pro žáka s dyslexií) od <strong>nástroje náhrady</strong> (ChatGPT píšící sloh).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Pravidelně vyhodnocujte: rozvíjí žák kompetenci, nebo si rozvíjí závislost na nástroji?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -4195,7 +4195,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Uvedení do problému — heterogenní třída a proč „více téhož“ nefunguje.",
-        "<strong>10–25 min:</strong> Mapa profilů — představení šesti karet Farol s reálnými (anonymizovanými) případy.",
+        "<strong>10–25 min:</strong> Mapa profilů — představení sedmi karet Farol s reálnými (anonymizovanými) případy.",
         "<strong>25–45 min:</strong> Praktická ukázka — tři nástroje, tři případy užití, tři odlišné profily.",
         "<strong>45–75 min:</strong> Práce ve dvojicích — každá dvojice přizpůsobí stávající materiál konkrétnímu profilu.",
         "<strong>75–85 min:</strong> Rychlé sdílení — každá dvojice představí svůj výtvor za 1 minutu.",
@@ -4216,9 +4216,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "<strong>Zákon č. 561/2004 Sb.</strong> (Školský zákon), základní právní rámec vzdělávání v ČR.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "<strong>Vyhláška č. 27/2016 Sb.</strong> o vzdělávání žáků se speciálními vzdělávacími potřebami, podpůrná opatření 1.–5. stupně.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Akční plán inkluzivního vzdělávání MŠMT, závazek k inkluzivnímu přístupu.",
+        "Strategie vzdělávací politiky ČR do roku 2030+ a Dlouhodobý záměr 2023–2027 stanoví současné cíle MŠMT.",
         "Úmluva OSN o právech osob se zdravotním postižením (2006), ratifikovaná ČR; zakotvuje právo na inkluzivní vzdělávání.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Velká novela školského zákona přinesla od 1. ledna 2026 spádovost pedagogicko-psychologických poraden. Školní psycholog a školní speciální pedagog se ve školách se 180 a více žáky stávají běžnou součástí sboru, nikoli podpůrným opatřením."
+        "Velká novela školského zákona zavedla od 1. ledna 2026 spádovost pedagogicko-psychologických poraden; konkrétní spádové obvody platí od 1. září 2026. Školní psycholog a školní speciální pedagog se v základních školách se 180 a více žáky stávají běžnou součástí sboru, nikoli podpůrným opatřením."
       ]},
       { items: [
         "Plán pedagogické podpory (PLPP): každý učitel jej může zavést bez doporučení PPP; zahrnuje úpravy metod, organizace a hodnocení.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
@@ -4238,7 +4238,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dokumentovat projevy nadání a začlenit rozšiřující úkoly do plánování výuky.",
       ]},
       { items: [
-        "Žáci cizinci: přípravné třídy (§ 46 školského zákona), bezplatná jazyková podpora češtiny.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Žáci cizinci: nárok na bezplatnou jazykovou přípravu (§ 20 školského zákona a vyhláška č. 48/2005 Sb.) ve skupinách na školách určených krajským úřadem.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Metodické doporučení MŠMT pro vzdělávání cizinců, rámec pro jazykovou a integrační podporu.",
         "Jazyková bariéra musí být jasně oddělena od vzdělávacích obtíží, žák nesmí být doporučen k vyšetření jen kvůli neznalosti jazyka.",
         "Školy s větším podílem žáků cizinců by měly mít plán interkulturní výchovy.",
@@ -4344,7 +4344,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Sjunkande självbild specifikt kopplad till matematik (\"jag är dum med siffror\").",
         "Undvikande eller vägran inför uppgifter med tal, så till den grad att skolgången äventyras.",
-        "Ihållande skillnad mellan allmänt resonemang och matematikprestation utan formell utredning — hänvisa till psykopedagogisk bedömning.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Ihållande skillnad mellan allmänt resonemang och matematikprestation utan formell utredning — kontakta elevhälsan för utredning.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Överlappar ofta med dyslexi — den fonologiska och den numeriska bristen samexisterar — och med ADHD, där ett överbelastat arbetsminne försvårar räknandet ytterligare. När läsning och siffror sviktar samtidigt måste anpassningarna täcka båda fronterna, inte välja en.",
@@ -4578,16 +4578,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Uppgifter om minderåriga omfattas av förstärkt skydd (art. 8 GDPR). Samtycke från vårdnadshavarna är obligatoriskt.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Uppgifter om minderåriga omfattas av förstärkt skydd (art. 8 GDPR). Om en onlinetjänst bygger på samtycke ska vårdnadshavarna ge det för barn under den nationella åldersgränsen (13–16 år); skolan måste alltid ha en rättslig grund.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollera var verktyget lagrar uppgifter – på europeiska eller icke-europeiska servrar, anonymiserade eller inte.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ange aldrig fullständiga namn, adresser, identifikationsnummer eller kliniska diagnoser i generativa AI-verktyg.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skilj mellan institutionell användning (skolan tecknar avtal) och lärarens personliga användning (individuellt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Känsloigenkänning är <strong>förbjuden</strong> i utbildningssammanhang — på alla nivåer, på plats eller online, oavsett elevernas ålder. Det enda undantaget är användning av medicinska skäl eller säkerhetsskäl (art. 5.1 f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Fyra skolanvändningar klassas som <strong>hög risk</strong>: antagning, bedömning av läranderesultat, beslut om vilken utbildningsnivå en elev får tillgång till, och övervakning av otillåtet beteende under prov. Skyldigheterna gäller från och med den 2 december 2027 (bilaga III punkt 3): den ursprungliga tidsfristen, den 2 augusti 2026, sköts upp genom EU:s Digital Omnibus-paket, som antogs i juni 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Fyra skolanvändningar klassas som <strong>hög risk</strong>: antagning, bedömning av läranderesultat, beslut om vilken utbildningsnivå en elev får tillgång till, och övervakning av otillåtet beteende under prov. Skyldigheterna gäller från och med den 2 december 2027 (bilaga III punkt 3): den ursprungliga tidsfristen, den 2 augusti 2026, sköts upp genom förordning (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Öppenhet: den som interagerar med ett AI-system ska få veta det, och AI-genererat innehåll ska vara märkt som sådant (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Skolan är <em>tillhandahållare av användningen</em>: den ska vidta åtgärder för att stödja utvecklingen av personalens AI-kunnighet (art. 4) — utan att behöva garantera en viss nivå för varje person — och för verktyg med hög risk göra en konsekvensbedömning avseende grundläggande rättigheter (art. 27), utöver den konsekvensbedömning av dataskydd som GDPR kräver (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Skolan är <em>tillhandahållare</em>: den ska vidta åtgärder för att stödja utvecklingen av personalens AI-kunnighet (art. 4) — utan att behöva garantera en viss nivå för varje person — och för verktyg med hög risk göra en konsekvensbedömning avseende grundläggande rättigheter (art. 27), utöver den konsekvensbedömning av dataskydd som GDPR kräver (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "System som tränats huvudsakligen på engelskspråkiga data kan prestera sämre på svenska och i svenskspråkiga sammanhang.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -4596,7 +4596,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Målet är att öka elevens självständighet, inte att ersätta det kognitiva arbete som utvecklar den.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Skilj mellan ett <strong>tillgångsverktyg</strong> (text-to-speech för en elev med dyslexi) och ett <strong>ersättningsverktyg</strong> (ChatGPT som skriver uppsatsen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Skilj mellan ett <strong>tillgångsverktyg</strong> (talsyntes för en elev med dyslexi) och ett <strong>ersättningsverktyg</strong> (ChatGPT som skriver uppsatsen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Utvärdera regelbundet: utvecklar eleven kompetens, eller utvecklar eleven ett beroende av verktyget?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -4624,7 +4624,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Inramning – problemet med den heterogena klassen och varför mer av samma sak inte fungerar.",
-        "<strong>10–25 min:</strong> Profilkarta – presentation av Farols sex kort, med verkliga (anonymiserade) fall.",
+        "<strong>10–25 min:</strong> Profilkarta – presentation av Farols sju kort, med verkliga (anonymiserade) fall.",
         "<strong>25–45 min:</strong> Praktisk demonstration – tre verktyg, tre användningsfall, tre olika profiler.",
         "<strong>45–75 min:</strong> Pararbete – varje par anpassar ett befintligt material till en specifik profil.",
         "<strong>75–85 min:</strong> Snabb delning – varje par visar sitt resultat på 1 minut.",
@@ -4645,9 +4645,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Skollagen (2010:800) kap. 3, alla elever har rätt till ledning och stimulans för att nå så långt som möjligt.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Läroplan för grundskolan Lgr22, styr undervisningens mål och innehåll.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Specialpedagogiska skolmyndigheten (SPSM), nationell myndighet med rådgivning, stöd och resursskolor.",
+        "Specialpedagogiska skolmyndigheten (SPSM), nationell myndighet med rådgivning, stöd, specialskolor och resurscenter.",
         "FN:s konvention om rättigheter för personer med funktionsnedsättning (2006), ratificerad av Sverige; artikel 24 om inkluderande utbildning.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Propositionen Förbättrat stöd i skolan (2025/26:195) föreslår att garantin för tidiga stödinsatser och regleringen om extra anpassningar tas bort och ersätts av standardiserade tester tidigt på höstterminen, och att behov av särskilt stöd utreds tidigare. Ändringarna föreslås träda i kraft 1 juli 2028, så det som beskrivs här gäller till dess."
+        "Riksdagen beslutade i juni 2026 om förbättrat stöd i skolan (prop. 2025/26:195): garantin för tidiga stödinsatser och regleringen om extra anpassningar tas bort och ersätts av standardiserade tester tidigt på höstterminen, och behov av särskilt stöd ska utredas tidigare. Ändringarna börjar i huvudsak gälla den 1 juli 2028; till dess gäller det som beskrivs här."
       ]},
       { items: [
         "Extra anpassningar (3 kap. 5 a §): kan sättas in av alla lärare utan föregående utredning, anpassat material, tydligare instruktioner, alternativa verktyg, extra tid.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
@@ -4656,7 +4656,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dokumentera informella observationer av elever med möjliga oupptäckta behov, startpunkt för eventuell utredning.",
       ]},
       { items: [
-        "Särskilt stöd (kap. 3 §7): utredning av rektor, åtgärdsprogram (ÅP), formell plan med uppföljning.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Särskilt stöd (3 kap.): utredning (7 §), åtgärdsprogram (ÅP, 9 §), formell plan med uppföljning.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Elevhälsoteam (EHT) med kurator, psykolog, specialpedagog och skolsköterska, samordnar stöd.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Åtgärdsprogram utarbetas i samarbete med lärare, specialpedagog, vårdnadshavare och elev.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Vid komplexa behov kan SPSM konsulteras för rådgivning och bedömning.",
@@ -4668,7 +4668,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Nyanlända elever: obligatorisk kartläggning (Skolverket), förberedelseklass (max 2 år), svenska som andraspråk (SVA).<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Studiehandledning på modersmålet, rätt för elever som behöver det för att nå kunskapskraven.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Studiehandledning på modersmålet, rätt för elever som behöver det för att nå betygskriterierna.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Språkbarriär ska tydligt separeras från inlärningssvårigheter, eleven ska inte utredas enbart p.g.a. språket.",
         "Skolor med många nyanlända bör ha en plan för interkulturellt lärande.",
       ]},
@@ -4681,8 +4681,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ],
     references: [
       "<em>FN:s konvention om rättigheter för personer med funktionsnedsättning</em> (CRPD, 2006), ratificerad av Sverige 2008 (i kraft 14 januari 2009); artikel 24 slår fast rätten till inkluderande utbildning. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Öppna källan\">↗</a>",
-      "<em>Skollag (2010:800)</em>, särskilt kapitel 3 om barns och elevers utveckling mot målen och särskilt stöd (bl.a. ledning och stimulans, extra anpassningar enligt 3 kap. 5 a §, åtgärdsprogram enligt 3 kap. 7 §) samt bestämmelserna om elevhälsa.",
-      "<em>Läroplan för grundskolan, förskoleklassen och fritidshemmet (Lgr22)</em>, fastställd genom förordning av regeringen; styr undervisningens mål, innehåll och kunskapskrav.",
+      "<em>Skollag (2010:800)</em>, särskilt kapitel 3 om barns och elevers utveckling mot målen och särskilt stöd (bl.a. ledning och stimulans, extra anpassningar enligt 3 kap. 5 a §, utredning enligt 3 kap. 7 §, åtgärdsprogram enligt 3 kap. 9 §) samt bestämmelserna om elevhälsa.",
+      "<em>Läroplan för grundskolan, förskoleklassen och fritidshemmet (Lgr22)</em>, fastställd genom förordning av regeringen; styr undervisningens mål, innehåll och betygskriterier.",
       "<em>Dataskyddsförordningen</em> (GDPR, förordning (EU) 2016/679) och <em>lag (2018:218) med kompletterande bestämmelser till EU:s dataskyddsförordning</em> (dataskyddslagen); gäller all behandling av elevers personuppgifter. <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Öppna källan\">↗</a>",
     ] },
     diferenciacao: { sections: [
@@ -4773,7 +4773,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Faldende selvopfattelse specifikt knyttet til matematik (\"jeg er dum til tal\").",
         "Undgåelse eller afvisning af opgaver med tal i en grad, der truer skolegangen.",
-        "Vedvarende forskel mellem almindeligt ræsonnement og matematikpræstation uden formel udredning — henvis til psykopædagogisk vurdering.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Vedvarende forskel mellem almindeligt ræsonnement og matematikpræstation uden formel udredning — henvis til PPR.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Overlapper ofte med ordblindhed — det fonologiske og det numeriske underskud sameksisterer — og med ADHD, hvor en overbelastet arbejdshukommelse gør regning endnu sværere. Når læsning og tal svigter sammen, skal tilpasningerne dække begge fronter, ikke vælge én.",
@@ -5007,14 +5007,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Oplysninger om mindreårige er underlagt forstærket beskyttelse (art. 8 GDPR). Samtykke fra forældremyndighedsindehaverne er obligatorisk.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Oplysninger om mindreårige er underlagt forstærket beskyttelse (art. 8 GDPR). Bygger en onlinetjeneste på samtykke, skal forældremyndighedsindehaverne give det under den nationale aldersgrænse (13-16 år); skolen skal altid have et retsgrundlag.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollér, hvor værktøjet lagrer data – på europæiske eller ikke-europæiske servere, anonymiseret eller ej.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Indtast aldrig fulde navne, adresser, identifikationsnumre eller kliniske diagnoser i generative AI-værktøjer.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skeln mellem institutionel brug (skolen indgår en kontrakt) og lærerens personlige brug (individuelt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Følelsesgenkendelse er <strong>forbudt</strong> i undervisningssammenhæng — på alle niveauer, fysisk eller online, uanset elevernes alder. Den eneste undtagelse er brug af medicinske eller sikkerhedsmæssige årsager (art. 5, stk. 1, litra f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Fire skoleanvendelser er klassificeret som <strong>høj risiko</strong>: optagelse, vurdering af læringsresultater, afgørelse om hvilket uddannelsesniveau en elev får adgang til, og overvågning af forbudt adfærd under prøver. Forpligtelserne gælder fra den 2. december 2027 (bilag III, punkt 3): den oprindelige frist, den 2. august 2026, blev udskudt af EU's Digital Omnibus-pakke, som blev vedtaget i juni 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Fire skoleanvendelser er klassificeret som <strong>høj risiko</strong>: optagelse, vurdering af læringsresultater, afgørelse om hvilket uddannelsesniveau en elev får adgang til, og overvågning af forbudt adfærd under prøver. Forpligtelserne gælder fra den 2. december 2027 (bilag III, punkt 3): den oprindelige frist, den 2. august 2026, blev udskudt ved forordning (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Gennemsigtighed: den, der interagerer med et AI-system, skal have det at vide, og AI-genereret indhold skal være mærket som sådant (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Skolen er <em>idriftsætter</em>: den skal træffe foranstaltninger til at støtte udviklingen af personalets AI-kompetence (art. 4) — uden at skulle garantere et bestemt niveau for hver enkelt person — og for højrisikoværktøjer gennemføre en konsekvensanalyse vedrørende grundlæggende rettigheder (art. 27) ud over den konsekvensanalyse vedrørende databeskyttelse, som GDPR kræver (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -5025,7 +5025,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Målet er at øge elevens selvstændighed, ikke at erstatte det kognitive arbejde, der udvikler den.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Skeln mellem et <strong>adgangsværktøj</strong> (text-to-speech til en elev med ordblindhed) og et <strong>erstatningsværktøj</strong> (ChatGPT, der skriver stilen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Skeln mellem et <strong>adgangsværktøj</strong> (oplæsning til en elev med ordblindhed) og et <strong>erstatningsværktøj</strong> (ChatGPT, der skriver stilen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Evaluér regelmæssigt: udvikler eleven kompetence, eller udvikler eleven en afhængighed af værktøjet?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -5053,7 +5053,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min.:</strong> Rammesætning – problemet med den heterogene klasse, og hvorfor mere af det samme ikke virker.",
-        "<strong>10–25 min.:</strong> Profilkort – præsentation af Farols seks kort med virkelige (anonymiserede) eksempler.",
+        "<strong>10–25 min.:</strong> Profilkort – præsentation af Farols syv kort med virkelige (anonymiserede) eksempler.",
         "<strong>25–45 min.:</strong> Praktisk demonstration – tre værktøjer, tre anvendelsestilfælde, tre forskellige profiler.",
         "<strong>45–75 min.:</strong> Pararbejde – hvert par tilpasser et eksisterende materiale til en bestemt profil.",
         "<strong>75–85 min.:</strong> Hurtig deling – hvert par viser sit resultat på 1 minut.",
@@ -5072,11 +5072,11 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ]},
     legislacao: { sections: [
       { items: [
-        "Folkeskoleloven (LBK nr. 1510 af 14/12/2017), den grundlæggende lov for den danske folkeskole med ret til undervisningsdifferentiering.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Folkeskoleloven (LBK nr. 1100 af 05/09/2025), den grundlæggende lov for den danske folkeskole med ret til undervisningsdifferentiering.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Bekendtgørelse om folkeskolens specialpædagogiske bistand, rammen for specialpædagogisk støtte.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "FN's konvention om rettigheder for personer med handicap (2006), ratificeret af Danmark; artikel 24 om inkluderende uddannelse.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kommunernes PPR (Pædagogisk Psykologisk Rådgivning), central rådgivende instans for elever med særlige behov.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Et politisk forlig af 15. januar 2026 om fravær og specialundervisning ændrer rammerne for PPR, styrker brugen af støtteplaner og indfører styrket undervisning som en mellemform i almenområdet. Reglerne ventes at gælde fra skoleåret 2027/2028, når lovforslagene er vedtaget."
+        "Et politisk forlig af 15. januar 2026 om fravær og specialundervisning ændrer rammerne for PPR, styrker brugen af støtteplaner og indfører forstærket undervisning som en mellemform i almenområdet. Et lovforslag har været i høring i efteråret 2026; reglerne ventes at gælde fra skoleåret 2027/2028, hvis det vedtages."
       ]},
       { items: [
         "Støtte i almenundervisningen: undervisningsdifferentiering, tolærerordning, it-hjælpemidler, ingen formel vedtagelse nødvendig; alle læreres ansvar.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
@@ -5088,7 +5088,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Specialpædagogisk bistand (SPB) via PPR, formel støtte efter visitation.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Individuel plan, udarbejdes i samarbejde med lærer, PPR, forældre og elev.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Ressourcecenter på skolen, koordinerer støttetilbud og rådgiver lærere.",
-        "Specialklasse eller specialskole ved behov, efter grundig udredning og samtykke fra forældre.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Specialklasse eller specialskole ved behov, efter pædagogisk-psykologisk vurdering og samråd med eleven og forældrene; skolelederen træffer afgørelsen.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
         "Elever med særlige evner: ingen særlig lovgivning; nationale talenttilbud (fx ScienceTalenter), talentklasser, acceleration.",
@@ -5102,7 +5102,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Skoler med mange tosprogede elever bør have en plan for interkulturel undervisning.",
       ]},
       { items: [
-        "Hurtigguide: Folkeskoleloven LBK 1510/2017, PPR, SPB, individuel plan, DSA, modtagelsesklasse.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Hurtigguide: Folkeskoleloven LBK 1100/2025, PPR, SPB, individuel plan, DSA, modtagelsesklasse.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
         "Vigtige dokumenter: individuel plan, elevdokumentation, skolens inklusionspolitik.",
         "Første skridt ved bekymring for en elev: dokumentér, drøft med PPR-vejleder, kontakt forældre, i den rækkefølge.",
         "Databeskyttelse: alle data om elevstøtte er underlagt GDPR og databeskyttelsesloven; del ikke følsomme oplysninger uden for støtteteamet uden samtykke.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -5110,9 +5110,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ],
     references: [
       "<em>FN's konvention om rettigheder for personer med handicap</em> (handicapkonventionen / CRPD, 2006), ratificeret af Danmark i 2009; artikel 24 fastslår retten til inkluderende uddannelse. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
-      "<em>Bekendtgørelse af lov om folkeskolen (folkeskoleloven), LBK nr. 1510 af 14. december 2017</em>; den grundlæggende lov for den danske folkeskole, herunder undervisningsdifferentiering, inklusion og specialpædagogisk bistand. <a href=\"https://www.retsinformation.dk/eli/lta/2017/1510\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
+      "<em>Bekendtgørelse af lov om folkeskolen (folkeskoleloven), LBK nr. 1100 af 5. september 2025</em>; den grundlæggende lov for den danske folkeskole, herunder undervisningsdifferentiering, inklusion og specialpædagogisk bistand. <a href=\"https://www.retsinformation.dk/eli/lta/2025/1100\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
       "<em>Bekendtgørelse om folkeskolens specialundervisning og anden specialpædagogisk bistand, BEK nr. 693 af 20. juni 2014</em>; rammen for visitation, specialpædagogisk bistand (SPB) og PPR's rolle. <a href=\"https://www.retsinformation.dk/eli/lta/2014/693\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
-      "<em>Databeskyttelsesforordningen</em> (GDPR, forordning (EU) 2016/679) og <em>databeskyttelsesloven (lov nr. 502 af 23. maj 2018)</em>; gælder for al behandling af elevers personoplysninger. <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
+      "<em>Databeskyttelsesforordningen</em> (GDPR, forordning (EU) 2016/679) og <em>databeskyttelsesloven (LBK nr. 289 af 8. marts 2024)</em>; gælder for al behandling af elevers personoplysninger. <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
     ] },
     diferenciacao: { sections: [
       { items: [
@@ -5202,7 +5202,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Heikkenevä minäkuva, joka liittyy nimenomaan matematiikkaan (\"olen tyhmä numeroiden kanssa\").",
         "Numeroita sisältävien tehtävien välttely tai niistä kieltäytyminen niin, että koulupolku vaarantuu.",
-        "Pysyvä ristiriita yleisen päättelyn ja matematiikan suoriutumisen välillä ilman virallista arviota — ohjaa psykopedagogiseen arviointiin.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Pysyvä ristiriita yleisen päättelyn ja matematiikan suoriutumisen välillä ilman virallista arviota — ota yhteys erityisopettajaan ja koulupsykologiin.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Menee usein päällekkäin lukivaikeuden kanssa — fonologinen ja numeerinen vaje esiintyvät rinnakkain — sekä ADHD:n kanssa, jossa ylikuormittunut työmuisti vaikeuttaa laskemista entisestään. Kun lukeminen ja numerot pettävät yhdessä, tukitoimien on katettava molemmat rintamat, ei valittava toista.",
@@ -5270,7 +5270,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Heikkenevä akateeminen minäkuva („olen tyhmä“, „en osaa“).",
         "Luku-/kirjoitustehtävien järjestelmällinen välttely siinä määrin, että se haittaa muita oppiaineita.",
-        "Selvä ristiriita suullisen ja kirjallisen suoriutumisen välillä ilman virallista diagnoosia — ohjaa psykopedagogiseen arviointiin.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Selvä ristiriita suullisen ja kirjallisen suoriutumisen välillä ilman virallista diagnoosia — ota yhteys erityisopettajaan ja koulupsykologiin.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Esiintyy usein yhdessä ADHD:n, laskemiskyvyn häiriön ja motorisen oppimisen vaikeuden kanssa — oppimisvaikeudet tulevat harvoin yksinään. Jos vaikeudet ulottuvat selvästi lukemista ja kirjoittamista laajemmalle (tarkkaavaisuus, laskeminen, koordinaatio), laajenna havainnointia sen sijaan, että kaikki pantaisiin lukivaikeuden piikkiin.",
@@ -5436,14 +5436,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Alaikäisten tietoja koskee vahvistettu suoja (GDPR:n 8 artikla). Huoltajien suostumus on pakollinen.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Alaikäisten tietoja koskee vahvistettu suoja (GDPR:n 8 artikla). Jos verkkopalvelu perustuu suostumukseen, sen antavat huoltajat, kun lapsi on alle kansallisen ikärajan (13–16 vuotta); koululla on aina oltava oikeusperuste.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Tarkista, missä työkalu säilyttää tietoja – eurooppalaisilla vai Euroopan ulkopuolisilla palvelimilla, anonymisoituina vai ei.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Älä koskaan syötä generatiivisen tekoälyn työkaluihin koko nimiä, osoitteita, henkilötunnuksia tai kliinisiä diagnooseja.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Erota institutionaalinen käyttö (koulu allekirjoittaa sopimuksen) opettajan henkilökohtaisesta käytöstä (yksilöllinen vastuu).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Tunteiden tunnistaminen on <strong>kielletty</strong> oppilaitoksissa — kaikilla asteilla, lähi- tai verkko-opetuksessa, oppilaiden iästä riippumatta. Ainoa poikkeus on käyttö lääketieteellisistä tai turvallisuussyistä (5 art. 1 kohta f alakohta).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Neljä koulukäyttöä on luokiteltu <strong>suuririskisiksi</strong>: valinta, oppimistulosten arviointi, päätös siitä, mille koulutustasolle oppilas pääsee, ja kiellettyjen toimien valvonta kokeiden aikana. Velvoitteita sovelletaan 2. joulukuuta 2027 alkaen (liite III, 3 kohta): alkuperäinen määräaika, 2. elokuuta 2026, siirtyi EU:n Digital Omnibus -paketilla, joka hyväksyttiin kesäkuussa 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Neljä koulukäyttöä on luokiteltu <strong>suuririskisiksi</strong>: valinta, oppimistulosten arviointi, päätös siitä, mille koulutustasolle oppilas pääsee, ja kiellettyjen toimien valvonta kokeiden aikana. Velvoitteita sovelletaan 2. joulukuuta 2027 alkaen (liite III, 3 kohta): alkuperäinen määräaika, 2. elokuuta 2026, siirtyi asetuksella (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Läpinäkyvyys: tekoälyjärjestelmän kanssa asioivalle on kerrottava siitä, ja tekoälyn tuottama sisältö on merkittävä sellaiseksi (50 art.).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Koulu on <em>käyttöönottaja</em>: sen on toteutettava toimia henkilöstön tekoälylukutaidon kehittämisen tukemiseksi (4 art.) — ilman velvollisuutta taata tiettyä tasoa jokaiselle — ja tehtävä suuririskisistä välineistä perusoikeuksia koskeva vaikutustenarviointi (27 art.) tietosuoja-asetuksen edellyttämän tietosuojaa koskevan vaikutustenarvioinnin lisäksi (35 art.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -5454,7 +5454,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Tavoitteena on lisätä oppilaan itsenäisyyttä, ei korvata kognitiivista työtä, joka sitä kehittää.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Erota <strong>saavutettavuustyökalu</strong> (text-to-speech lukihäiriöiselle oppilaalle) <strong>korvaavasta työkalusta</strong> (ChatGPT, joka kirjoittaa aineen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Erota <strong>saavutettavuustyökalu</strong> (tekstistä puheeksi -toiminto lukihäiriöiselle oppilaalle) <strong>korvaavasta työkalusta</strong> (ChatGPT, joka kirjoittaa aineen).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Arvioi säännöllisesti: kehittääkö oppilas osaamista vai kehittääkö hän riippuvuutta työkalusta?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -5482,7 +5482,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Taustoitus – heterogeenisen ryhmän ongelma ja miksi sama suuremmassa määrin ei toimi.",
-        "<strong>10–25 min:</strong> Profiilikartta – Farolin kuuden kortin esittely todellisten (anonymisoitujen) tapausten kanssa.",
+        "<strong>10–25 min:</strong> Profiilikartta – Farolin seitsemän kortin esittely todellisten (anonymisoitujen) tapausten kanssa.",
         "<strong>25–45 min:</strong> Käytännön demonstraatio – kolme työkalua, kolme käyttötapausta, kolme eri profiilia.",
         "<strong>45–75 min:</strong> Parityöskentely – kukin pari mukauttaa olemassa olevan materiaalin tietylle profiilille.",
         "<strong>75–85 min:</strong> Nopea jakaminen – kukin pari esittelee tuotoksensa minuutissa.",
@@ -5513,8 +5513,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dokumentoi epäviralliset havainnot oppilaista, joilla voi olla täyttämättömiä tarpeita, lähtökohta mahdollisille jatkotoimille.",
       ]},
       { items: [
-        "Kun ryhmäkohtainen tuki ei riitä, siirrytään oppilaskohtaisiin tukitoimiin: oppimissuunnitelma, moniammatillinen yhteistyö ja oppilashuolto.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
-        "Vaativimmista tukitoimista tehdään hallintopäätös. Ennen 1.8.2025 tehdyt erityisen tuen päätökset ja HOJKS:t olivat voimassa siihen asti, kunnes ne tarkistettiin uuden lain mukaisiksi, viimeistään 31.8.2026.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Kun ryhmäkohtainen tuki ei riitä, arvioidaan oppilaskohtaisen tuen tarve (20 d §) ja laaditaan suunnitelma tuen toteuttamisesta (20 e §).<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Oppilaskohtaisista tukitoimista tehdään aina päätös (20 f §). Ennen 1.8.2025 tehdyt erityisen tuen päätökset ja HOJKS:t olivat voimassa siihen asti, kunnes ne tarkistettiin uuden lain mukaisiksi, viimeistään 31.8.2026.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Oppilashuoltoryhmä koordinoi tukitoimia ja neuvoo opettajia.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Psykologinen arviointi tarvittaessa tuen tarpeen selvittämiseksi.",
       ]},
@@ -5524,21 +5524,21 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dokumentoi edistyneen osaamisen merkit ja sisällytä haasteelliset tehtävät suunnitteluun.",
       ]},
       { items: [
-        "Maahanmuuttajataustaiset oppilaat: valmistava opetus (enintään 1 lv), suomi toisena kielenä (S2), oman äidinkielen opetus.",
+        "Maahanmuuttajataustaiset oppilaat: valmistava opetus (1 lv), jonka jälkeen kunta voi 1.8.2026 alkaen järjestää ulkomailla syntyneille enintään vuoden lisäopetusta, suomi toisena kielenä (S2), oman äidinkielen opetus.",
         "Kotoutumissuunnitelma, oppilaan koulunkäynnin tuki maahanmuuttovaiheessa.",
         "Kielimuuri on selkeästi erotettava oppimisvaikeuksista, oppilasta ei tule ohjata arviointiin pelkästään kielen vuoksi.",
         "Monikulttuurinen ohjaaja voi tukea kodin ja koulun välistä yhteistyötä.",
       ]},
       { items: [
         "Pikaohjeet: Perusopetuslaki 628/1998 muutoksineen (1090/2024), ryhmäkohtainen ja oppilaskohtainen tuki, oppilashuolto, S2-opetus, valmistava opetus.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Tärkeät asiakirjat: oppimissuunnitelma, oppilashuollon kirjaukset, koulun inklusiivinen oppimissuunnitelma. HOJKS ei enää ole voimassa oleva asiakirja uudistuksen jälkeen.",
+        "Tärkeät asiakirjat: suunnitelma oppilaskohtaisen tuen toteuttamisesta, tukea koskeva päätös, oppilashuollon kirjaukset. HOJKS ei enää ole voimassa oleva asiakirja uudistuksen jälkeen.",
         "Ensimmäinen askel huolen herätessä: dokumentoi, keskustele erityisopettajan kanssa, ota yhteyttä huoltajiin, tässä järjestyksessä.",
         "Tietosuoja: kaikki oppilastukitiedot ovat GDPR:n ja tietosuojalain alaisia; älä jaa arkaluonteisia tietoja oppilashuoltoryhmän ulkopuolelle ilman suostumusta.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
     ],
     references: [
       "<em>YK:n yleissopimus vammaisten henkilöiden oikeuksista</em> (YK, 2006), jonka Suomi ratifioi vuonna 2016; sen 24 artikla turvaa oikeuden inklusiiviseen koulutukseen. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
-      "<em>Perusopetuslaki 628/1998</em>; velvoittaa antamaan jokaiselle oppilaalle riittävän tuen ja sisältää kolmiportaisen tuen (yleinen, tehostettu ja erityinen tuki) sekä henkilökohtaisen opetuksen järjestämistä koskevan suunnitelman (HOJKS). <a href=\"https://www.finlex.fi/fi/laki/ajantasa/1998/19980628\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
+      "<em>Perusopetuslaki 628/1998</em>, muutettu lailla 1090/2024; tuki annetaan ryhmäkohtaisina tukimuotoina (20 b §) ja oppilaskohtaisina tukitoimina (20 c–20 f §). <a href=\"https://www.finlex.fi/fi/laki/ajantasa/1998/19980628\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
       "<em>Oppilas- ja opiskelijahuoltolaki 1287/2013</em>; sääntelee monialaista oppilashuoltoa ja oppilashuoltoryhmän toimintaa kouluissa. <a href=\"https://www.finlex.fi/fi/laki/ajantasa/2013/20131287\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
       "<em>Tietosuojalaki 1050/2018</em>, joka täydentää ja täsmentää Euroopan unionin yleistä tietosuoja-asetusta (GDPR / asetus (EU) 2016/679). <a href=\"https://www.finlex.fi/fi/laki/ajantasa/2018/20181050\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
     ] },
@@ -5708,10 +5708,10 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     autismo: { sections: [
       { items: [
         "Ťažkosti s neohlásenými zmenami — zmena rozvrhu, učebne, suplujúceho učiteľa.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Doslovná komunikácia — uniká jej nuansa, irónia, idiomatické výrazy.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Doslovná komunikácia — unikajú mu nuansy, irónia, idiomatické výrazy.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Zmyslová citlivosť — žiarivkové svetlo, hluk v pozadí, etikety na oblečení môžu byť neznesiteľné.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Zamerané a hlboké záujmy o konkrétne témy — spojené s kognitívnym štýlom orientovaným na detail.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-4\">4</a></sup>",
-        "Pri preťažení môže pôsobiť nezaujato alebo odťažito, no nie vypnuto.",
+        "Môže pôsobiť nezúčastnene alebo odťažito, keď je preťažený — nie je „vypnutý“.",
       ]},
       { items: [
         "<strong>Nie je</strong> lineárnou škálou („viac“ alebo „menej“ autistický) — je to viacrozmerný profil s odlišnými profilmi podpory v každej oblasti.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
@@ -5865,14 +5865,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Údaje maloletých osôb podliehajú zvýšenej ochrane (čl. 8 GDPR). Súhlas zákonných zástupcov je povinný.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Údaje maloletých osôb podliehajú zvýšenej ochrane (čl. 8 GDPR). Ak je online služba založená na súhlase, pod vnútroštátnou vekovou hranicou (13 až 16 rokov) ho dávajú zákonní zástupcovia; škola musí mať vždy právny základ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Overte, kde nástroj uchováva údaje — na európskych serveroch, mimoeurópskych, anonymizovane alebo nie.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Do nástrojov generatívnej AI nikdy nevkladajte celé mená, adresy, identifikačné čísla ani klinické diagnózy.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Rozlišujte inštitucionálne používanie (zmluvu uzatvára škola) od osobného používania učiteľa (individuálna zodpovednosť).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Rozpoznávanie emócií je v školskom prostredí <strong>zakázané</strong> — na všetkých stupňoch, prezenčne aj online, bez ohľadu na vek žiakov. Jedinou výnimkou je použitie zo zdravotných alebo bezpečnostných dôvodov (čl. 5 ods. 1 písm. f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Štyri školské použitia sú klasifikované ako <strong>vysokorizikové</strong>: prijímanie, hodnotenie výsledkov vzdelávania, rozhodovanie o úrovni vzdelávania, ku ktorej má žiak prístup, a monitorovanie zakázaného správania počas testov. Povinnosti platia od 2. decembra 2027 (príloha III bod 3): pôvodný termín, 2. augusta 2026, bol odložený balíkom Digital Omnibus EÚ, prijatým v júni 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Štyri školské použitia sú klasifikované ako <strong>vysokorizikové</strong>: prijímanie, hodnotenie výsledkov vzdelávania, rozhodovanie o úrovni vzdelávania, ku ktorej má žiak prístup, a monitorovanie zakázaného správania počas testov. Povinnosti platia od 2. decembra 2027 (príloha III bod 3): pôvodný termín, 2. augusta 2026, bol odložený nariadením (EÚ) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Transparentnosť: kto komunikuje so systémom AI, musí o tom byť informovaný a obsah vytvorený AI musí byť takto označený (čl. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Škola je <em>nasadzujúci subjekt</em>: musí prijať opatrenia na podporu rozvoja gramotnosti zamestnancov v oblasti AI (čl. 4) — bez povinnosti zaručiť určitú úroveň každej osobe — a pri vysokorizikových nástrojoch vykonať posúdenie vplyvu na základné práva (čl. 27) popri posúdení vplyvu na ochranu údajov podľa GDPR (čl. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -5883,7 +5883,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Cieľom je posilniť autonómiu žiaka, nie nahradiť kognitívnu prácu, ktorá ju rozvíja.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Rozlišujte <strong>nástroj prístupu</strong> (text-to-speech pre žiaka s dyslexiou) od <strong>nástroja náhrady</strong> (ChatGPT píšuci sloh).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Rozlišujte <strong>nástroj prístupu</strong> (prevod textu na reč pre žiaka s dyslexiou) od <strong>nástroja náhrady</strong> (ChatGPT píšuci sloh).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Pravidelne vyhodnocujte: rozvíja žiak kompetenciu, alebo si rozvíja závislosť od nástroja?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -5911,7 +5911,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Uvedenie do problému — heterogénna trieda a prečo „viac toho istého“ nefunguje.",
-        "<strong>10–25 min:</strong> Mapa profilov — predstavenie šiestich kariet Farol s reálnymi (anonymizovanými) prípadmi.",
+        "<strong>10–25 min:</strong> Mapa profilov — predstavenie siedmich kariet Farol s reálnymi (anonymizovanými) prípadmi.",
         "<strong>25–45 min:</strong> Praktická ukážka — tri nástroje, tri prípady použitia, tri odlišné profily.",
         "<strong>45–75 min:</strong> Práca vo dvojiciach — každá dvojica prispôsobí existujúci materiál konkrétnemu profilu.",
         "<strong>75–85 min:</strong> Rýchle zdieľanie — každá dvojica predstaví svoj výtvor za 1 minútu.",
@@ -5931,7 +5931,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "<strong>Zákon č. 245/2008 Z.z.</strong> (Školský zákon) tvorí základný rámec vzdelávania žiakov so špeciálnymi výchovno-vzdelávacími potrebami (ŠVVP); inkluzívne vzdelávanie je štátnou politikou.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "<strong>Vyhláška č. 325/2008 Z. z.</strong> o školských zariadeniach výchovného poradenstva a prevencie upravuje činnosť poradenských zariadení.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Vyhláška č. 24/2022 Z. z.</strong> o zariadeniach poradenstva a prevencie upravuje činnosť poradenských zariadení; od 1. januára 2023 nahradila vyhlášku č. 325/2008 Z. z.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Slovensko ratifikovalo Dohovor OSN o právach osôb so zdravotným postihnutím; školy sú povinné vytvárať inkluzívne podmienky.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Novela školského zákona účinná od 1. januára 2026 zavádza do zákona č. 245/2008 Z. z. pojem inkluzívne vzdelávanie a školský podporný tím. Školy mali do 31. augusta 2026 doplniť do školského vzdelávacieho programu kapitolu o systéme podpory žiakov."
       ]},
@@ -5942,8 +5942,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Centrum poradenstva a prevencie (CPP) vykonáva odbornú diagnostiku a vydáva odporúčania pre školu.",
-        "Individuálny vzdelávací program (IVP) vypracúva škola v spolupráci s CPP a rodičmi; je záväzný pre všetkých vyučujúcich.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Pedagogický asistent môže byť pridelený žiakom s vyššími potrebami na základe odporúčania CPP.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Individuálny vzdelávací program (IVP) vypracúva škola v spolupráci s CPP a rodičmi; je záväzný pre všetkých vyučujúcich.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Pedagogický asistent: novela školského zákona č. 359/2026 Z. z., účinná prevažne od 1. januára 2027, ho v materských a základných školách zaraďuje medzi všeobecné podporné opatrenia.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Špeciálny pedagóg v škole alebo v CPP koordinuje podporu a metodicky usmerňuje ostatných učiteľov.",
       ]},
       { items: [
@@ -5952,23 +5952,23 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "V praxi je identifikácia nadania nedostatočná, CPP môže vykonať hodnotenie a odporučiť vhodné opatrenia.",
       ]},
       { items: [
-        "Metodické usmernenie MŠVVaŠ SR upravuje vzdelávanie žiakov cudzincov a žiakov neovládajúcich slovenský jazyk.",
+        "Metodické usmernenie MŠVVaM SR upravuje vzdelávanie žiakov cudzincov a žiakov neovládajúcich slovenský jazyk.",
         "Slovenčina ako cudzí jazyk je dostupná ako podpora; jazykové kurzy štátneho jazyka sú určené pre žiakov s nulovou alebo minimálnou znalosťou slovenčiny.",
         "Jazyková bariéra nie je dôvodom na zaradenie do špeciálneho vzdelávania, pred odoslaním na odborné vyšetrenie je potrebné vylúčiť jazykovú príčinu ťažkostí.",
       ]},
       { items: [
         "<strong>Zákon č. 245/2008 Z.z.</strong>, základný rámec vzdelávania žiakov so ŠVVP.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "<strong>Vyhláška č. 325/2008 Z. z.</strong>, školské zariadenia poradenstva a prevencie.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Vyhláška č. 24/2022 Z. z.</strong>, zariadenia poradenstva a prevencie.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>CPP</strong>, centrum poradenstva a prevencie.",
-        "<strong>IVP</strong>, individuálny výchovno-vzdelávací program.",
-        "<strong>Ochrana údajov</strong>: údaje žiakov podliehajú GDPR a zákonu č. 18/2018 Z.z. o ochrane osobných údajov; citlivé informácie nezdieľať mimo tímu bez súhlasu.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "<strong>IVP</strong>, individuálny vzdelávací program.",
+        "<strong>Ochrana údajov</strong>: údaje žiakov podliehajú GDPR a od 1. januára 2027 zákonu č. 339/2026 Z. z. o ochrane osobných údajov, ktorý nahrádza zákon č. 18/2018 Z. z.; citlivé informácie nezdieľať mimo tímu bez súhlasu.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
     ],
     references: [
       "<em>Dohovor OSN o právach osôb so zdravotným postihnutím</em> (2006), ratifikovaný Slovenskou republikou (č. 317/2010 Z.z.); článok 24 zakotvuje právo na inkluzívne vzdelávanie. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
       "<em>Zákon č. 245/2008 Z. z. o výchove a vzdelávaní (školský zákon) a o zmene a doplnení niektorých zákonov</em>; základný rámec vzdelávania žiakov so špeciálnymi výchovno-vzdelávacími potrebami i nadaných žiakov (§ 105–106). <a href=\"https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2008/245/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
-      "<em>Vyhláška Ministerstva školstva SR č. 325/2008 Z. z. o školských zariadeniach výchovného poradenstva a prevencie</em>, upravujúca podmienky vzdelávania žiakov so špeciálnymi výchovno-vzdelávacími potrebami a činnosť CPP. <a href=\"https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2008/325/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
-      "<em>Zákon č. 18/2018 Z. z. o ochrane osobných údajov a o zmene a doplnení niektorých zákonov</em>, v nadväznosti na všeobecné nariadenie o ochrane údajov (GDPR). <a href=\"https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2018/18/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
+      "<em>Vyhláška Ministerstva školstva, vedy, výskumu a športu SR č. 24/2022 Z. z. o zariadeniach poradenstva a prevencie</em> (v znení neskorších predpisov), upravujúca činnosť centier poradenstva a prevencie (CPP). <a href=\"https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2022/24/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
+      "<em>Zákon č. 339/2026 Z. z. o zabezpečení ochrany fyzických osôb pri spracúvaní osobných údajov a o zmene a doplnení niektorých zákonov (zákon o ochrane osobných údajov)</em>, účinný od 1. januára 2027, v nadväznosti na všeobecné nariadenie o ochrane údajov (GDPR). <a href=\"https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2026/339/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
     ] },
     diferenciacao: { sections: [
       { items: [
@@ -6138,7 +6138,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Szó szerinti kommunikáció — nem érzékeli az árnyalatokat, az iróniát, az idiomatikus kifejezéseket.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Szenzoros érzékenység — a fénycső fénye, a háttérzaj, a ruhacímkék elviselhetetlenek lehetnek.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Bizonyos témák iránti összpontosított és mély érdeklődés — a részletekre összpontosító kognitív stílushoz kapcsolódóan.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-4\">4</a></sup>",
-        "Túlterheltség esetén érdektelennek vagy távolságtartónak tűnhet, nem pedig kikapcsoltnak.",
+        "Érdektelennek vagy távolságtartónak tűnhet, amikor túlterhelt — nem „kapcsolt ki”.",
       ]},
       { items: [
         "<strong>Nem</strong> egy lineáris skála („inkább” vagy „kevésbé” autista) — hanem egy többdimenziós profil, minden területen eltérő támogatási profillal.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
@@ -6292,14 +6292,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "A kiskorúak adatai fokozott védelem alá esnek (GDPR 8. cikk). A gondviselők hozzájárulása kötelező.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "A kiskorúak adatai fokozott védelem alá esnek (GDPR 8. cikk). Ha egy online szolgáltatás hozzájáruláson alapul, a nemzeti korhatár (13–16 év) alatt azt a gondviselő adja meg; az iskolának mindig rendelkeznie kell jogalappal.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ellenőrizze, hol tárolja az eszköz az adatokat — európai vagy nem európai szervereken, anonimizálva vagy sem.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Soha ne adjon meg teljes neveket, lakcímeket, azonosító számokat vagy klinikai diagnózisokat generatív MI-eszközökben.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Különböztesse meg az intézményi használatot (az iskola szerződést köt) a pedagógus személyes használatától (egyéni felelősség).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Az érzelemfelismerés <strong>tilos</strong> oktatási környezetben — minden szinten, jelenléti és online formában egyaránt, a tanulók életkorától függetlenül. Az egyetlen kivétel az orvosi vagy biztonsági célú használat (5. cikk (1) bekezdés f) pont).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Négy iskolai alkalmazás minősül <strong>nagy kockázatúnak</strong>: felvétel, tanulási eredmények értékelése, az elérhető képzési szintről szóló döntés, valamint a vizsgák alatti tiltott magatartás észlelése. A kötelezettségek 2027. december 2-tól alkalmazandók (III. melléklet 3. pont): az eredeti határidőt, 2026. augusztus 2-át, az EU Digital Omnibus csomagja halasztotta el, amelyet 2026 júniusában fogadtak el.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Négy iskolai alkalmazás minősül <strong>nagy kockázatúnak</strong>: felvétel, tanulási eredmények értékelése, az elérhető képzési szintről szóló döntés, valamint a vizsgák alatti tiltott magatartás észlelése. A kötelezettségek 2027. december 2-tól alkalmazandók (III. melléklet 3. pont): az eredeti határidőt, 2026. augusztus 2-át, az (EU) 2026/1744 rendelet (Digital Omnibus) halasztotta el.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Átláthatóság: aki MI-rendszerrel lép kapcsolatba, arról tájékoztatni kell, az MI által generált tartalmat pedig ilyenként kell megjelölni (50. cikk).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Az iskola az <em>alkalmazó</em>: intézkedéseket kell hoznia a személyzet MI-jártasságának fejlesztése érdekében (4. cikk) — anélkül, hogy minden egyes személynek meghatározott szintet kellene garantálnia —, és nagy kockázatú eszközök esetén alapjogi hatásvizsgálatot kell végeznie (27. cikk) a GDPR által előírt adatvédelmi hatásvizsgálat mellett (35. cikk).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -6310,7 +6310,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "A cél a tanuló önállóságának növelése, nem pedig az őt fejlesztő kognitív munka helyettesítése.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Különböztesse meg a <strong>hozzáférési eszközt</strong> (text-to-speech egy diszlexiás tanuló számára) a <strong>helyettesítő eszköztől</strong> (a ChatGPT írja meg a fogalmazást).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Különböztesse meg a <strong>hozzáférési eszközt</strong> (szövegfelolvasó egy diszlexiás tanuló számára) a <strong>helyettesítő eszköztől</strong> (a ChatGPT írja meg a fogalmazást).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Rendszeresen értékelje: a tanuló kompetenciát fejleszt, vagy függőséget alakít ki az eszköztől?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -6338,7 +6338,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 perc:</strong> Keretezés — a heterogén osztály problémája, és hogy miért nem működik a „még több ugyanabból”.",
-        "<strong>10–25 perc:</strong> A profilok térképe — a Farol hat kártyájának bemutatása valós (anonimizált) esetekkel.",
+        "<strong>10–25 perc:</strong> A profilok térképe — a Farol hét kártyájának bemutatása valós (anonimizált) esetekkel.",
         "<strong>25–45 perc:</strong> Gyakorlati bemutató — három eszköz, három felhasználási eset, három különböző profil.",
         "<strong>45–75 perc:</strong> Páros munka — minden pár egy meglévő anyagot igazít egy konkrét profilhoz.",
         "<strong>75–85 perc:</strong> Gyors megosztás — minden pár 1 perc alatt bemutatja az elkészült anyagát.",
@@ -6360,7 +6360,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "A 2011. évi CXC. törvény a nemzeti köznevelésről (Nkt.) meghatározza a sajátos nevelési igényű (SNI) tanulók oktatásának alapelveit és intézményi kötelezettségeit.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "A 32/2012. (X. 8.) EMMI rendelet az SNI tanulók iskolai oktatásának irányelvéről részletesen szabályozza a különböző fogyatékossági típusokhoz szükséges feltételeket.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Magyarország ratifikálta az ENSZ Egyezményt a fogyatékossággal élők jogairól; az inkluzív oktatás állami célkitűzés.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "A köznevelési törvényt a 2026. évi XLVII. törvény módosította. Érdemes a hatályos, egységes szerkezetű szöveget megnézni, különösen a mentesítések körét, mert a módosítás érinti, hogy azok kikre vonatkoznak."
+        "A köznevelési törvényt 2026-ban többször módosították: a 2026. évi XLVII. törvény augusztusban az intézmények szakmai önállóságát bővítette, a 2026. december 22-én elfogadott módosítás pedig az iskolakezdés halasztásának szabályait érinti. Mindig a hatályos, egységes szerkezetű szöveget nézze meg."
       ]},
       { items: [
         "A differenciált oktatás és adaptív pedagógia minden pedagógus kötelessége diagnózis nélkül is, az intézmény köteles befogadó környezetet biztosítani.",
@@ -6374,12 +6374,12 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "A szülő/gondviselő aláírása kötelező az egyéni fejlesztési terven; éves felülvizsgálat szükséges.",
       ]},
       { items: [
-        "Az Nkt. 4. § 25. pontja alapján a tehetséggondozás az iskola kötelessége; a MATEHETSZ Tehetségpont hálózat módszertani támogatást nyújt.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Az Nkt. 4. § 13–14. pontja a kiemelten tehetséges tanulót a különleges bánásmódot igénylők közé sorolja, tehetséggondozása az iskola feladata; a MATEHETSZ Tehetségpont hálózat módszertani támogatást nyújt.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Évfolyamugrás az Nkt. alapján lehetséges; az iskola döntése, amelyhez a szülő és a tanuló hozzájárulása szükséges.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "A tehetséges tanulók azonosítása és támogatása a gyakorlatban hiányos, a szakértői bizottság tehetségdiagnosztikát végezhet.",
       ]},
       { items: [
-        "Az Nkt. 45. § alapján felkészítő foglalkozás szervezhető a magyar nyelvet nem ismerő tanulók számára az iskolakezdés előtt vagy az első időszakban.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Az Nkt. 92. §-a alapján a tanköteles korú nem magyar állampolgár tanuló (például menekült, oltalmazott, menedékes) a magyar tanulókkal azonos feltételekkel vehet részt az iskolai oktatásban.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "A magyar mint idegen nyelv (MID) oktatása elérhető, koordinálja az Oktatási Hivatal; nem állítható ki SNI-vélemény kizárólag a nyelvi akadály alapján.",
         "A szülőkkel való kommunikációhoz szükséges esetén tolmács igénybevétele a befogadó iskola felelőssége.",
       ]},
@@ -6389,7 +6389,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "<strong>szakértői bizottság</strong>, Pedagógiai Szakszolgálat, szakértői vizsgálatokhoz.",
         "<strong>Egyéni fejlesztési terv (EFT)</strong>, kötelező dokumentum SNI tanulóknál.",
         "<strong>MID</strong>, magyar mint idegen nyelv program.",
-        "BTMN (beilleszkedési, tanulási, magatartási nehézség): a pedagógiai szakszolgálat szakértői véleménye alapján fejlesztő pedagógiai ellátás jár, és egyes tantárgyakból az értékelés alóli mentesítés kérhető (Nkt. 56. §) — az SNI-nél enyhébb, de külön kategória.",
+        "BTMN (beilleszkedési, tanulási, magatartási nehézség): a pedagógiai szakszolgálat szakértői véleménye alapján fejlesztő pedagógiai ellátás jár. Az értékelés és minősítés alóli mentesítés (Nkt. 56. § (1)) viszont csak SNI-tanulónak adható — a BTMN külön, enyhébb kategória.",
       ]},
     ],
     references: [
@@ -6397,7 +6397,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "<em>2011. évi CXC. törvény a nemzeti köznevelésről</em> (Nkt.); a köznevelési rendszer alaptörvénye, amely meghatározza a sajátos nevelési igényű (SNI) tanulók oktatásának alapelveit, a tehetséggondozást és az intézményi kötelezettségeket.",
       "<em>32/2012. (X. 8.) EMMI rendelet a Sajátos nevelési igényű gyermekek óvodai nevelésének irányelve és a Sajátos nevelési igényű tanulók iskolai oktatásának irányelve kiadásáról</em>; részletesen szabályozza az egyes fogyatékossági típusokhoz szükséges feltételeket.",
       "<em>15/2013. (II. 26.) EMMI rendelet a pedagógiai szakszolgálati intézmények működéséről</em>; szabályozza a Pedagógiai Szakszolgálat (szakértői bizottság) szakértői vizsgálatát és a szakértői vélemény kiadását.",
-      "<em>2011. évi CXII. törvény az információs önrendelkezési jogról és az információszabadságról</em> (Infotv.), az általános adatvédelmi rendelet (GDPR) hazai kiegészítője; a tanulók adatai csak hozzájárulással kezelhetők és oszthatók meg.",
+      "<em>2011. évi CXII. törvény az információs önrendelkezési jogról és az információszabadságról</em> (Infotv.), az általános adatvédelmi rendelet (GDPR) hazai kiegészítője; az iskola a tanulók adatait törvényi felhatalmazás alapján (Nkt. 41. §), azon túl csak hozzájárulással kezelheti.",
     ] },
     diferenciacao: { sections: [
       { items: [
@@ -6508,7 +6508,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Κατάτμηση των οδηγιών: μία κάθε φορά, γραπτά στον πίνακα, με καθορισμένο χρόνο — μειώνει το φορτίο στην εργαζόμενη μνήμη.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Επιτρέψτε νόμιμη κίνηση (μοίρασμα υλικών, καθάρισμα του πίνακα, μεταφορά μηνυμάτων).",
+        "Επιτρέψτε δικαιολογημένη κίνηση (μοίρασμα υλικών, καθάρισμα του πίνακα, μεταφορά μηνυμάτων).",
         "Μειώστε τα ανταγωνιστικά ερεθίσματα (θέση μακριά από το παράθυρο, την πόρτα, την πιο θορυβώδη ομάδα).",
         "Άμεση και συχνή θετική ενίσχυση: στη ΔΕΠΥ η ευαισθησία στην ανταμοιβή είναι αλλοιωμένη (αποστροφή προς την αναμονή), επομένως οι άμεσες ανταμοιβές λειτουργούν καλύτερα από τις μεταγενέστερες.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
@@ -6519,7 +6519,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Αν προτείνετε αξιολόγηση, παρουσιάστε την ως πόρο, όχι ως τιμωρία: «υπάρχει υποστήριξη που μπορεί να τον/την βοηθήσει πολύ» αντί για «πρέπει να αξιολογηθεί».",
       ]},
       { items: [
-        "Επίμονη παραβατική συμπεριφορά παρά τις προσαρμογές στην τάξη.",
+        "Επίμονες δυσκολίες συμπεριφοράς παρά τις προσαρμογές στην τάξη.",
         "Σημάδια κοινωνικού αποκλεισμού από τους συνομηλίκους.",
         "Σημάδια συννοσηρότητας (άγχος, κατάθλιψη, εναντιωματική διαταραχή) — συχνά στη ΔΕΠΥ και τα οποία δικαιολογούν παραπομπή.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -6721,14 +6721,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Τα δεδομένα ανηλίκων υπόκεινται σε ενισχυμένη προστασία (Άρθρο 8 ΓΚΠΔ). Η συγκατάθεση των κηδεμόνων είναι υποχρεωτική.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Τα δεδομένα ανηλίκων υπόκεινται σε ενισχυμένη προστασία (Άρθρο 8 ΓΚΠΔ). Όταν μια διαδικτυακή υπηρεσία βασίζεται στη συγκατάθεση, κάτω από το εθνικό όριο ηλικίας (13 έως 16 ετών) τη δίνουν οι κηδεμόνες· το σχολείο χρειάζεται πάντα νομική βάση.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ελέγξτε πού αποθηκεύει τα δεδομένα το εργαλείο — σε ευρωπαϊκούς ή μη ευρωπαϊκούς διακομιστές, ανωνυμοποιημένα ή όχι.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Μην εισάγετε ποτέ πλήρη ονόματα, διευθύνσεις, αριθμούς ταυτότητας ή κλινικές διαγνώσεις σε εργαλεία παραγωγικής ΤΝ.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Διακρίνετε τη θεσμική χρήση (το σχολείο υπογράφει σύμβαση) από την προσωπική χρήση του εκπαιδευτικού (ατομική ευθύνη).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Η αναγνώριση συναισθημάτων <strong>απαγορεύεται</strong> στο εκπαιδευτικό πλαίσιο — σε όλες τις βαθμίδες, διά ζώσης ή διαδικτυακά, ανεξαρτήτως ηλικίας των μαθητών. Η μόνη εξαίρεση είναι η χρήση για ιατρικούς λόγους ή λόγους ασφάλειας (άρθρο 5 παρ. 1 στοιχ. στ).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Τέσσερις σχολικές χρήσεις κατατάσσονται ως <strong>υψηλού κινδύνου</strong>: εισαγωγή, αξιολόγηση μαθησιακών αποτελεσμάτων, απόφαση για το επίπεδο εκπαίδευσης στο οποίο έχει πρόσβαση ο μαθητής και παρακολούθηση απαγορευμένης συμπεριφοράς κατά τις εξετάσεις. Οι υποχρεώσεις ισχύουν από τις 2 Δεκεμβρίου 2027 (παράρτημα III, σημείο 3): η αρχική προθεσμία, η 2α Αυγούστου 2026, αναβλήθηκε από το πακέτο Digital Omnibus της ΕΕ, που εγκρίθηκε τον Ιούνιο του 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Τέσσερις σχολικές χρήσεις κατατάσσονται ως <strong>υψηλού κινδύνου</strong>: εισαγωγή, αξιολόγηση μαθησιακών αποτελεσμάτων, απόφαση για το επίπεδο εκπαίδευσης στο οποίο έχει πρόσβαση ο μαθητής και παρακολούθηση απαγορευμένης συμπεριφοράς κατά τις εξετάσεις. Οι υποχρεώσεις ισχύουν από τις 2 Δεκεμβρίου 2027 (παράρτημα III, σημείο 3): η αρχική προθεσμία, η 2α Αυγούστου 2026, αναβλήθηκε με τον Κανονισμό (ΕΕ) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Διαφάνεια: όποιος αλληλεπιδρά με σύστημα ΤΝ πρέπει να ενημερώνεται σχετικά, και το περιεχόμενο που παράγεται από ΤΝ πρέπει να επισημαίνεται ως τέτοιο (άρθρο 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Το σχολείο είναι ο <em>φορέας εφαρμογής</em>: οφείλει να λαμβάνει μέτρα για την υποστήριξη της ανάπτυξης της παιδείας του προσωπικού στην ΤΝ (άρθρο 4) — χωρίς να χρειάζεται να εγγυάται συγκεκριμένο επίπεδο σε κάθε άτομο — και, για εργαλεία υψηλού κινδύνου, να διενεργεί εκτίμηση επιπτώσεων στα θεμελιώδη δικαιώματα (άρθρο 27), παράλληλα με την εκτίμηση αντικτύπου στην προστασία δεδομένων που απαιτεί ο ΓΚΠΔ (άρθρο 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -6738,8 +6738,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Τα μοντέλα «πρόβλεψης ακαδημαϊκού κινδύνου» είναι ιδιαίτερα προβληματικά — συχνά αναπαράγουν υφιστάμενες ανισότητες αντί να εντοπίζουν ανάγκες.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
-        "Ο στόχος είναι να αυξηθεί η αυτονομία του μαθητή, όχι να αντικατασταθεί η νοητική εργασία που τον αναπτύσσει.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Διακρίνετε το <strong>εργαλείο πρόσβασης</strong> (text-to-speech για μαθητή με δυσλεξία) από το <strong>εργαλείο υποκατάστασης</strong> (ChatGPT που γράφει την έκθεση).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Ο στόχος είναι να αυξηθεί η αυτονομία του μαθητή, όχι να αντικατασταθεί η νοητική εργασία που την αναπτύσσει.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "Διακρίνετε το <strong>εργαλείο πρόσβασης</strong> (μετατροπή κειμένου σε ομιλία για μαθητή με δυσλεξία) από το <strong>εργαλείο υποκατάστασης</strong> (ChatGPT που γράφει την έκθεση).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Αξιολογείτε τακτικά: ο μαθητής αναπτύσσει δεξιότητα ή αναπτύσσει εξάρτηση από το εργαλείο;<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -6767,7 +6767,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Πλαισίωση — το πρόβλημα της ετερογενούς τάξης και γιατί «περισσότερο από το ίδιο» δεν λειτουργεί.",
-        "<strong>10–25 min:</strong> Χάρτης των προφίλ — παρουσίαση των έξι καρτών του Farol, με πραγματικά περιστατικά (ανωνυμοποιημένα).",
+        "<strong>10–25 min:</strong> Χάρτης των προφίλ — παρουσίαση των επτά καρτών του Farol, με πραγματικά περιστατικά (ανωνυμοποιημένα).",
         "<strong>25–45 min:</strong> Πρακτική επίδειξη — τρία εργαλεία, τρεις περιπτώσεις χρήσης, τρία διαφορετικά προφίλ.",
         "<strong>45–75 min:</strong> Εργασία σε ζευγάρια — κάθε ζευγάρι προσαρμόζει ένα υπάρχον υλικό σε ένα συγκεκριμένο προφίλ.",
         "<strong>75–85 min:</strong> Γρήγορος διαμοιρασμός — κάθε ζευγάρι παρουσιάζει το προϊόν του σε 1 λεπτό.",
@@ -6789,7 +6789,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ο Νόμος 3699/2008 για την Ειδική Αγωγή και Εκπαίδευση αποτελεί το βασικό νομοθετικό πλαίσιο για μαθητές με αναπηρία ή/και ειδικές εκπαιδευτικές ανάγκες στην Ελλάδα.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Ο Νόμος 4823/2021 (αναβάθμιση σχολείου) ενισχύει τις δομές υποστήριξης και θεσμοθετεί τα ΚΕΔΑΣΥ ως κεντρικά σημεία συντονισμού.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Η Ελλάδα έχει κυρώσει τη Σύμβαση ΟΗΕ για τα δικαιώματα ατόμων με αναπηρία· η συμπεριληπτική εκπαίδευση είναι κρατική πολιτική.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Ο ν. 3699/2008 ισχύει με τροποποιήσεις· η πιο πρόσφατη κωδικοποίηση ενσωματώνει τον ν. 5224/2025. Ελέγχετε πάντα την κωδικοποιημένη μορφή του άρθρου, όχι το αρχικό κείμενο του 2008."
+        "Ο ν. 3699/2008 ισχύει με τροποποιήσεις, μεταξύ άλλων από τον ν. 5224/2025. Ο ν. 5367/2026 (ΦΕΚ Α΄ 212/11.12.2026) προβλέπει ηλεκτρονικές αιτήσεις στα ΚΕΔΑΣΥ και ψηφιακό φάκελο μαθητή. Ελέγχετε πάντα την κωδικοποιημένη μορφή του άρθρου, όχι το αρχικό κείμενο του 2008."
       ]},
       { items: [
         "Η παράλληλη στήριξη και η ενισχυτική διδασκαλία αποτελούν βασικές υποστηρικτικές δομές· οι γενικές προσαρμογές είναι ευθύνη κάθε εκπαιδευτικού χωρίς ειδικά έγγραφα.",
@@ -6799,32 +6799,32 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Τα ΚΕΔΑΣΥ (Κέντρα Διεπιστημονικής Αξιολόγησης, Συμβουλευτικής και Υποστήριξης) αξιολογούν τις εκπαιδευτικές ανάγκες και εκδίδουν γνωματεύσεις.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Το Εξατομικευμένο Πρόγραμμα Εκπαίδευσης (ΕΠΕ) συντάσσεται από τον εκπαιδευτικό παράλληλης στήριξης σε συνεργασία με τον/την εκπαιδευτικό τάξης και τους γονείς.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Ο εκπαιδευτικός παράλληλης στήριξης (ΕΠΣ) παρέχεται σε μαθητές με γνωμάτευση από ΚΕΣΥ· η υπαγωγή σε ειδικό σχολείο αποτελεί έσχατη επιλογή.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Η υπογραφή των γονέων είναι απαραίτητη για το ΑΕΠ και για οποιαδήποτε αλλαγή εκπαιδευτικού πλαισίου.",
+        "Ο εκπαιδευτικός παράλληλης στήριξης παρέχεται σε μαθητές με γνωμάτευση από ΚΕΔΑΣΥ· η υπαγωγή σε ειδικό σχολείο αποτελεί έσχατη επιλογή.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Η υπογραφή των γονέων είναι απαραίτητη για το ΕΠΕ και για οποιαδήποτε αλλαγή εκπαιδευτικού πλαισίου.",
       ]},
       { items: [
-        "Δεν υπάρχει ειδική νομοθεσία για μαθητές με ιδιαίτερες ικανότητες· τα ΚΕΣΥ μπορούν να αξιολογήσουν και να προτείνουν προγράμματα εμπλουτισμού.",
+        "Δεν υπάρχει ειδική νομοθεσία για μαθητές με ιδιαίτερες ικανότητες· τα ΚΕΔΑΣΥ μπορούν να αξιολογήσουν και να προτείνουν προγράμματα εμπλουτισμού.",
         "Η ευέλικτη ζώνη και οι Ολυμπιάδες αποτελούν τα κύρια θεσμικά πλαίσια ανάπτυξης ταλέντων.",
         "Στην πράξη, η αναγνώριση του υψηλού δυναμικού είναι ανεπαρκής, απαιτείται ενεργοποίηση από τον/την εκπαιδευτικό.",
       ]},
       { items: [
-        "Οι τάξεις υποδοχής (ΤΥ Ι & ΤΥ ΙΙ) παρέχουν ελληνόγλωσση εκπαίδευση για νεοαφιχθέντες αλλόγλωσσους μαθητές.",
-        "Το πλαίσιο διαπολιτισμικής εκπαίδευσης (Ν. 2413/1996) υποστηρίζει την ένταξη μαθητών διαφορετικής πολιτισμικής προέλευσης.",
+        "Οι τάξεις υποδοχής (ΤΥ ΖΕΠ Ι & ΙΙ) παρέχουν ελληνόγλωσση εκπαίδευση για νεοαφιχθέντες αλλόγλωσσους μαθητές.",
+        "Το πλαίσιο διαπολιτισμικής εκπαίδευσης (ν. 4415/2016) υποστηρίζει την ένταξη μαθητών διαφορετικής πολιτισμικής προέλευσης.",
         "Το γλωσσικό εμπόδιο δεν αποτελεί λόγο παραπομπής σε ειδική αγωγή, πρέπει πρώτα να αποκλειστούν άλλες αιτίες.",
       ]},
       { items: [
         "<strong>Ν. 3699/2008</strong>, βασικό πλαίσιο ειδικής αγωγής.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "<strong>Ν. 4823/2021</strong>, αναβάθμιση σχολείου, νέα ΚΕΣΥ.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "<strong>ΚΕΣΥ</strong>, Κέντρα Εκπαιδευτικής και Συμβουλευτικής Υποστήριξης.",
-        "<strong>ΑΕΠ</strong>, Ατομικό Εκπαιδευτικό Πρόγραμμα.",
-        "<strong>Τάξεις υποδοχής ΤΥ Ι & ΤΥ ΙΙ</strong>, για αλλόγλωσσους μαθητές.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "<strong>Ν. 4823/2021</strong>, αναβάθμιση σχολείου, τα ΚΕΣΥ έγιναν ΚΕΔΑΣΥ.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>ΚΕΔΑΣΥ</strong>, Κέντρα Διεπιστημονικής Αξιολόγησης, Συμβουλευτικής και Υποστήριξης.",
+        "<strong>ΕΠΕ</strong>, Εξατομικευμένο Πρόγραμμα Εκπαίδευσης.",
+        "<strong>Τάξεις υποδοχής ΤΥ ΖΕΠ Ι & ΙΙ</strong>, για αλλόγλωσσους μαθητές.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
     ],
     references: [
       "<em>Σύμβαση των Ηνωμένων Εθνών για τα Δικαιώματα των Ατόμων με Αναπηρία</em> (CRPD, 2006), που κυρώθηκε από την Ελλάδα με τον <em>Ν. 4074/2012</em>· το άρθρο 24 κατοχυρώνει το δικαίωμα στη συμπεριληπτική εκπαίδευση. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Άνοιγμα πηγής\">↗</a>",
       "<em>Νόμος 3699/2008</em> «Ειδική Αγωγή και Εκπαίδευση ατόμων με αναπηρία ή με ειδικές εκπαιδευτικές ανάγκες»· βασικό νομοθετικό πλαίσιο που προβλέπει την παράλληλη στήριξη και το Εξατομικευμένο Πρόγραμμα Εκπαίδευσης (ΕΠΕ).",
-      "<em>Νόμος 4823/2021</em> «Αναβάθμιση του σχολείου, ενδυνάμωση των εκπαιδευτικών και άλλες διατάξεις»· ενισχύει τις δομές υποστήριξης και θεσμοθετεί τα Κέντρα Εκπαιδευτικής και Συμβουλευτικής Υποστήριξης (ΚΕΣΥ/ΚΕΔΑΣΥ).",
-      "<em>Νόμος 2413/1996</em> για τη Διαπολιτισμική Εκπαίδευση και οι σχετικές υπουργικές αποφάσεις για τις Τάξεις Υποδοχής (ΤΥ Ι & ΤΥ ΙΙ) και τα προγράμματα διαπολιτισμικής αγωγής για αλλόγλωσσους μαθητές.",
+      "<em>Νόμος 4823/2021</em> «Αναβάθμιση του σχολείου, ενδυνάμωση των εκπαιδευτικών και άλλες διατάξεις»· ενισχύει τις δομές υποστήριξης και θεσμοθετεί τα Κέντρα Διεπιστημονικής Αξιολόγησης, Συμβουλευτικής και Υποστήριξης (ΚΕΔΑΣΥ, πρώην ΚΕΣΥ).",
+      "<em>Νόμος 4415/2016</em> για τη διαπολιτισμική εκπαίδευση και <em>Νόμος 3879/2010</em> (άρθρο 26) για τις Ζώνες Εκπαιδευτικής Προτεραιότητας, βάση των Τάξεων Υποδοχής ΖΕΠ Ι και ΙΙ.",
       "<em>Νόμος 4624/2019</em> για την Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα και την εφαρμογή του Γενικού Κανονισμού (ΕΕ) 2016/679 (GDPR)· όλα τα δεδομένα των μαθητών προστατεύονται και δεν κοινοποιούνται χωρίς συγκατάθεση.",
     ] },
     diferenciacao: { sections: [
@@ -6852,7 +6852,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Όταν η διαφοροποίηση μέσα στην τάξη παύει να επαρκεί και ο μαθητής εξακολουθεί να μην έχει πρόσβαση στο πρόγραμμα σπουδών, αυτό είναι ένδειξη ότι μπορεί να χρειάζεται εξειδικευμένη υποστήριξη.",
-        "Η διαφοροποίηση δεν υποκαθιστά τα μέτρα υποστήριξης του σχολείου (ΣΠΟ, θεραπευτές, ειδική αγωγή) — είναι αυτό που συμβαίνει στη γενική τάξη ως συμπλήρωμα.",
+        "Η διαφοροποίηση δεν υποκαθιστά τα μέτρα υποστήριξης του σχολείου (ΚΕΔΑΣΥ, θεραπευτές, ειδική αγωγή) — είναι αυτό που συμβαίνει στη γενική τάξη ως συμπλήρωμα.",
       ]},
     ]},
     avaliacao: { sections: [
@@ -6880,7 +6880,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Χαρισματικότητα: αποφύγετε αξιολογήσεις απλής αναπαραγωγής περιεχομένου — συμπεριλάβετε ερωτήσεις ανάλυσης, σύνθεσης και δημιουργίας.",
       ]},
       { items: [
-        "Όταν, ακόμη και με προσαρμογές στην αξιολόγηση, ο μαθητής δεν καταφέρνει να επιδείξει μάθηση, αυτό είναι ένδειξη ότι μπορεί να υπάρχει ένα βαθύτερο εμπόδιο που πρέπει να διερευνηθεί με το ΣΠΟ.",
+        "Όταν, ακόμη και με προσαρμογές στην αξιολόγηση, ο μαθητής δεν καταφέρνει να επιδείξει μάθηση, αυτό είναι ένδειξη ότι μπορεί να υπάρχει ένα βαθύτερο εμπόδιο που πρέπει να διερευνηθεί με το ΚΕΔΑΣΥ.",
         "Επίμονα μοτίβα (μήνες, όχι ημέρες) συγκεκριμένης δυσκολίας σε έναν τομέα πρέπει να επισημαίνονται επίσημα.",
       ]},
     ]},
@@ -7150,14 +7150,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Данните на непълнолетни лица подлежат на засилена защита (чл. 8 от ОРЗД). Съгласието на лицата, упражняващи родителски права, е задължително.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Данните на непълнолетни лица подлежат на засилена защита (чл. 8 от ОРЗД). Когато онлайн услуга се основава на съгласие, под националната възрастова граница (13–16 години) то се дава от лицата, упражняващи родителски права; училището винаги трябва да има правно основание.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверете къде инструментът съхранява данните — на европейски сървъри, на неевропейски, анонимизирани или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Никога не въвеждайте пълни имена, адреси, идентификационни номера или клинични диагнози в инструменти за генеративен ИИ.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разграничавайте институционалната употреба (училището сключва договор) от личната употреба на преподавателя (индивидуална отговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Разпознаването на емоции е <strong>забранено</strong> в образователна среда — на всички нива, присъствено или онлайн, независимо от възрастта на учениците. Единственото изключение е употребата по медицински съображения или съображения за безопасност (чл. 5, пар. 1, буква е).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Четири училищни приложения са класифицирани като <strong>висок риск</strong>: прием, оценяване на резултатите от обучението, решение за образователното равнище, до което ученикът има достъп, и наблюдение за забранено поведение по време на изпити. Задълженията се прилагат от 2 декември 2027 г. (приложение III, точка 3): първоначалният срок, 2 август 2026 г., беше отложен с пакета Digital Omnibus на ЕС, приет през юни 2026 г.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Четири училищни приложения са класифицирани като <strong>висок риск</strong>: прием, оценяване на резултатите от обучението, решение за образователното равнище, до което ученикът има достъп, и наблюдение за забранено поведение по време на изпити. Задълженията се прилагат от 2 декември 2027 г. (приложение III, точка 3): първоначалният срок, 2 август 2026 г., беше отложен с Регламент (ЕС) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Прозрачност: който взаимодейства със система с ИИ, трябва да бъде уведомен за това, а съдържанието, генерирано от ИИ, трябва да бъде обозначено като такова (чл. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Училището е <em>внедрител</em>: трябва да предприеме мерки в подкрепа на развитието на грамотността по ИИ на персонала (чл. 4) — без да е длъжно да гарантира определено ниво на всеки отделен човек — и за високорисковите инструменти да извърши оценка на въздействието върху основните права (чл. 27), наред с оценката на въздействието върху защитата на данните, изисквана от ОРЗД (чл. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -7168,7 +7168,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Целта е да се увеличи самостоятелността на ученика, а не да се замени когнитивната работа, която я развива.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Разграничавайте <strong>инструмент за достъп</strong> (text-to-speech за ученик с дислексия) от <strong>инструмент за заместване</strong> (ChatGPT, който пише съчинението).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Разграничавайте <strong>инструмент за достъп</strong> (четене на текст на глас за ученик с дислексия) от <strong>инструмент за заместване</strong> (ChatGPT, който пише съчинението).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Оценявайте редовно: ученикът развива ли компетентност, или развива зависимост от инструмента?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -7196,7 +7196,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 мин:</strong> Въведение — проблемът с разнородния клас и защо „повече от същото“ не работи.",
-        "<strong>10–25 мин:</strong> Карта на профилите — представяне на шестте карти на Farol с реални (анонимизирани) случаи.",
+        "<strong>10–25 мин:</strong> Карта на профилите — представяне на седемте карти на Farol с реални (анонимизирани) случаи.",
         "<strong>25–45 мин:</strong> Практическа демонстрация — три инструмента, три случая на употреба, три различни профила.",
         "<strong>45–75 мин:</strong> Работа по двойки — всяка двойка адаптира съществуващ материал към конкретен профил.",
         "<strong>75–85 мин:</strong> Бърз обмен — всяка двойка представя своя продукт за 1 минута.",
@@ -7218,7 +7218,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Законът за предучилищното и училищното образование (ЗПУО, ДВ бр. 79/2015 г.) установява приобщаващото образование като принцип и задължение на всяко училище в България.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Наредбата за приобщаващото образование (ДВ бр. 86/2017 г.) урежда дейността на екипите за подкрепа и видовете подкрепящи мерки.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "България е ратифицирала Конвенцията на ООН за правата на хората с увреждания; приобщаващото образование е национална политика.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Промени в Наредбата за приобщаващото образование влизат в сила от учебната 2026/2027 година, а законопроект за изменение на ЗПУО е внесен в Народното събрание през юни 2026 г. Проверявайте действащата редакция преди да се позовете на текст."
+        "Наредбата за приобщаващото образование е изменена с ПМС № 222 от 23 октомври 2026 г., в сила от деня на обнародването в „Държавен вестник“; ЗПУО също се изменя често. Проверявайте действащата редакция, преди да се позовете на текст."
       ]},
       { items: [
         "Приобщаващото образование се осъществява чрез екипна работа и диференциран подход, всеки учител може да прилага базови адаптации без специален документ.",
@@ -7227,12 +7227,12 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Екипът за подкрепа на личностното развитие (ЕПЛР) в училище координира подкрепата и включва педагог, психолог, логопед и ресурсен учител.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Индивидуалният образователен план (ИОП) се изготвя от ЕПЛР в сътрудничество с родителите и е задължителен за всички преподаватели.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Планът за подкрепа се изготвя от ЕПЛР в сътрудничество с родителите; при нужда се разработват индивидуален учебен план и индивидуални учебни програми.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Регионалният център за подкрепа на процеса на приобщаващото образование (РЦПППО) предоставя специализирана методическа подкрепа.",
-        "Подписът на родителите е задължителен за ИОП; годишен преглед се изисква.",
+        "Родителите участват в изготвянето на плана за подкрепа и в проследяването на напредъка.",
       ]},
       { items: [
-        "Деца с изявени дарби са обхванати от Закона за закрила на детето (чл. 11а) и Наредба № 2 за работа с надарени ученици.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Децата с изявени дарби са обхванати от Закона за закрила на детето и от Наредбата за условията и реда за осъществяване на закрила на деца с изявени дарби (ПМС № 298/2003 г.).<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Специализирани паралелки, творчески конкурси и олимпиади са основните инструменти за развитие на талантите.",
         "В практиката идентификацията на надареност е недостатъчна, ЕПЛР може да насочи за допълнителна оценка.",
       ]},
@@ -7243,17 +7243,17 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>ЗПУО (2015 г.)</strong>, основна рамка за приобщаващо образование.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "<strong>Наредба приобщаващо образование (2016 г.)</strong>, ЕПЛР и ИОП.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Наредба за приобщаващото образование (2017 г., изм. 2026 г.)</strong>, ЕПЛР и план за подкрепа.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>ЕПЛР</strong>, Екип за подкрепа на личностното развитие.",
-        "<strong>ИОП</strong>, Индивидуален образователен план.",
+        "<strong>План за подкрепа</strong>, изготвя се от ЕПЛР за конкретния ученик.",
         "<strong>РЦПППО</strong>, Регионален център за подкрепа на приобщаващото образование.",
       ]},
     ],
     references: [
       "<em>Конвенция на ООН за правата на хората с увреждания</em> (2006 г.), ратифицирана от Република България със закон (ДВ бр. 12/2012 г.); член 24 признава правото на приобщаващо образование. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Отвори източника\">↗</a>",
       "<em>Закон за предучилищното и училищното образование</em> (ЗПУО, обн. ДВ бр. 79 от 13.10.2015 г., в сила от 01.08.2016 г.); основната рамка, която установява приобщаващото образование като принцип и урежда общата и допълнителната подкрепа за личностно развитие.",
-      "<em>Наредба за приобщаващото образование</em> (приета с ПМС № 232/2017 г., обн. ДВ бр. 86 от 27.10.2017 г.); урежда дейността на екипите за подкрепа на личностното развитие (ЕПЛР), индивидуалния образователен план (ИОП) и работата на регионалните центрове (РЦПППО).",
-      "<em>Закон за закрила на детето</em> (чл. 10а и насл., обн. ДВ бр. 48/2000 г.) и <em>Наредба за условията и реда за осъществяване на закрила на деца с изявени дарби</em> (ПМС № 298/2003 г.); уреждат мерките за насърчаване на децата с изявени дарби.",
+      "<em>Наредба за приобщаващото образование</em> (приета с ПМС № 232/2017 г., обн. ДВ бр. 86 от 27.10.2017 г.); урежда дейността на екипите за подкрепа на личностното развитие (ЕПЛР), плана за подкрепа и работата на регионалните центрове (РЦПППО).",
+      "<em>Закон за закрила на детето</em> (обн. ДВ бр. 48/2000 г.) и <em>Наредба за условията и реда за осъществяване на закрила на деца с изявени дарби</em> (ПМС № 298/2003 г.); уреждат мерките за насърчаване на децата с изявени дарби.",
       "<em>Закон за защита на личните данни</em> (ЗЗЛД, обн. ДВ бр. 1/2002 г., изм. ДВ бр. 17/2019 г.), в изпълнение на Общия регламент относно защитата на данните (Регламент (ЕС) 2016/679 – GDPR); урежда защитата на личните данни и правомощията на Комисията за защита на личните данни (КЗЛД).",
     ] },
     diferenciacao: { sections: [
@@ -7353,7 +7353,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     tdah: { sections: [
       { items: [
         "Sunkiai išlaiko dėmesį atliekant ilgas užduotis; pasimeta nurodymuose, kuriuose yra keli žingsniai.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
-        "Nuolatinis judėjimas — nenusėdi vietoje, kruta rankomis, atsistoja be aiškios priežasties.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Nuolatinis judėjimas — nenusėdi vietoje, krutina rankas, atsistoja be aiškios priežasties.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Atsako nepalaukęs, kol baigsis klausimas; pertraukia bendraklasius ir mokytoją.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
         "Pamiršta priemones, terminus ir prieš kelias minutes žodžiu duotus nurodymus — darbinė atmintis yra perkrauta.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Gali itin susikaupti ties tuo, kas jį domina, sukurdamas (klaidingą) įspūdį, kad „sugeba, kai nori“; iš tikrųjų rezultatai kinta priklausomai nuo susidomėjimo ir atlygio.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -7531,7 +7531,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "<strong>Tai nėra</strong> intelekto ar gebėjimų stoka.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "<strong>Tai nėra</strong> vien laiko klausimas: akademinė kalba vystosi metų metus, o be aiškios pagalbos daugelis mokinių sustoja žemame funkciniame lygyje.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "<strong>To neišspręs</strong> automatinis vertimas pamokos metu — tai metus trunkantis procesas, o gimtoji kalba yra išteklius, o ne kliūtis.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-4\">4</a></sup>",
+        "<strong>To neišspręs</strong> automatinis vertimas pamokos metu — tai daug metų trunkantis procesas, o gimtoji kalba yra išteklius, o ne kliūtis.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
         "Pateikti mokomąją medžiagą su pagrindiniu žodynu, išverstu į gimtąją kalbą.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -7578,16 +7578,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Nepilnamečių duomenims taikoma sustiprinta apsauga (BDAR 8 straipsnis). Tėvų ar globėjų sutikimas yra privalomas.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Nepilnamečių duomenims taikoma sustiprinta apsauga (BDAR 8 straipsnis). Jei internetinė paslauga grindžiama sutikimu, vaikui nesulaukus nacionalinės amžiaus ribos (13–16 metų) jį duoda tėvai ar globėjai; mokykla visada privalo turėti teisinį pagrindą.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Patikrinkite, kur įrankis saugo duomenis – Europos ar ne Europos serveriuose, anonimizuotai ar ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Niekada neįveskite pilnų vardų ir pavardžių, adresų, asmens kodų ar klinikinių diagnozių į generatyvinio DI įrankius.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Atskirkite institucinį naudojimą (mokykla pasirašo sutartį) nuo asmeninio mokytojo naudojimo (individuali atsakomybė).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emocijų atpažinimas <strong>draudžiamas</strong> švietimo aplinkoje — visais lygmenimis, kontaktiniu ar nuotoliniu būdu, nepriklausomai nuo mokinių amžiaus. Vienintelė išimtis — naudojimas dėl medicininių ar saugumo priežasčių (5 str. 1 d. f punktas).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Keturi mokyklinio naudojimo atvejai priskirti <strong>didelės rizikos</strong> kategorijai: priėmimas, mokymosi rezultatų vertinimas, sprendimas dėl švietimo lygmens, kurį mokinys gali pasiekti, ir draudžiamo elgesio stebėjimas per patikrinimus. Pareigos taikomos nuo 2027 m. gruodžio 2 d. (III priedo 3 punktas): pradinis terminas, 2026 m. rugpjūčio 2 d., buvo atidėtas ES paketu Digital Omnibus, priimtu 2026 m. birželį.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Keturi mokyklinio naudojimo atvejai priskirti <strong>didelės rizikos</strong> kategorijai: priėmimas, mokymosi rezultatų vertinimas, sprendimas dėl švietimo lygmens, kurį mokinys gali pasiekti, ir draudžiamo elgesio stebėjimas per patikrinimus. Pareigos taikomos nuo 2027 m. gruodžio 2 d. (III priedo 3 punktas): pradinis terminas, 2026 m. rugpjūčio 2 d., buvo atidėtas Reglamentu (ES) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Skaidrumas: su dirbtinio intelekto sistema bendraujantis asmuo turi būti apie tai informuotas, o dirbtinio intelekto sukurtas turinys turi būti pažymėtas kaip toks (50 str.).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Mokykla yra <em>diegėja</em>: ji turi imtis priemonių darbuotojų dirbtinio intelekto raštingumui ugdyti remti (4 str.) — neprivalėdama kiekvienam asmeniui garantuoti tam tikro lygio — ir, naudodama didelės rizikos priemones, atlikti poveikio pagrindinėms teisėms vertinimą (27 str.) kartu su BDAR reikalaujamu poveikio duomenų apsaugai vertinimu (35 str.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Mokykla yra <em>diegėja</em>: ji turi imtis priemonių, kuriomis remiamas darbuotojų dirbtinio intelekto raštingumo ugdymas, (4 str.) — neprivalėdama kiekvienam asmeniui garantuoti tam tikro lygio — ir, naudodama didelės rizikos priemones, atlikti poveikio pagrindinėms teisėms vertinimą (27 str.) kartu su BDAR reikalaujamu poveikio duomenų apsaugai vertinimu (35 str.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Sistemos, apmokytos daugiausia angliškais duomenimis, gali veikti prasčiau lietuvių kalba ir lietuviškai kalbančiuose kontekstuose.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -7596,11 +7596,11 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Tikslas yra didinti mokinio savarankiškumą, o ne pakeisti kognityvinį darbą, kuris jį ugdo.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Atskirkite <strong>prieigos įrankį</strong> (text-to-speech mokiniui, turinčiam disleksiją) nuo <strong>pakeitimo įrankio</strong> (ChatGPT, rašantis rašinį).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Atskirkite <strong>prieigos įrankį</strong> (teksto skaitymas balsu mokiniui, turinčiam disleksiją) nuo <strong>pakeitimo įrankio</strong> (ChatGPT, rašantis rašinį).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Reguliariai vertinkite: ar mokinys ugdo gebėjimą, ar ugdo priklausomybę nuo įrankio?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
-        "<strong>1.</strong> Ar įrankis pašalina realią kliūtį, ar sukuria nuorodą, kuri praleidžia mokymąsi?<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>1.</strong> Ar įrankis pašalina realią kliūtį, ar sukuria trumpesnį kelią, kuris apeina mokymąsi?<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>2.</strong> Ar įvesti duomenys yra apsaugoti ir ar yra gautas sutikimas?",
         "<strong>3.</strong> Ar įrankio rezultatą prieš pateikiant mokiniui patikrins žmogus?<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "<strong>4.</strong> Ar yra ne DI alternatyva, kuri veikia lygiai taip pat gerai?",
@@ -7624,7 +7624,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Įvadas – nevienalytės klasės problema ir kodėl daugiau to paties neveikia.",
-        "<strong>10–25 min:</strong> Profilių žemėlapis – šešių „Farol“ kortelių pristatymas su realiais (anonimintais) atvejais.",
+        "<strong>10–25 min:</strong> Profilių žemėlapis – septynių „Farol“ kortelių pristatymas su realiais (anonimintais) atvejais.",
         "<strong>25–45 min:</strong> Praktinė demonstracija – trys įrankiai, trys naudojimo atvejai, trys skirtingi profiliai.",
         "<strong>45–75 min:</strong> Darbas poromis – kiekviena pora pritaiko esamą medžiagą konkrečiam profiliui.",
         "<strong>75–85 min:</strong> Greitas dalijimasis – kiekviena pora per 1 minutę parodo savo rezultatą.",
@@ -7644,9 +7644,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "Lietuvos Respublikos švietimo įstatymas (2011 m. Nr. XI-1281) nustato specialiųjų ugdymosi poreikių (SUP) tenkinimo principus ir mokyklos pareigas.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Mokinio specialiųjų ugdymosi poreikių įvertinimo ir specialiosios pagalbos skyrimo tvarkos aprašas (2011) reglamentuoja vertinimo procesą.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Mokinio specialiųjų ugdymosi poreikių vertinimo, ugdymo pritaikymo ir (ar) reikalingos švietimo pagalbos skyrimo tvarkos aprašas (2024 m., Nr. V-928) reglamentuoja vertinimo procesą.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Lietuva ratifikavo JT neįgaliųjų teisių konvenciją; įtraukusis ugdymas yra valstybinė politika.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Nuo 2024 m. rugsėjo 1 d. Švietimo įstatymo pataisos įpareigoja kiekvieną mokyklą ir darželį priimti vaiką, turintį specialiųjų ugdymosi poreikių, jei tėvai, pasitarę su specialistais, nusprendžia, kad bendrojo ugdymo įstaiga yra geriausias sprendimas. Įstatymas toliau keičiamas, pakeitimai įsigalioja etapais."
+        "Nuo 2024 m. rugsėjo 1 d. Švietimo įstatymo pataisos įpareigoja kiekvieną mokyklą ir darželį priimti vaiką, turintį specialiųjų ugdymosi poreikių, jei tėvai, pasitarę su specialistais, nusprendžia, kad bendrojo ugdymo įstaiga yra geriausias sprendimas. Naujausi pakeitimai (2026 m. įstatymas Nr. XV-1014) įsigaliojo 2026 m. rugsėjo 1 d., dalis įsigalios 2027 m. rugsėjo 1 d."
       ]},
       { items: [
         "Individualizuotas ugdymas ir diferenciacija yra kiekvieno mokytojo pareiga be jokios specialios dokumentacijos.",
@@ -7654,33 +7654,33 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Specialioji pedagoginė pagalba (logopedo, specialiojo pedagogo) teikiama pagal poreikį, mokyklos specialistų sprendimu.",
       ]},
       { items: [
-        "Pedagoginė psichologinė tarnyba (PPT) atlieka specialiųjų ugdymosi poreikių įvertinimą ir skiria pagalbą.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Pirminį vertinimą atlieka mokyklos Vaiko gerovės komisija, o specialiųjų ugdymosi poreikių vertinimą – pedagoginė psichologinė tarnyba (PPT), kurios vadovas skiria ugdymo pritaikymą ir (ar) švietimo pagalbą.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Individualizuota ugdymosi programa (IUP) sudaroma drauge su PPT, tėvais ir mokytojais; privaloma visiems mokytojams.",
         "Mokyklos psichologas, specialusis pedagogas ir logopedas koordinuoja pagalbą ir teikia metodinę paramą.",
         "Tėvų sutikimas reikalingas IUP; kasmetinis peržiūrėjimas privalomas.",
       ]},
       { items: [
-        "nacionalinės gabiųjų ugdymo programos (pvz., Nacionalinė moksleivių akademija) teikia papildomą paramą gabiems mokiniams.",
-        "Pagreičio (klasių praleidimo) galimybė egzistuoja pagal įstatymą, tačiau naudojama retai.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Nacionalinės gabiųjų ugdymo programos (pvz., Nacionalinė moksleivių akademija) teikia papildomą paramą gabiems mokiniams.",
+        "Spartesnio mokymosi (klasės praleidimo) galimybė egzistuoja pagal įstatymą, tačiau naudojama retai.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Praktikoje gabių mokinių atpažinimas yra nepakankamas, PPT gali atlikti gabumo įvertinimą.",
       ]},
       { items: [
-        "Pasirengimo klasės yra skirtos mokiniams, nemokantiems lietuvių kalbos.",
+        "Išlyginamosios klasės ir išlyginamosios mobiliosios grupės skirtos mokiniams, nemokantiems lietuvių kalbos.",
         "Lietuvių kalbos kaip svetimosios mokomasi papildomose pamokose; mokyklos psichologas koordinuoja adaptaciją.",
-        "Kalbos barjeras nėra pagrindas specialiajam ugdymui, pirmiau reikia pašalinti kitas priežastis.",
+        "Kalbos barjeras nėra pagrindas specialiajam ugdymui, pirmiau reikia atmesti kitas priežastis.",
       ]},
       { items: [
         "<strong>Švietimo įstatymas 2011</strong>, SUP ir įtraukiojo ugdymo pagrindas.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "<strong>PPT</strong>, Pedagoginė psichologinė tarnyba.",
         "<strong>IUP</strong>, individualizuota ugdymosi programa.",
         "<strong>Specialusis pedagogas</strong>, koordinuoja pagalbą mokykloje.",
-        "<strong>Pasirengimo klasė</strong>, lietuvių kalbos parama naujai atvykusiems. Duomenų apsauga: visi mokinių duomenys tvarkomi pagal BDAR ir Asmens duomenų teisinės apsaugos įstatymą.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "<strong>Išlyginamoji klasė</strong>, lietuvių kalbos parama naujai atvykusiems. Duomenų apsauga: visi mokinių duomenys tvarkomi pagal BDAR ir Asmens duomenų teisinės apsaugos įstatymą.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
     ],
     references: [
       "<em>Jungtinių Tautų neįgaliųjų teisių konvencija</em> (JT, 2006), ratifikuota Lietuvos Respublikos (2010 m. įstatymas Nr. XI-854); jos 24 straipsnis įtvirtina teisę į įtraukųjį švietimą. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Atverti šaltinį\">↗</a>",
       "<em>Lietuvos Respublikos švietimo įstatymas</em> (pradinė redakcija Nr. I-1489, 1991 m.; nauja redakcija – 2011 m. kovo 17 d. įstatymas Nr. XI-1281); nustato švietimo sistemos principus, specialiųjų ugdymosi poreikių (SUP) tenkinimą ir įtraukųjį ugdymą.",
-      "<em>Mokinio specialiųjų ugdymosi poreikių (išskyrus atsirandančius dėl išskirtinių gabumų) pedagoginiu, psichologiniu, medicininiu ir socialiniu pedagoginiu aspektais įvertinimo ir specialiojo ugdymosi skyrimo tvarkos aprašas</em> (švietimo ir mokslo ministro 2011 m. įsakymas Nr. V-1795); reglamentuoja SUP vertinimą Pedagoginėje psichologinėje tarnyboje (PPT).",
+      "<em>Mokinio specialiųjų ugdymosi poreikių vertinimo, ugdymo pritaikymo ir (ar) reikalingos švietimo pagalbos skyrimo tvarkos aprašas</em> (švietimo, mokslo ir sporto ministro 2024 m. rugpjūčio 30 d. įsakymas Nr. V-928, su pakeitimais); reglamentuoja pirminį vertinimą mokykloje ir specialiųjų ugdymosi poreikių vertinimą pedagoginėje psichologinėje tarnyboje (PPT).",
       "<em>Lietuvos Respublikos asmens duomenų teisinės apsaugos įstatymas</em> (Nr. I-1374, 1996 m.; iš esmės pakeistas 2018 m. įgyvendinant Bendrąjį duomenų apsaugos reglamentą (BDAR), Reglamentą (ES) 2016/679).",
     ] },
     diferenciacao: { sections: [
@@ -8006,16 +8006,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Nepilngadīgo dati ir pakļauti pastiprinātai aizsardzībai (VDAR 8. pants). Vecāku vai aizbildņu piekrišana ir obligāta.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Nepilngadīgo dati ir pakļauti pastiprinātai aizsardzībai (VDAR 8. pants). Ja tiešsaistes pakalpojums balstās uz piekrišanu, līdz valstī noteiktajam vecumam (13–16 gadi) to dod vecāki vai aizbildņi; skolai vienmēr ir vajadzīgs tiesisks pamats.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Pārbaudiet, kur rīks glabā datus – Eiropas vai ārpuseiropas serveros, anonimizēti vai ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Nekad neievadiet pilnus vārdus un uzvārdus, adreses, identifikācijas numurus vai klīniskās diagnozes ģeneratīvā MI rīkos.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Nošķiriet institucionālu lietojumu (skola paraksta līgumu) no skolotāja personīga lietojuma (individuāla atbildība).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emociju atpazīšana ir <strong>aizliegta</strong> izglītības vidē — visos līmeņos, klātienē vai tiešsaistē, neatkarīgi no skolēnu vecuma. Vienīgais izņēmums ir izmantošana medicīnisku vai drošības apsvērumu dēļ (5. panta 1. punkta f) apakšpunkts).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Četri skolas lietojumi ir klasificēti kā <strong>augsta riska</strong>: uzņemšana, mācīšanās rezultātu novērtēšana, lēmums par izglītības līmeni, kuram skolēns var piekļūt, un aizliegtas uzvedības uzraudzība pārbaudījumu laikā. Pienākumi tiek piemēroti no 2027. gada 2. decembra (III pielikuma 3. punkts): sākotnējais termiņš, 2026. gada 2. augusts, tika atlikts ar ES Digital Omnibus paketi, kas pieņemta 2026. gada jūnijā.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Četri skolas lietojumi ir klasificēti kā <strong>augsta riska</strong>: uzņemšana, mācīšanās rezultātu novērtēšana, lēmums par izglītības līmeni, kuram skolēns var piekļūt, un aizliegtas uzvedības uzraudzība pārbaudījumu laikā. Pienākumi tiek piemēroti no 2027. gada 2. decembra (III pielikuma 3. punkts): sākotnējais termiņš, 2026. gada 2. augusts, tika atlikts ar Regulu (ES) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Pārredzamība: personai, kas mijiedarbojas ar MI sistēmu, tas ir jāpaziņo, un MI radīts saturs ir jāmarķē kā tāds (50. pants).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Skola ir <em>uzstādītājs</em>: tai jāveic pasākumi, lai atbalstītu personāla MI pratības attīstību (4. pants) — nepieprasot katrai personai garantēt konkrētu līmeni — un augsta riska rīkiem jāveic ietekmes uz pamattiesībām novērtējums (27. pants) līdztekus datu aizsardzības ietekmes novērtējumam, ko prasa VDAR (35. pants).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Skola ir <em>uzturētājs</em>: tai jāveic pasākumi, lai atbalstītu personāla MI pratības attīstību (4. pants) — bez pienākuma garantēt katrai personai konkrētu līmeni — un augsta riska rīkiem jāveic ietekmes uz pamattiesībām novērtējums (27. pants) līdztekus datu aizsardzības ietekmes novērtējumam, ko prasa VDAR (35. pants).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Sistēmas, kas apmācītas galvenokārt ar angļu valodas datiem, var darboties sliktāk latviešu valodā un latviski runājošos kontekstos.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -8024,7 +8024,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Mērķis ir palielināt skolēna autonomiju, nevis aizstāt kognitīvo darbu, kas to attīsta.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Nošķiriet <strong>piekļuves rīku</strong> (text-to-speech skolēnam ar disleksiju) no <strong>aizstāšanas rīka</strong> (ChatGPT, kas raksta sacerējumu).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Nošķiriet <strong>piekļuves rīku</strong> (teksta pārvēršana runā skolēnam ar disleksiju) no <strong>aizstāšanas rīka</strong> (ChatGPT, kas raksta sacerējumu).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Regulāri izvērtējiet: vai skolēns attīsta prasmi, vai arī attīsta atkarību no rīka?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -8052,7 +8052,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Ievads – neviendabīgas klases problēma un kāpēc vairāk tā paša nedarbojas.",
-        "<strong>10–25 min:</strong> Profilu karte – sešu „Farol” kartīšu prezentācija ar reāliem (anonimizētiem) gadījumiem.",
+        "<strong>10–25 min:</strong> Profilu karte – septiņu „Farol” kartīšu prezentācija ar reāliem (anonimizētiem) gadījumiem.",
         "<strong>25–45 min:</strong> Praktiska demonstrācija – trīs rīki, trīs lietojuma gadījumi, trīs atšķirīgi profili.",
         "<strong>45–75 min:</strong> Darbs pāros – katrs pāris pielāgo esošu materiālu konkrētam profilam.",
         "<strong>75–85 min:</strong> Ātra dalīšanās – katrs pāris 1 minūtē parāda savu rezultātu.",
@@ -8073,8 +8073,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Izglītības likums (1998, grozījumi 2022) nosaka izglītības pieejamību visiem bērniem neatkarīgi no spējām.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Vispārējās izglītības likums (1999) regulē atbalstu skolēniem ar speciālām vajadzībām.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Ministru kabineta noteikumi Nr. 556 (2019) nosaka iekļaujošās izglītības principus valsts skolās.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
-        "Saeima 2026. gada 23. jūlijā pieņēma grozījumus Izglītības likumā, kas precizē izglītības ieguvi bērniem ar somatiskām saslimšanām un garīgās attīstības traucējumiem. Pārbaudiet spēkā esošo redakciju, pirms atsaucaties uz konkrētu pantu."
+        "Ministru kabineta noteikumi Nr. 447 (spēkā no 2026. gada 1. septembra; aizstāj noteikumus Nr. 556) nosaka prasības vispārējās izglītības iestādēm, kas uzņem izglītojamos ar speciālām vajadzībām.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Kopš 2025. gada 1. septembra grozītais Vispārējās izglītības likums paredz, ka bērniem ar somatiskām saslimšanām vairs nepiemēro speciālās izglītības programmu; iesāktās programmas drīkstēja īstenot ne ilgāk kā līdz 2026. gada 31. augustam. Pārbaudiet spēkā esošo redakciju, pirms atsaucaties uz konkrētu pantu."
       ]},
       { items: [
         "Individuāla pieeja mācību procesā ir katra skolotāja kompetencē — pielāgoti materiāli, skaidrākas instrukcijas un papildu laiks neprasa formālu atzinumu.",
@@ -8082,9 +8082,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Skolas atbalsta komanda (psihologs, logopēds, speciālais pedagogs) ir pirmais solis, pirms tiek piesaistīta valsts komisija.",
       ]},
       { items: [
-        "VPMC (Valsts pedagoģiski medicīniskā komisija) veic skolēnu novērtēšanu un piešķir speciālās izglītības statusu.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "RPMC (rajona pedagoģiski medicīniskā komisija) koordinē atbalstu vietējā līmenī.",
-        "Skolas psihologs (PPK, pedagoģiski psiholoģiskais centrs) nodrošina psiholoģisko atbalstu.",
+        "VPMK (Valsts pedagoģiski medicīniskā komisija) izvērtē skolēna spējas, attīstības līmeni un veselības stāvokli, sniedz atzinumu un metodiski vada pašvaldību komisijas.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Pašvaldības pedagoģiski medicīniskā komisija izvērtē pašvaldībā dzīvojošos skolēnus un sniedz atzinumu par piemērotāko izglītības programmu.",
+        "Skolas psihologs nodrošina psiholoģisko atbalstu un piedalās atbalsta komandas darbā.",
         "IIP (individuālais izglītības plāns), dokuments, kas nosaka mācīšanās mērķus, adaptācijas un atbalsta pasākumus.",
         "Atbalsta skolotājs (speciālais pedagogs) strādā ar skolēniem, kuriem ir speciālas vajadzības.",
         "Logopēds, sociālais pedagogs un psihologs var būt daļa no atbalsta komandas.",
@@ -8097,12 +8097,12 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Latviešu valoda kā otrā valoda (LV2) ir paredzēta skolēniem, kuru dzimtā valoda nav latviešu.",
-        "Divvalodīgā izglītība ir pieejama dažās skolās mazākumtautību kopienām.",
+        "Kopš 2025. gada 1. septembra mācības visās klasēs notiek valsts valodā; mazākumtautību valodu un kultūrvēsturi skolēni var bez maksas apgūt interešu izglītības programmās.",
         "Integrācijas atbalsts ir pieejams jaunatbraukušajiem skolēniem caur pašvaldību dienestiem.",
       ]},
       { items: [
         "Latvija ir ratificējusi ANO Konvenciju par personu ar invaliditāti tiesībām (CRPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "ES direktīvas par iekļaujošo izglītību tiek ieviestas ar nacionālo tiesību aktiem.",
+        "Izglītības likums (3. pants) nosaka ikviena tiesības uz iekļaujošu izglītību.",
         "Tiesībsargs ir tiesīgs izskatīt sūdzības par diskrimināciju izglītībā.",
         "Vecākiem/aizbildņiem ir tiesības piedalīties IIP izstrādē un pārskatīšanā.",
         "Skolēns, sasniedzot 15 gadus, ir tiesīgs paust savu viedokli izglītības lēmumos.",
@@ -8113,7 +8113,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "<em>ANO Konvencija par personu ar invaliditāti tiesībām</em> (ANO, 2006), ratificēta Latvijā (2010); tās 24. pants nosaka tiesības uz iekļaujošu izglītību. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Atvērt avotu\">↗</a>",
       "<em>Izglītības likums</em> (pieņemts Saeimā 1998. gada 29. oktobrī, ar grozījumiem); nosaka izglītības pieejamību visiem bērniem neatkarīgi no spējām un veselības stāvokļa.",
       "<em>Vispārējās izglītības likums</em> (1999) un agrākais Speciālās izglītības regulējums; nosaka atbalstu skolēniem ar speciālām vajadzībām un speciālās izglītības programmu īstenošanu.",
-      "<em>Ministru kabineta 2019. gada 19. novembra noteikumi Nr. 556</em> „Prasības vispārējās izglītības iestādēm, lai to īstenotajās izglītības programmās uzņemtu izglītojamos ar speciālām vajadzībām”; nosaka iekļaujošās izglītības principus valsts skolās.",
+      "<em>Ministru kabineta 2026. gada 4. augusta noteikumi Nr. 447</em> „Prasības vispārējās izglītības iestādēm, lai to īstenotajās izglītības programmās uzņemtu izglītojamos ar speciālām vajadzībām”; spēkā no 2026. gada 1. septembra.",
       "<em>Fizisko personu datu apstrādes likums</em> (2018), kas piemēro Eiropas Savienības Vispārīgo datu aizsardzības regulu (VDAR / Regula (ES) 2016/679).",
     ] },
     diferenciacao: { sections: [
@@ -8203,7 +8203,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Langev enesehinnang, mis on seotud just matemaatikaga („ma olen arvudega rumal\").",
         "Arvudega ülesannete vältimine või neist keeldumine määral, mis ohustab koolitee jätkumist.",
-        "Püsiv lahknevus üldise arutlusvõime ja matemaatikasoorituse vahel ilma ametliku hindamiseta — suuna psühhopedagoogilisele hindamisele.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Püsiv lahknevus üldise arutlusvõime ja matemaatikasoorituse vahel ilma ametliku hindamiseta — suuna kooli tugispetsialisti juurde.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Kattub sageli düsleksiaga — fonoloogiline ja numbriline puudujääk eksisteerivad koos — ning ATH-ga, kus ülekoormatud töömälu muudab arvutamise veelgi raskemaks. Kui lugemine ja arvud vedavad alt koos, peavad kohandused katma mõlemad rinded, mitte valima ühe.",
@@ -8271,7 +8271,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Halvenev akadeemiline minapilt („ma olen rumal“, „ma ei suuda“).",
         "Lugemis-/kirjutamisülesannete süstemaatiline vältimine sel määral, et see kahjustab teisi õppeaineid.",
-        "Märgatav lahknevus suulise ja kirjaliku soorituse vahel ilma formaalse diagnoosita — suunata psühhopedagoogilisele hindamisele.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Märgatav lahknevus suulise ja kirjaliku soorituse vahel ilma formaalse diagnoosita — suunata kooli tugispetsialisti juurde.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Esineb sageli koos ATH, düskalkuulia ja düspraksiaga — õpiraskused tulevad harva üksikuna. Kui raskused ulatuvad selgelt lugemisest ja kirjutamisest kaugemale (tähelepanu, arvutamine, koordinatsioon), laienda vaatlust, selle asemel et kõike düsleksiale omistada.",
@@ -8437,14 +8437,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Alaealiste andmetele kohaldatakse tugevdatud kaitset (isikuandmete kaitse üldmääruse artikkel 8). Vanemate või hooldajate nõusolek on kohustuslik.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Alaealiste andmetele kohaldatakse tugevdatud kaitset (isikuandmete kaitse üldmääruse artikkel 8). Kui veebiteenus tugineb nõusolekule, annab selle alla riigis kehtestatud vanusepiiri (13–16 aastat) lapse eest vanem või hooldaja; koolil peab alati olema õiguslik alus.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollige, kus tööriist andmeid säilitab – Euroopa või väljaspool Euroopat asuvates serverites, anonüümitult või mitte.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ärge kunagi sisestage generatiivse tehisintellekti tööriistadesse täisnimesid, aadresse, isikukoode ega kliinilisi diagnoose.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Eristage institutsioonilist kasutust (kool sõlmib lepingu) õpetaja isiklikust kasutusest (individuaalne vastutus).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Emotsioonide tuvastamine on hariduskontekstis <strong>keelatud</strong> — kõigil tasemetel, kohapeal või veebis, olenemata õpilaste vanusest. Ainus erand on kasutamine meditsiinilistel või ohutusega seotud põhjustel (art 5 lg 1 punkt f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Neli koolikasutust on liigitatud <strong>suure riskiga</strong> kasutusteks: vastuvõtt, õpitulemuste hindamine, otsus hariduse taseme kohta, millele õpilane pääseb, ja keelatud käitumise jälgimine testide ajal. Kohustusi kohaldatakse alates 2. detsembrist 2027 (III lisa punkt 3): algne tähtaeg, 2. august 2026, lükati edasi ELi Digital Omnibus paketiga, mis võeti vastu 2026. aasta juunis.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Neli koolikasutust on liigitatud <strong>suure riskiga</strong> kasutusteks: vastuvõtt, õpitulemuste hindamine, otsus hariduse taseme kohta, millele õpilane pääseb, ja keelatud käitumise jälgimine testide ajal. Kohustusi kohaldatakse alates 2. detsembrist 2027 (III lisa punkt 3): algne tähtaeg, 2. august 2026, lükati edasi määrusega (EL) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Läbipaistvus: tehisintellektisüsteemiga suhtlevat inimest tuleb sellest teavitada ja tehisintellekti loodud sisu peab olema sellisena märgistatud (art 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Kool on <em>juurutaja</em>: ta peab võtma meetmeid töötajate tehisintellektipädevuse arendamise toetamiseks (art 4) — ilma kohustuseta tagada igaühele kindlat taset — ja suure riskiga vahendite puhul viima läbi põhiõiguste mõjuhinnangu (art 27) lisaks isikuandmete kaitse üldmäärusega nõutavale andmekaitsealasele mõjuhinnangule (art 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -8455,7 +8455,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Eesmärk on suurendada õpilase iseseisvust, mitte asendada kognitiivset tööd, mis seda arendab.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Eristage <strong>juurdepääsuvahendit</strong> (text-to-speech düsleksiaga õpilasele) <strong>asendusvahendist</strong> (ChatGPT, mis kirjutab kirjandi).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Eristage <strong>juurdepääsuvahendit</strong> (kõnesüntees düsleksiaga õpilasele) <strong>asendusvahendist</strong> (ChatGPT, mis kirjutab kirjandi).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Hinnake regulaarselt: kas õpilane arendab oskust või arendab sõltuvust tööriistast?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -8483,7 +8483,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Sissejuhatus – heterogeense klassi probleem ja miks sama asja rohkem ei toimi.",
-        "<strong>10–25 min:</strong> Profiilide kaart – „Faroli” kuue kaardi tutvustus koos reaalsete (anonüümitud) juhtumitega.",
+        "<strong>10–25 min:</strong> Profiilide kaart – „Faroli” seitsme kaardi tutvustus koos reaalsete (anonüümitud) juhtumitega.",
         "<strong>25–45 min:</strong> Praktiline demonstratsioon – kolm tööriista, kolm kasutusjuhtu, kolm erinevat profiili.",
         "<strong>45–75 min:</strong> Paaristöö – iga paar kohandab olemasoleva materjali konkreetsele profiilile.",
         "<strong>75–85 min:</strong> Kiire jagamine – iga paar näitab oma tulemust 1 minutiga.",
@@ -8503,9 +8503,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "Põhikooli- ja gümnaasiumiseadus (PGS, 2010) reguleerib hariduslike erivajadustega (HEV) õpilaste õppe korraldamist.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Koolieelse lasteasutuse seadus ja lastekaitse seadus täiendavad HEV-õpilaste kaitset.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Alusharidusseadus (jõustus 1. septembril 2025) ja lastekaitseseadus täiendavad HEV-laste kaitset.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Eesti on ratifitseerinud ÜRO puuetega inimeste õiguste konventsiooni (CRPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Riigikogu menetleb põhikooli- ja gümnaasiumiseaduse muutmise eelnõu, mis muudab tugimeetmete rakendamise paindlikumaks: tõhustatud või eritoe vajadust hinnatakse kooli ja välise nõustamismeeskonna koostöös. Kuni eelnõu vastuvõtmiseni kehtib senine kord."
+        "Alates 1. veebruarist 2018 jaguneb tugi üldiseks toeks, tõhustatud toeks ja eritoeks; tõhustatud toe ja eritoe vajadust hinnatakse kooli ja koolivälise nõustamismeeskonna koostöös. Kontrollige alati seaduse kehtivat redaktsiooni."
       ]},
       { items: [
         "Üldist tuge pakub kool ilma koolivälise hindamiseta: õpetaja individuaalne juhendamine, õpiabitunnid ja tugispetsialistide esmane nõustamine.",
@@ -8514,36 +8514,36 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Rajaleidja, haridus- ja nõustamiskeskuste võrgustik, mis hindab HEV-õpilasi ja koostab soovitused.",
-        "Nõustamiskomisjon koostab soovitused sobiva õppe korraldamiseks.",
-        "Koolipsühholoog ja sotsiaalpedagoog on kohustuslikud suurtes koolides.",
+        "Kooliväline nõustamismeeskond annab soovituse tõhustatud toe või eritoe rakendamiseks.",
+        "Tugispetsialistide (eripedagoog, logopeed, psühholoog, sotsiaalpedagoog) teenus peab olema õpilasele vajaduse korral kättesaadav.",
         "IÕK (individuaalne õppekava) koostatakse õpilastele, kes vajavad kohandatud õpet.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Tugiisik abistab õpilast igapäevases koolis toimetulekus.",
         "Individuaalne arenguvestlus toimub igal aastal iga õpilasega.",
         "Õpiabirühm pakub väiksemat gruppi tuge põhiainetes.",
       ]},
       { items: [
-        "Andekus on põhikooli- ja gümnaasiumiseaduse käsitluses haridusliku erivajaduse vorm: kool peab andeka õpilase arengut märkama ja toetama.",
+        "Kool peab andeka õpilase arengut märkama ja toetama, näiteks individuaalse õppekava või süvendatud ülesannete kaudu.",
         "Individuaalne õppekava (IÕK) võimaldab kiirendatud või süvendatud õpet; võimalik on ka klassi vahelejätmine.",
         "Riiklikud olümpiaadid, Tartu Ülikooli teaduskool ja huvikoolid on peamised tugistruktuurid väljaspool kooli.",
       ]},
       { items: [
         "Eesti keel teise keelena (E2) on ette nähtud õpilastele, kelle emakeel ei ole eesti keel.",
         "Eesti keele ja kultuuri õpe on toetatud muukeelsetele peredele kohanemiseks.",
-        "Kakskeelne haridus on saadaval mõnedes koolides vene- või muukeelsetele õpilastele.",
+        "Alates 2024/2025. õppeaastast minnakse järk-järgult üle eestikeelsele õppele; 2029/2030. õppeaastaks peab õpe 1.–9. klassis olema eestikeelne.",
       ]},
       { items: [
         "Haridus- ja Teadusministeerium (HTM) vastutab hariduspoliitika ja HEV-suuniste eest.",
         "Koolid peavad tagama juurdepääsetavuse ja kohandused vastavalt seadusele.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Vanematel on õigus osaleda IÕK koostamisel ja hindamisotsustes.",
         "Vanemad saavad pöörduda Rajaleidja keskusesse hindamis- ja nõustamisteenuseks.",
-        "Koolivaidluste lahendamine toimub maavanemale (regionaalne tasand) või HTM-ile esitatud kaebuste kaudu.",
+        "Vaidluse korral pöördutakse kõigepealt kooli juhtkonna ja koolipidaja poole; riiklikku järelevalvet teeb Haridus- ja Teadusministeerium (HTM).",
         "Õpilastel on õigus saada teavet oma õiguste kohta hariduses. Andmekaitse: kõiki õpilaste andmeid töödeldakse vastavalt isikuandmete kaitse üldmäärusele (GDPR) ja isikuandmete kaitse seadusele.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
     ],
     references: [
       "<em>ÜRO puuetega inimeste õiguste konventsioon</em> (ÜRO, 2006), Eesti ratifitseeris 2012; selle artikkel 24 sätestab õiguse kaasavale haridusele. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Ava allikas\">↗</a>",
       "<em>Põhikooli- ja gümnaasiumiseadus</em> (PGS; vastu võetud 9. juunil 2010, RT I 2010, 41, 240); reguleerib hariduslike erivajadustega (HEV) õpilaste õppe korraldamist ja tugiteenuseid.",
-      "<em>Koolieelse lasteasutuse seadus</em> ja <em>lastekaitseseadus</em> (2014); täiendavad hariduslike erivajadustega laste kaitset ja tugimeetmeid.",
+      "<em>Alusharidusseadus</em> (jõustus 1. septembril 2025, asendas koolieelse lasteasutuse seaduse) ja <em>lastekaitseseadus</em> (2014); täiendavad hariduslike erivajadustega laste kaitset ja tugimeetmeid.",
       "<em>Isikuandmete kaitse seadus</em> (IKS, 2018), mis rakendab Euroopa Liidu isikuandmete kaitse üldmäärust (GDPR / määrus (EL) 2016/679).",
     ] },
     diferenciacao: { sections: [
@@ -8570,7 +8570,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Portfoolio või tõenduspõhine hindamine võimaldab õpilasel näidata edenemist aja jooksul, mitte ainult ühel testihetkel.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
       ]},
       { items: [
-        "Kui diferentseerimisest klassis enam ei piisa ja õpilane ikka ei pääse õppekavale ligi, on see märk, et võib olla vaja eritoge.",
+        "Kui diferentseerimisest klassis enam ei piisa ja õpilane ikka ei pääse õppekavale ligi, on see märk, et võib olla vaja erituge.",
         "Diferentseerimine ei asenda kooli tugimeetmeid (koolipsühholoog, terapeudid, eripedagoogika) – see toimub tavaklassis nende täiendusena.",
       ]},
     ]},
@@ -8600,7 +8600,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Kui õpilane ei suuda isegi hindamiskohandustega õppimist näidata, on see märk, et võib olla sügavam takistus, mida tuleb koos koolipsühholoogiga uurida.",
-        "Püsivad (kuid, mitte päevi kestvad) kindla raskuse mustrid mingis valdkonnas tuleb ametlikult märku anda.",
+        "Püsivatest (kuid, mitte päevi kestvatest) kindla raskuse mustritest mingis valdkonnas tuleb ametlikult märku anda.",
       ]},
     ]},
   },
@@ -8715,7 +8715,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dobesedno sporazumevanje — uhajajo mu odtenki, ironija, idiomatski izrazi.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Senzorna občutljivost — fluorescentna svetloba, hrup v ozadju, etikete na oblačilih so lahko neznosni.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Osredotočena in globoka zanimanja za določene teme — povezana s kognitivnim slogom, usmerjenim v podrobnosti.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-4\">4</a></sup>",
-        "Ko je preobremenjen, lahko deluje nezainteresirano ali odsotno, ne pa izklopljeno.",
+        "Lahko deluje nezainteresirano ali odsotno, kadar je preobremenjen — ni »izklopljen«.",
       ]},
       { items: [
         "<strong>Ni</strong> linearna lestvica (»bolj« ali »manj« avtističen) — je večrazsežnostni profil z različnimi profili podpore na vsakem področju.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
@@ -8869,25 +8869,25 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Podatki mladoletnikov so predmet okrepljenega varstva (8. člen GDPR). Soglasje zakonitih zastopnikov je obvezno.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Podatki mladoletnikov so predmet okrepljenega varstva (8. člen GDPR). Če spletna storitev temelji na soglasju, ga pod nacionalno starostno mejo (13 do 16 let) dajo zakoniti zastopniki; šola mora vedno imeti pravno podlago.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Preverite, kje orodje shranjuje podatke — na evropskih strežnikih, neevropskih, anonimizirano ali ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "V orodja generativne UI nikoli ne vnašajte polnih imen, naslovov, identifikacijskih številk ali kliničnih diagnoz.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Razlikujte med institucionalno uporabo (pogodbo sklene šola) in osebno uporabo učitelja (individualna odgovornost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Prepoznavanje čustev je v izobraževalnem okolju <strong>prepovedano</strong> — na vseh ravneh, v živo ali na spletu, ne glede na starost učencev. Edina izjema je uporaba iz zdravstvenih ali varnostnih razlogov (člen 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Štiri šolske uporabe so razvrščene kot <strong>visoko tvegane</strong>: vpis, vrednotenje učnih izidov, odločitev o ravni izobraževanja, do katere ima učenec dostop, in spremljanje prepovedanega vedenja med preverjanji. Obveznosti se uporabljajo od 2. decembra 2027 (Priloga III, točka 3): prvotni rok, 2. avgust 2026, je bil preložen s paketom Digital Omnibus EU, sprejetim junija 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Štiri šolske uporabe so razvrščene kot <strong>visoko tvegane</strong>: vpis, vrednotenje učnih izidov, odločitev o ravni izobraževanja, do katere ima učenec dostop, in spremljanje prepovedanega vedenja med preverjanji. Obveznosti se uporabljajo od 2. decembra 2027 (Priloga III, točka 3): prvotni rok, 2. avgust 2026, je bil preložen z Uredbo (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Preglednost: kdor komunicira s sistemom umetne inteligence, mora biti o tem obveščen, vsebina, ki jo ustvari umetna inteligenca, pa mora biti označena kot taka (člen 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Šola je <em>uvajalec</em>: sprejeti mora ukrepe za podporo razvoju pismenosti osebja na področju umetne inteligence (člen 4) — brez obveze, da vsaki osebi zagotovi določeno raven — in za orodja z visokim tveganjem izvesti oceno učinka na temeljne pravice (člen 27) poleg ocene učinka na varstvo podatkov, ki jo zahteva GDPR (člen 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
-        "Sistemi, naučeni pretežno na angleško govorečih podatkih, lahko slabše delujejo v slovenščini in v slovensko govorečih kontekstih.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Sistemi, naučeni pretežno na podatkih v angleščini, lahko slabše delujejo v slovenščini in v slovenskem okolju.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Samodejna priporočila lahko ojačajo stereotipe glede spola, etnične pripadnosti ali družbenega razreda — kritično jih preverjajte.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Modeli za „napovedovanje učnega tveganja“ so še posebej problematični — pogosto reproducirajo obstoječe neenakosti, namesto da bi prepoznavali potrebe.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
         "Cilj je povečati učenčevo samostojnost, ne pa nadomestiti kognitivnega dela, ki ga razvija.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Razlikujte <strong>orodje za dostop</strong> (text-to-speech za učenca z disleksijo) od <strong>orodja za nadomeščanje</strong> (ChatGPT, ki piše spis).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Razlikujte <strong>orodje za dostop</strong> (pretvorba besedila v govor za učenca z disleksijo) od <strong>orodja za nadomeščanje</strong> (ChatGPT, ki piše spis).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Redno presojajte: ali učenec razvija kompetenco ali pa razvija odvisnost od orodja?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -8915,7 +8915,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Umestitev — problem heterogenega razreda in zakaj „več istega“ ne deluje.",
-        "<strong>10–25 min:</strong> Zemljevid profilov — predstavitev šestih kartic Farol z resničnimi (anonimiziranimi) primeri.",
+        "<strong>10–25 min:</strong> Zemljevid profilov — predstavitev sedmih kartic Farol z resničnimi (anonimiziranimi) primeri.",
         "<strong>25–45 min:</strong> Praktični prikaz — tri orodja, trije primeri uporabe, trije različni profili.",
         "<strong>45–75 min:</strong> Delo v parih — vsak par prilagodi obstoječe gradivo določenemu profilu.",
         "<strong>75–85 min:</strong> Hitra delitev — vsak par predstavi svoj izdelek v 1 minuti.",
@@ -8976,7 +8976,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "<em>Konvencija ZN o pravicah invalidov</em> (CRPD, 2006), ki jo je Slovenija ratificirala (Uradni list RS – MP, št. 10/08); 24. člen določa pravico do vključujočega izobraževanja. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Odpri vir\">↗</a>",
       "<em>Zakon o usmerjanju otrok s posebnimi potrebami (ZUOPP-1)</em> (Uradni list RS, št. 58/11 in nasl.); ureja postopek usmerjanja, individualizirani program (IP) in dodatno strokovno pomoč (DSP).",
       "<em>Zakon o osnovni šoli (ZOsn)</em> in <em>Zakon o organizaciji in financiranju vzgoje in izobraževanja (ZOFVI)</em>; dopolnjujeta okvir vključujočega izobraževanja in delovanje šolske svetovalne službe.",
-      "<em>Zakon o varstvu osebnih podatkov (ZVOP-2)</em> (Uradni list RS, št. 163/22), ki v slovenski pravni red prenaša Splošno uredbo o varstvu podatkov (GDPR).",
+      "<em>Zakon o varstvu osebnih podatkov (ZVOP-2)</em> (Uradni list RS, št. 163/22), ki v Sloveniji ureja izvajanje Splošne uredbe o varstvu podatkov (GDPR).",
     ] },
     diferenciacao: { sections: [
       { items: [
@@ -9052,9 +9052,9 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Ábhair nithiúla agus léirithe amhairc (línte uimhreacha, bloic, léaráidí) a choinneáil ar fáil gan stiogma — déantar an t-aistriú ón nithiúil go dtí an teibí i gcéimeanna follasacha.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
-        "Tábla fíricí uimhreacha nó áireamhán a cheadú nuair nach é an ríomh cuspóir na tasc — an réasúnaíocht a mheas ar leithligh ón uimhríocht.",
+        "Tábla fíricí uimhreacha nó áireamhán a cheadú nuair nach é an ríomh cuspóir an taisc — an réasúnaíocht a mheas ar leithligh ón uimhríocht.",
         "An t-ualach a laghdú: níos lú cleachtaí, roghnaithe go maith, le ham breise — ní hé an luas an sprioc.",
-        "Na céimeanna a rá os ard agus sampla réitithe a fhágáil le feiceáil le linn na tasc — teagasc follasach, le múnlú.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Na céimeanna a rá os ard agus sampla réitithe a fhágáil le feiceáil le linn an taisc — teagasc follasach, le múnlú.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
         "An mhatamaitic a scaradh ón intleacht ón tús: „tá an réasúnaíocht slán — baineann an deacracht go sonrach leis na huimhreacha\".",
@@ -9065,7 +9065,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Féinmheas ag titim atá ceangailte go sonrach leis an matamaitic („táim dúr le huimhreacha\").",
         "Seachaint nó diúltú tascanna le huimhreacha go pointe a chuireann an chonair scoile i mbaol.",
-        "Neamhréir leanúnach idir an réasúnaíocht ghinearálta agus feidhmíocht na matamaitice gan mheasúnú foirmiúil — atreorú chuig measúnú síceoideachasúil.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Neamhréir leanúnach idir an réasúnaíocht ghinearálta agus feidhmíocht na matamaitice gan mheasúnú foirmiúil — atreoraigh chuig NEPS.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Forluíonn sí go minic leis an disléicse — bíonn an t-easnamh fóneolaíoch agus an t-easnamh uimhriúil ann le chéile — agus le ADHD, áit a ndéanann cuimhne oibre ró-ualaithe an ríomh níos measa fós. Nuair a theipeann ar an léitheoireacht agus ar na huimhreacha le chéile, ní mór do na hoiriúnuithe an dá thaobh a chlúdach, ní ceann amháin a roghnú.",
@@ -9133,7 +9133,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Féinchoincheap acadúil ag dul in olcas („táim dúr\", „ní féidir liom\").",
         "Seachaint chórasach ar thascanna léitheoireachta/scríbhneoireachta a mhéid is go gcuireann sé isteach ar ábhair eile.",
-        "Difríocht shuntasach idir feidhmíocht ó bhéal agus feidhmíocht scríofa gan diagnóis fhoirmiúil — atreoraigh chuig measúnú síceoideachasúil.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Difríocht shuntasach idir feidhmíocht ó bhéal agus feidhmíocht scríofa gan diagnóis fhoirmiúil — atreoraigh chuig NEPS.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Is minic a bhíonn sí in éineacht le ADHD, dioscalcúile agus diospraicse — is annamh a thagann neamhoird foghlama leo féin. Má théann na deacrachtaí thar an léitheoireacht agus an scríbhneoireacht go soiléir (aird, ríomh, comhordú), leathnaigh an bhreathnóireacht seachas gach rud a chur i leith na disléicse.",
@@ -9299,16 +9299,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Tá sonraí mionaoiseach faoi réir cosanta neartaithe (Airteagal 8 RGCS). Tá toiliú na gcaomhnóirí riachtanach.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Tá sonraí mionaoiseach faoi réir cosanta neartaithe (Airteagal 8 RGCS). Má bhíonn seirbhís ar líne ag brath ar thoiliú, is iad na caomhnóirí a thugann é faoi bhun na haoisteorann náisiúnta (13 go 16); ní mór bunús dlí a bheith ag an scoil i gcónaí.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Seiceáil cá stórálann an uirlis sonraí — ar fhreastalaithe Eorpacha nó neamh-Eorpacha, gan ainm nó nach ea.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ná cuir ainmneacha iomlána, seoltaí, uimhreacha aitheantais ná fáthmheasanna cliniciúla isteach in uirlisí giniúnacha IS riamh.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Déan idirdhealú idir úsáid institiúideach (síníonn an scoil conradh) agus úsáid phearsanta an mhúinteora (freagracht aonair).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Tá aithint mothúchán <strong>toirmiscthe</strong> i gcomhthéacs oideachais — ar gach leibhéal, go pearsanta nó ar líne, is cuma cén aois na daltaí. Is í an t-aon eisceacht ná úsáid ar chúiseanna leighis nó sábháilteachta (Airt. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Tá ceithre úsáid scoile aicmithe mar <strong>ardriosca</strong>: iontráil, measúnú ar thorthaí foghlama, cinneadh faoin leibhéal oideachais ar féidir le dalta rochtain a fháil air, agus faireachán ar iompar toirmiscthe le linn scrúduithe. Tá feidhm ag na hoibleagáidí ón 2 Nollaig 2027 (Iarscríbhinn III, pointe 3): cuireadh an spriocdháta tosaigh, 2 Lúnasa 2026, siar le pacáiste Digital Omnibus an AE, a glacadh i Meitheamh 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Tá ceithre úsáid scoile aicmithe mar <strong>ardriosca</strong>: iontráil, measúnú ar thorthaí foghlama, cinneadh faoin leibhéal oideachais ar féidir le dalta rochtain a fháil air, agus faireachán ar iompar toirmiscthe le linn scrúduithe. Tá feidhm ag na hoibleagáidí ón 2 Nollaig 2027 (Iarscríbhinn III, pointe 3): cuireadh an spriocdháta tosaigh, 2 Lúnasa 2026, siar le Rialachán (AE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Trédhearcacht: ní mór a insint d'aon duine a idirghníomhaíonn le córas intleachta saorga, agus ní mór ábhar a ghintear le hintleacht shaorga a shainaithint mar sin (Airt. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Is í an scoil an <em>t-úsáideoir gairmiúil</em>: ní mór di bearta a ghlacadh chun forbairt litearthacht intleachta saorga na foirne a thacú (Airt. 4) — gan gá le leibhéal ar leith a ráthú do gach duine — agus, i gcás uirlisí ardriosca, measúnú tionchair ar chearta bunúsacha a dhéanamh (Airt. 27), taobh leis an measúnú tionchair ar chosaint sonraí a éilíonn RGCS (Airt. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Is í an scoil an <em>t-úsáideoir gairmiúil</em>: ní mór di bearta a ghlacadh chun tacú le forbairt litearthacht intleachta saorga na foirne (Airt. 4) — gan gá le leibhéal ar leith a ráthú do gach duine — agus, i gcás uirlisí ardriosca, measúnú tionchair ar chearta bunúsacha a dhéanamh (Airt. 27), taobh leis an measúnú tionchair ar chosaint sonraí a éilíonn RGCS (Airt. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "D'fhéadfadh feidhmíocht níos ísle a bheith ag córais a oileadh go príomha ar shonraí Béarla i nGaeilge agus i gcomhthéacsanna Gaeilge.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -9317,7 +9317,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Is é an aidhm neamhspleáchas an dalta a mhéadú, ní an obair chognaíoch a fhorbraíonn é a ionadú.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Déan idirdhealú idir <strong>uirlis rochtana</strong> (text-to-speech do dhalta a bhfuil disléicse air) agus <strong>uirlis ionadaíochta</strong> (ChatGPT ag scríobh na haiste).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Déan idirdhealú idir <strong>uirlis rochtana</strong> (téacs go caint do dhalta a bhfuil disléicse air) agus <strong>uirlis ionadaíochta</strong> (ChatGPT ag scríobh na haiste).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Déan measúnú go rialta: an bhfuil an dalta ag forbairt inniúlachta, nó an bhfuil sé ag forbairt spleáchais ar an uirlis?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
@@ -9332,10 +9332,10 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "An tAontas Eorpach. (2016). <em>Rialachán (AE) 2016/679 (An Rialachán Ginearálta maidir le Cosaint Sonraí)</em>, Airteagal 8. Iris Oifigiúil an Aontais Eorpaigh, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
-      "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. <em>Trends in Cognitive Sciences</em>, 20(9), 676–688. <a href=\"https://doi.org/10.1016/j.tics.2016.06.007\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "An Coimisiún Eorpach. (2026). <em>Guidelines on the ethical use of artificial intelligence and data in teaching and learning for educators</em> (eagrán athbhreithnithe). Lucsamburg: Oifig Foilseachán an Aontais Eorpaigh. <a href=\"https://data.europa.eu/doi/10.2766/7967834\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "An tAontas Eorpach. (2024). <em>Rialachán (AE) 2024/1689 (an Ionstraim um Intleacht Shaorga)</em>. Iris Oifigiúil an Aontais Eorpaigh, L, 2024/1689. <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
+      "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "Risko, E. F., & Gilbert, S. J. (2016). Cognitive offloading. <em>Trends in Cognitive Sciences</em>, 20(9), 676–688. <a href=\"https://doi.org/10.1016/j.tics.2016.06.007\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "An Coimisiún Eorpach. (2026). <em>Guidelines on the ethical use of artificial intelligence and data in teaching and learning for educators</em> (eagrán athbhreithnithe). Lucsamburg: Oifig Foilseachán an Aontais Eorpaigh. <a href=\"https://data.europa.eu/doi/10.2766/7967834\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "An tAontas Eorpach. (2024). <em>Rialachán (AE) 2024/1689 (an Ionstraim um Intleacht Shaorga)</em>. Iris Oifigiúil an Aontais Eorpaigh, L, 2024/1689. <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
     ]
     },
     oficina: { sections: [
@@ -9345,7 +9345,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 nóim:</strong> Fráma — fadhb an ranga ilchineálaigh agus an fáth nach n-oibríonn níos mó den rud céanna.",
-        "<strong>10–25 nóim:</strong> Léarscáil na bpróifílí — cur i láthair sé chárta Farol, le cásanna fíora (gan ainm).",
+        "<strong>10–25 nóim:</strong> Léarscáil na bpróifílí — cur i láthair seacht gcárta Farol, le cásanna fíora (gan ainm).",
         "<strong>25–45 nóim:</strong> Taispeántas praiticiúil — trí uirlis, trí chás úsáide, trí phróifíl ar leith.",
         "<strong>45–75 nóim:</strong> Obair i mbeirteanna — oiriúnaíonn gach beirt ábhar atá ann cheana do phróifíl ar leith.",
         "<strong>75–85 nóim:</strong> Comhroinnt thapa — taispeánann gach beirt a dtáirge i nóiméad amháin.",
@@ -9365,7 +9365,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "Bunaíonn an tAcht Oideachais 1998 creat ginearálta d'oideachas uilíoch agus comhionann in Éirinn.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Acht um Oideachas do Dhaoine a bhfuil Riachtanais Speisialta Oideachais acu (EPSEN Act, 2004) leagann amach cearta agus próisis le haghaidh measúnú agus plean oideachais aonair.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Leagann an tAcht um Oideachas do Dhaoine a bhfuil Riachtanais Speisialta Oideachais acu (EPSEN, 2004) prionsabal an oideachais chuimsithigh síos; níor tosaíodh fós na hailt a thabharfadh ceart reachtúil chun measúnaithe agus plean oideachais aonair.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Tá Éire tiomanta do Choinbhinsiún na NA ar Chearta Daoine faoi Mhíchumas (CRPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Foilsíodh Athbhreithniú ar Acht EPSEN i Meitheamh 2025, agus Plean Feidhmithe in 2026 a leagann amach conas a chuirfear a 51 moladh i bhfeidhm. Seasann an tAcht féin go fóill: athraíonn an plean an cleachtas agus an beartas ar dtús."
       ]},
@@ -9375,12 +9375,12 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ní gá diagnóis ná measúnú chun idirdhealú agus socruithe réasúnta a chur i bhfeidhm sa rang.",
       ]},
       { items: [
-        "NCSE (An Chomhairle Náisiúnta um Oideachas Speisialta) comhordaíonn seirbhísí agus foirgníonn beartais cuimsiúcháin.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Baill foirne tacaíochta scoile (SNA, Cúntóir Riachtanas Speisialta) tacaíonn le scoláirí i dtimpeallacht an ranga.",
-        "NEPS (An tSeirbhís Náisiúnta Síceolaíochta Oideachais) déanann measúnú agus tacaíonn le scoláirí.",
-        "Dréachtaítear an IEP (Plean Oideachais Aonair) ag an múinteoir acmhainne, na tuismitheoirí agus an NCSE.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Múinteoirí Acmhainne agus Foghlaim-Tacaíochta cuireann tacaíocht dhíreach ar fáil laistigh den rang agus lasmuigh de.",
-        "Cúntóirí Riachtanas Speisialta (SNAnna) cuireann cúnamh pearsanta ar fáil leis an scoláire.",
+        "Comhordaíonn an Chomhairle Náisiúnta um Oideachas Speisialta (NCSE) seirbhísí agus foilsíonn sí treoirlínte.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Is é an tEagraí Riachtanas Speisialta Oideachais (SENO) ón NCSE príomhtheagmhálaí na scoile.",
+        "Déanann an tSeirbhís Náisiúnta Síceolaíochta Oideachais (NEPS) measúnú agus tacaíonn sí le daltaí.",
+        "Ullmhaíonn an scoil plean tacaíochta (Comhad Tacaíochta an Dalta) i gcomhar leis na tuismitheoirí; níl an Plean Oideachais Aonair (IEP) éigeantach de réir dlí fós.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Cuireann múinteoirí oideachais speisialta tacaíocht dhíreach ar fáil sa rang agus lasmuigh de.",
+        "Cuireann Cúntóirí Riachtanas Speisialta (SNAnna) cúnamh pearsanta ar fáil don dalta.",
         "Measúnú síceolaíoch trí NEPS nó trí chleachtas príobháideach mar bhunús don IEP.",
       ]},
       { items: [
@@ -9390,24 +9390,24 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Béarla mar Theanga Bhreise (EAL) do scoláirí nach í an Ghaeilge ná an Béarla a gcéad teanga.",
-        "Cláir chuideachta teanga tacaíonn le scoláirí imirceacha agus dídeanaithe.",
+        "Tacaíonn cláir teanga le daltaí imirceacha agus dídeanacha.",
         "Tá an NCSE freagrach as tacaíocht a eagrú do scoláirí ón gcoigríoch.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
-        "Roinn Oideachais agus Scileanna (DES) maoirsíonn beartas agus maoiniú le haghaidh scoláirí le riachtanais speisialta.",
-        "Cigireacht scoile ag Cigireacht na Roinne measúnaíonn caighdeán cuimsiúcháin.",
-        "Ombudsman do Leanaí imscrúdaíonn gearáin ó thuismitheoirí faoi sheirbhísí oideachais.",
-        "Tá tuismitheoirí ina bpáirtithe bunúsacha san IEP agus caithfear a dtoiliú a fháil do mheasúnú.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Déanann an Roinn Oideachais agus Óige maoirseacht ar bheartas agus ar mhaoiniú do dhaltaí a bhfuil riachtanais speisialta oideachais acu.",
+        "Measúnaíonn Cigireacht na Roinne caighdeán an chuimsithe sna scoileanna.",
+        "Imscrúdaíonn an tOmbudsman do Leanaí gearáin ó thuismitheoirí tar éis dóibh nós imeachta gearán na scoile a leanúint.",
+        "Is páirtithe bunúsacha iad na tuismitheoirí sa phlean tacaíochta agus ní mór a dtoiliú a fháil le haghaidh measúnaithe.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Is féidir le tuismitheoirí gearán a dhéanamh le NCSE nó leis an Ombudsman do Leanaí mura bhfuil siad sásta.",
-        "Tá teidlíochtaí scoláirí bunaithe ar thuarascálacha measúnaithe agus ar mholtaí NCSE· tá cosc ar idirdhealú faoi na hAchtanna um Stádas Comhionann 2000–2018 agus tá sonraí na scoláirí faoi chosaint an Achta um Chosaint Sonraí 2018.<sup class=\"cite\"><a href=\"#ref-4\">4</a>,<a href=\"#ref-5\">5</a></sup>",
+        "Tá teidlíochtaí scoláirí bunaithe ar thuarascálacha measúnaithe agus ar mholtaí NCSE; tá cosc ar idirdhealú faoi na hAchtanna um Stádas Comhionann 2000–2018 agus tá sonraí na scoláirí faoi chosaint an Achta um Chosaint Sonraí 2018.<sup class=\"cite\"><a href=\"#ref-4\">4</a>,<a href=\"#ref-5\">5</a></sup>",
       ]},
     ],
     references: [
-      "<em>Coinbhinsiún na Náisiún Aontaithe ar Chearta Daoine faoi Mhíchumas</em> (CRPD, 2006), arna dhaingniú ag Éirinn in 2018; aithníonn Airteagal 24 an ceart chun oideachais chuimsithigh. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "<em>An tAcht Oideachais 1998</em>; bunaíonn sé an creat reachtúil ginearálta don chóras oideachais agus tugann sé cearta do thuismitheoirí maidir le hoideachas a gcuid leanaí. <a href=\"https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "<em>An tAcht um Oideachas do Dhaoine a bhfuil Riachtanais Speisialta Oideachais acu 2004</em> (EPSEN Act); príomhreachtaíocht na hÉireann maidir le riachtanais speisialta oideachais, a bhunaíonn an Chomhairle Náisiúnta um Oideachas Speisialta (NCSE) agus an ceart chun Plean Oideachais Aonair (IEP). <a href=\"https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "<em>An tAcht Míchumais 2005</em> agus na <em>hAchtanna um Stádas Comhionann 2000–2018</em>; leagann siad oibleagáidí ar sholáthraithe seirbhíse poiblí agus cuireann siad cosc ar idirdhealú i seirbhísí oideachais. <a href=\"https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
-      "<em>An tAcht um Chosaint Sonraí 2018</em>, a chuireann an Rialachán Ginearálta maidir le Cosaint Sonraí (RGCS/GDPR) i bhfeidhm in Éirinn; tá sonraí uile na scoláirí faoina chosaint agus ní roinntear iad gan toiliú. <a href=\"https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an foinse\">↗</a>",
+      "<em>Coinbhinsiún na Náisiún Aontaithe ar Chearta Daoine faoi Mhíchumas</em> (CRPD, 2006), arna dhaingniú ag Éirinn in 2018; aithníonn Airteagal 24 an ceart chun oideachais chuimsithigh. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "<em>An tAcht Oideachais 1998</em>; bunaíonn sé an creat reachtúil ginearálta don chóras oideachais agus tugann sé cearta do thuismitheoirí maidir le hoideachas a gcuid leanaí. <a href=\"https://www.irishstatutebook.ie/eli/1998/act/51/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "<em>An tAcht um Oideachas do Dhaoine a bhfuil Riachtanais Speisialta Oideachais acu 2004</em> (EPSEN Act); príomhreachtaíocht na hÉireann maidir le riachtanais speisialta oideachais, a bhunaíonn an Chomhairle Náisiúnta um Oideachas Speisialta (NCSE); níor tosaíodh fós na forálacha maidir leis an bPlean Oideachais Aonair (IEP). <a href=\"https://www.irishstatutebook.ie/eli/2004/act/30/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "<em>An tAcht Míchumais 2005</em> agus na <em>hAchtanna um Stádas Comhionann 2000–2018</em>; leagann siad oibleagáidí ar sholáthraithe seirbhíse poiblí agus cuireann siad cosc ar idirdhealú i seirbhísí oideachais. <a href=\"https://www.irishstatutebook.ie/eli/2005/act/14/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
+      "<em>An tAcht um Chosaint Sonraí 2018</em>, a chuireann an Rialachán Ginearálta maidir le Cosaint Sonraí (RGCS/GDPR) i bhfeidhm in Éirinn; tá sonraí uile na scoláirí faoina chosaint agus ní roinntear iad gan toiliú. <a href=\"https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
     ] },
     diferenciacao: { sections: [
       { items: [
@@ -9451,7 +9451,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Tá aiseolas éifeachtach sonrach, inghníomhaithe agus tugtha in am: tá „ar leathanach 2, cailltear an argóint toisc go bhfuil an nasc leis an bhfianaise in easnamh” úsáideach; níl „d'fhéadfadh sé a bheith níos fearr”.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-4\">4</a></sup>",
-        "I gcás daltaí le ADHD: tá aiseolas láithreach níos éifeachtaí ná aiseolas moillithe. Ná fan go dtí deireadh an tasc.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "I gcás daltaí le ADHD: tá aiseolas láithreach níos éifeachtaí ná aiseolas moillithe. Ná fan go dtí deireadh an taisc.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "I gcás daltaí le disléicse: d'fhéadfadh aiseolas ó bhéal nó fuaime a bheith níos inrochtana ná tráchtanna fada scríofa.",
         "Seachain daltaí a chur i gcomparáid lena chéile — déan comparáid idir an dalta agus a dhul chun cinn féin roimhe seo.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
       ]},
@@ -9505,13 +9505,13 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     tdah: { sections: [
       { items: [
         "Diffikultà biex iżżomm l-attenzjoni f'kompiti twal; jintilef f'istruzzjonijiet b'diversi passi.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
-        "Moviment kostanti — ma jibqax bilqiegħda, iħabbat idejh, iqum mingħajr raġuni apparenti.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Moviment kostanti — ma jibqax bilqiegħda, iċaqlaq idejh, iqum mingħajr raġuni apparenti.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Iwieġeb qabel ma tintemm il-mistoqsija; jaqta' kliem sħabu u l-għalliem.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
         "Jinsa l-materjali, l-iskadenzi u l-istruzzjonijiet mogħtija bil-fomm ftit minuti ilu — il-memorja tax-xogħol hija mgħobbija żżejjed.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Jista' jiffoka b'mod estrem fuq dak li jinteressah, u jagħti l-impressjoni (żbaljata) li „jista' meta jrid”; fil-verità, il-prestazzjoni tvarja skont l-interess u l-premju.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
-        "<strong>Mhux</strong> edukazzjoni ħażina, għażż jew nuqqas ta' karattru: dawn l-ideat żbaljati jistigmatizzaw u jdewmu l-appoġġ.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Mhux</strong> trobbija ħażina, għażż jew nuqqas ta' karattru: dawn l-ideat żbaljati jistigmatizzaw u jdewmu l-appoġġ.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>Mhux</strong> dejjem iperattività viżibbli — hemm preżentazzjoni predominantement inattenta, aktar frekwenti fil-bniet u ħafna drabi sottodijanjostikata.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-5\">5</a></sup>",
         "<strong>Ma jissolvix</strong> b'„jagħmel aktar sforz”: id-diffikultà tinsab fl-awtoregolazzjoni newroloġika, mhux fir-rieda.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -9730,14 +9730,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Id-data tal-minorenni hija soġġetta għal protezzjoni msaħħa (Artikolu 8 GDPR). Il-kunsens tal-ġenituri jew tuturi huwa obbligatorju.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Id-data tal-minorenni hija soġġetta għal protezzjoni msaħħa (Artikolu 8 GDPR). Meta servizz online jiddependi fuq il-kunsens, taħt il-limitu nazzjonali tal-età (13 sa 16-il sena) jagħtuh il-ġenituri jew it-tuturi; l-iskola dejjem irid ikollha bażi legali.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Iċċekkja fejn l-għodda taħżen id-data — fuq servers Ewropej jew mhux Ewropej, anonimizzata jew le.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Qatt iddaħħal ismijiet sħaħ, indirizzi, numri ta' identifikazzjoni jew dijanjosijiet kliniċi f'għodod tal-AI ġenerattiva.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Qatt iddaħħal ismijiet sħaħ, indirizzi, numri ta' identifikazzjoni jew dijanjożijiet kliniċi f'għodod tal-AI ġenerattiva.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Iddistingwi l-użu istituzzjonali (l-iskola tiffirma kuntratt) mill-użu personali tal-għalliem (responsabbiltà individwali).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "L-għarfien tal-emozzjonijiet huwa <strong>projbit</strong> f'kuntest edukattiv — fil-livelli kollha, wiċċ imb wiċċ jew online, tkun xi tkun l-età tal-istudenti. L-unika eċċezzjoni hija l-użu għal raġunijiet mediċi jew ta' sigurtà (Art. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Erba' użi skolastiċi huma kklassifikati bħala ta' <strong>riskju għoli</strong>: ammissjoni, evalwazzjoni tar-riżultati tat-tagħlim, deċiżjoni dwar il-livell ta' edukazzjoni li għalih jista' jaċċedi l-istudent, u monitoraġġ ta' mġiba projbita waqt it-testijiet. L-obbligi japplikaw mit-2 ta' Diċembru 2027 (Anness III, punt 3): l-iskadenza oriġinali, it-2 ta' Awwissu 2026, ġiet pospjata bil-pakkett Digital Omnibus tal-UE, adottat f'Ġunju 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Ir-rikonoxximent tal-emozzjonijiet huwa <strong>projbit</strong> f'kuntest edukattiv — fil-livelli kollha, wiċċ imb wiċċ jew online, tkun xi tkun l-età tal-istudenti. L-unika eċċezzjoni hija l-użu għal raġunijiet mediċi jew ta' sikurezza (Art. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Erba' użi skolastiċi huma kklassifikati bħala ta' <strong>riskju għoli</strong>: ammissjoni, evalwazzjoni tar-riżultati tat-tagħlim, deċiżjoni dwar il-livell ta' edukazzjoni li għalih jista' jaċċedi l-istudent, u monitoraġġ ta' mġiba projbita waqt it-testijiet. L-obbligi japplikaw mit-2 ta' Diċembru 2027 (Anness III, punt 3): l-iskadenza oriġinali, it-2 ta' Awwissu 2026, ġiet posposta bir-Regolament (UE) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Trasparenza: min jinteraġixxi ma' sistema tal-IA għandu jkun infurmat b'dan, u l-kontenut iġġenerat mill-IA għandu jkun identifikat bħala tali (Art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "L-iskola hija l-<em>implimentatur</em>: trid tieħu miżuri biex tappoġġa l-iżvilupp tal-litteriżmu fl-IA tal-persunal (Art. 4) — mingħajr ma jkollha tiggarantixxi livell speċifiku lil kull persuna — u, għal għodod ta' riskju għoli, twettaq valutazzjoni tal-impatt fuq id-drittijiet fundamentali (Art. 27), flimkien mal-valutazzjoni tal-impatt fuq il-protezzjoni tad-data mitluba mill-GDPR (Art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
@@ -9776,7 +9776,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Qafas — il-problema tal-klassi eteroġenja u għaliex aktar mill-istess ma jaħdimx.",
-        "<strong>10–25 min:</strong> Mappa tal-profili — preżentazzjoni tas-sitt karti tal-Farol, b'każijiet reali (anonimizzati).",
+        "<strong>10–25 min:</strong> Mappa tal-profili — preżentazzjoni tas-seba' karti tal-Farol, b'każijiet reali (anonimizzati).",
         "<strong>25–45 min:</strong> Wirja prattika — tliet għodod, tliet każijiet ta' użu, tliet profili distinti.",
         "<strong>45–75 min:</strong> Xogħol fil-pari — kull par jadatta materjal eżistenti għal profil speċifiku.",
         "<strong>75–85 min:</strong> Qsim mgħaġġel — kull par juri l-prodott tiegħu f'minuta waħda.",
@@ -9796,7 +9796,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "L-Att dwar l-Edukazzjoni (Kap. 605, 2019) jobbliga l-inklużjoni u l-aċċess għall-edukazzjoni għat-tfal kollha.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
-        "Il-Politika tal-Edukazzjoni Inklussiva (2019, „Route to Quality Inclusion”) tartikola l-approċċ Malti għall-bżonnijiet speċjali.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Il-Politika tal-Edukazzjoni Inklużiva (2019, „Route to Quality Inclusion”) tartikola l-approċċ Malti għall-bżonnijiet speċjali.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Malta rratifikat il-Konvenzjoni tal-NU dwar id-Drittijiet tal-Persuni b'Diżabilità (CRPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Iż-żewġ dokumenti ta' gwida — A National Inclusive Education Framework u A Policy on Inclusive Education in Schools: Route to Quality Inclusion — ġew ippubblikati fl-2019 u riveduti fl-2022. Uża l-verżjoni riveduta, mhux dik oriġinali."
       ]},
@@ -9806,13 +9806,13 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "L-LSE fil-klassi jappoġġja lill-istudenti fil-ħidma ta' kuljum bħala parti mill-provvista ordinarja.",
       ]},
       { items: [
-        "KNPD (Kummissjoni Nazzjonali Persuni b'Diżabilità) timmonitorja d-drittijiet u tinforma l-politika nazzjonali.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Il-Kummissjoni għad-Drittijiet ta' Persuni b'Diżabilità (CRPD, li qabel kienet il-KNPD) timmonitorja d-drittijiet u tagħti pariri dwar il-politika nazzjonali.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "LSE (Learning Support Educator) jappoġġja lill-istudenti b'bżonnijiet speċjali fil-klassi regolari.",
-        "Id-Dipartiment tal-Inklużjoni u r-Riżorsi tal-Edukazzjoni (DIER) jimmaniġġja s-servizzi ta' bżonnijiet speċjali.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "L-Inclusive Education Support Services jikkoordinaw is-servizzi ta' appoġġ fl-iskejjel tal-Istat.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Individual Educational Programme (IEP) jistabbilixxi l-objettivi u l-adattamenti individwalizzati għal kull student.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Statement of Needs: dokument li jidentifika l-bżonnijiet ta' student wara stħarriġ professjonali.",
         "L-LSEs jappoġġjaw lill-istudenti li jeħtieġu appoġġ fil-klassi ordinarja.",
-        "Psikologi skolastiċi huma disponibbli permezz tal-Iskejjel tal-Gvern u id-Direttorat għas-Servizzi Edukattivi.",
+        "Psikologi skolastiċi huma disponibbli permezz tal-Iskejjel tal-Gvern u d-Direttorat għas-Servizzi Edukattivi.",
       ]},
       { items: [
         "F'Malta m'hemmx leġiżlazzjoni speċifika għall-istudenti b'abbiltà għolja — il-qafas huwa wieħed ta' politika, mhux ta' liġi.",
@@ -9822,22 +9822,22 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Il-Malti u l-Ingliż huma l-ilsna uffiċjali tal-istruzzjoni f'Malta.",
         "L-appoġġ lingwistiku addizzjonali huwa disponibbli għal studenti li l-lingwa materna tagħhom mhix il-Malti jew l-Ingliż.",
-        "Programmi ta' integrazzjon għal studenti migranti u refuġjati huma koordinati mill-Aġenzija tal-Inklużjoni.",
+        "Il-programmi ta' integrazzjoni għal studenti migranti u refuġjati huma kkoordinati mill-International Learners' Directorate (li qabel kien il-Migrant Learners' Unit).",
       ]},
       { items: [
-        "Il-Ministeru tal-Edukazzjoni u l-Impjieg jissorvelja l-politika u l-implimentazzjoni tal-inklużjoni.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Il-ministeru responsabbli għall-edukazzjoni jissorvelja l-politika u l-implimentazzjoni tal-inklużjoni.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Il-Kummissarju tal-Edukazzjoni jieħu l-ilmenti dwar id-drittijiet tal-edukazzjoni.",
         "L-iskejjel għandhom jipproduċu Pjan ta' Inklużjoni u jirreġistraw l-adattamenti li jsiru.",
-        "Il-ġenituri huma msejħa biex jipparteċipaw fl-SDP u fil-laqgħat ta' reviżjoni.",
+        "Il-ġenituri huma msejħa biex jipparteċipaw fl-IEP u fil-laqgħat ta' reviżjoni.",
         "L-istudenti għandhom id-dritt li jiġu informati dwar id-drittijiet tagħhom fl-edukazzjoni.",
-        "L-ilmenti jistgħu jiġu ppreżentati lill-Kummissarju tal-Edukazzjoni jew lill-Ombudsman· id-data kollha tal-istudenti hija protetta taħt l-Att dwar il-Protezzjoni tad-Data (Kap. 586).<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "L-ilmenti jistgħu jiġu ppreżentati lill-Kummissarju tal-Edukazzjoni jew lill-Ombudsman; id-data kollha tal-istudenti hija protetta taħt l-Att dwar il-Protezzjoni tad-Data (Kap. 586).<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
     ],
     references: [
-      "<em>Il-Konvenzjoni tan-Nazzjonijiet Uniti dwar id-Drittijiet tal-Persuni b'Diżabilità</em> (CRPD, 2006), irratifikata minn Malta fl-2012; l-Artikolu 24 jistabbilixxi d-dritt għal edukazzjoni inklussiva. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
+      "<em>Il-Konvenzjoni tan-Nazzjonijiet Uniti dwar id-Drittijiet tal-Persuni b'Diżabilità</em> (CRPD, 2006), irratifikata minn Malta fl-2012; l-Artikolu 24 jistabbilixxi d-dritt għal edukazzjoni inklużiva. <a href=\"https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
       "<em>L-Att dwar l-Edukazzjoni (Kapitolu 605 tal-Liġijiet ta' Malta)</em>; il-qafas legali ġenerali tal-edukazzjoni li jobbliga l-aċċess u l-inklużjoni għat-tfal kollha ta' età skolastika. <a href=\"https://legislation.mt/eli/cap/605/eng\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
-      "<em>Politika dwar l-Edukazzjoni Inklussiva fl-Iskejjel</em> (Ministeru tal-Edukazzjoni, 2019); tartikola l-approċċ Malti għall-bżonnijiet edukattivi individwali, il-Learning Support Educators (LSE) u s-Individual Educational Programme (IEP).",
-      "<em>L-Att dwar l-Opportunitajiet Indaqs (Persuni b'Diżabilità) (Kapitolu 413 tal-Liġijiet ta' Malta)</em>; jiżgura li l-persuni b'diżabilità jgawdu l-istess drittijiet fundamentali mingħajr diskriminazzjoni u jistabbilixxi l-KNPD. <a href=\"https://legislation.mt/eli/cap/413/eng\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
+      "<em>Politika dwar l-Edukazzjoni Inklużiva fl-Iskejjel</em> (Ministeru tal-Edukazzjoni, 2019); tartikola l-approċċ Malti għall-bżonnijiet edukattivi individwali, il-Learning Support Educators (LSE) u s-Individual Educational Programme (IEP).",
+      "<em>L-Att dwar l-Opportunitajiet Indaqs (Persuni b'Diżabilità) (Kapitolu 413 tal-Liġijiet ta' Malta)</em>; jiżgura li l-persuni b'diżabilità jgawdu l-istess drittijiet fundamentali mingħajr diskriminazzjoni u jistabbilixxi l-Kummissjoni. <a href=\"https://legislation.mt/eli/cap/413/eng\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
       "<em>L-Att dwar il-Protezzjoni tad-Data 2018 (Kapitolu 586 tal-Liġijiet ta' Malta)</em>, li jimplimenta r-Regolament Ġenerali dwar il-Protezzjoni tad-Data (GDPR); id-data kollha tal-istudenti hija protetta u ma tinqasamx mingħajr kunsens. <a href=\"https://legislation.mt/eli/cap/586/eng\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
     ] },
     diferenciacao: { sections: [
@@ -10169,16 +10169,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Çocukların verileri güçlendirilmiş korumaya tabidir; velinin açık rızası zorunludur.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Çocukların verileri güçlendirilmiş korumaya tabidir. İşleme rızaya dayanıyorsa rızayı veli verir; okulun her zaman hukuki bir dayanağı olmalıdır.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Aracın veriyi nerede sakladığını kontrol edin — Avrupa’daki sunucular, Avrupa dışı sunucular, anonimleştirilmiş ya da değil.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Üretken yapay zekâ araçlarına asla tam ad, adres, kimlik numarası ya da klinik tanı girmeyin.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Kurumsal kullanımı (okulun sözleşme imzaladığı) öğretmenin kişisel kullanımından (bireysel sorumluluk) ayırın.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Duygu tanıma, eğitim ortamında <strong>yasaktır</strong> — her kademede, yüz yüze veya çevrimiçi, öğrencilerin yaşı ne olursa olsun. Tek istisna, tıbbi veya güvenlik gerekçeleriyle kullanımdır (md. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Dört okul kullanımı <strong>yüksek riskli</strong> sayılır: kabul, öğrenme çıktılarının değerlendirilmesi, öğrencinin erişebileceği eğitim düzeyine karar verilmesi ve sınavlar sırasında yasak davranışların izlenmesi. Yükümlülükler 2 Aralık 2027'den itibaren uygulanır (Ek III, 3. nokta): ilk son tarih olan 2 Ağustos 2026, Haziran 2026'da kabul edilen AB Digital Omnibus paketiyle ertelenmiştir.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Avrupa Birliği’nde duygu tanıma, eğitim ortamında <strong>yasaktır</strong> — her kademede, yüz yüze veya çevrimiçi, öğrencilerin yaşı ne olursa olsun. Tek istisna, tıbbi veya güvenlik gerekçeleriyle kullanımdır (md. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Dört okul kullanımı <strong>yüksek riskli</strong> sayılır: kabul, öğrenme çıktılarının değerlendirilmesi, öğrencinin erişebileceği eğitim düzeyine karar verilmesi ve sınavlar sırasında yasak davranışların izlenmesi. Yükümlülükler 2 Aralık 2027'den itibaren uygulanır (Ek III, 3. nokta): ilk son tarih olan 2 Ağustos 2026, (AB) 2026/1744 sayılı Tüzükle (Digital Omnibus) ertelenmiştir.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Şeffaflık: bir yapay zekâ sistemiyle etkileşime giren kişiye bu durum bildirilmelidir ve yapay zekâ tarafından üretilen içerik bu şekilde işaretlenmelidir (md. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Okul <em>uygulayıcıdır</em>: personelin yapay zekâ okuryazarlığının gelişimini desteklemek için önlemler almalı (md. 4) — her kişiye belirli bir düzeyi garanti etmek zorunda kalmadan — ve yüksek riskli araçlar için, GDPR'nin gerektirdiği veri koruma etki değerlendirmesinin yanı sıra temel haklar etki değerlendirmesi yapmalıdır (md. 27, md. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Türkiye’de yürürlükte olmayan bu düzenlemeye göre okul <em>uygulayıcıdır</em>: personelin yapay zekâ okuryazarlığının gelişimini desteklemek için önlemler almalı (md. 4) — her kişiye belirli bir düzeyi garanti etmek zorunda kalmadan — ve yüksek riskli araçlar için, GDPR'deki veri koruma etki değerlendirmesinin yanı sıra temel haklar etki değerlendirmesi yapmalıdır (md. 27, md. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Ağırlıklı olarak İngilizce veriyle eğitilmiş sistemler Türkçede ve Türkçe konuşulan bağlamlarda daha zayıf çalışabilir.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -10215,7 +10215,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 dk:</strong> Çerçeve — karma sınıf sorunu ve neden aynısından fazlasının işe yaramadığı.",
-        "<strong>10–25 dk:</strong> Profil haritası — Farol’un altı kartının, gerçek (kimliksizleştirilmiş) örneklerle tanıtımı.",
+        "<strong>10–25 dk:</strong> Profil haritası — Farol’un yedi kartının, gerçek (kimliksizleştirilmiş) örneklerle tanıtımı.",
         "<strong>25–45 dk:</strong> Uygulamalı gösterim — üç araç, üç kullanım örneği, üç farklı profil.",
         "<strong>45–75 dk:</strong> İkili çalışma — her ikili mevcut bir materyali belirli bir profile uyarlar.",
         "<strong>75–85 dk:</strong> Hızlı paylaşım — her ikili ürününü bir dakikada gösterir.",
@@ -10248,7 +10248,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Eğitsel değerlendirme, il ya da ilçedeki <strong>RAM</strong> (Rehberlik ve Araştırma Merkezi) tarafından yapılır, okul tarafından değil.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Yönlendirme ve randevu Bakanlığın MEBBİS-RAM modülü üzerinden yürür; velinin sürece katılımı zorunludur.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "RAM özel eğitim değerlendirme kurulu yerleştirmeye ve öğrencinin alacağı desteğe karar verir.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "RAM özel eğitim değerlendirme kurulu değerlendirme yapar ve yönlendirme raporunu hazırlar; yerleştirme kararını il ya da ilçe özel eğitim hizmetleri kurulu verir.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Özel eğitime ihtiyacı olduğu belirlenen her öğrenci için yıllık hedefleri olan ve gözden geçirilen bir <strong>BEP</strong> (Bireyselleştirilmiş Eğitim Programı) hazırlanır; BEP’i sınıf öğretmeninin ve velinin de yer aldığı bir ekip yazar ve ofiste kalan bir dosya değil, sınıfta kullanılan bir belgedir.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
@@ -10257,8 +10257,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Türkçe bilmeyen ya da dil yeterliliği sınırlı olan yabancı öğrenciler için <strong>uyum sınıfları</strong> açılır; öğrenciler burada öncelikle Türkçe dil eğitimi alır.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Yerleştirme, Bakanlıkça yapılan Türkçe yeterlilik sınavına göre belirlenir; 60 puanın altında kalan öğrenciler uyum sınıfına alınır.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
-        "Uygulama, <strong>PIKTES</strong> projesinin yürütüldüğü 26 ilde bu proje kapsamında, diğer 55 ilde Hayat Boyu Öğrenme Genel Müdürlüğü tarafından yürütülür.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "Öğrenciler, Bakanlıkça belirlenen ölçütlere göre okulda kurulan komisyonun değerlendirmesiyle belirlenir; sınıflar esas olarak ilkokul 2. sınıf düzeyinde, 10–30 öğrenciyle açılır.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "2025/62 sayılı Genelge uyum sınıflarını 29 ilde öngörür; diğer illerde Türkçesi yetersiz öğrenciler halk eğitimi merkezlerindeki Türkçe kurslarına yönlendirilir. Güncel yıl için il listesini kontrol edin.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
         "Kurucu metin: 573 sayılı KHK (1997); işleyişi belirleyen metin: Özel Eğitim Hizmetleri Yönetmeliği (2018).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
@@ -10272,7 +10272,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       "Engelliler Hakkında Kanun (5378 sayılı Kanun), 1 Temmuz 2005 — Mevzuat Bilgi Sistemi. <a href=\"https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5378.pdf\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
       "Özel Eğitim Hizmetleri Yönetmeliği, 7 Temmuz 2018 — MEB Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü. <a href=\"https://orgm.meb.gov.tr/meb_iys_dosyalar/2021_09/13145613_Ozel_EYitim_Hizmetleri_YonetmeliYi_son.pdf\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
       "Bilim ve Sanat Merkezleri Öğrenci Tanılama ve Yerleştirme Kılavuzu — MEB. <a href=\"https://orgm.meb.gov.tr/www/bilim-ve-sanat-merkezleri-ogrenci-tanilama-ve-yerlestirme-kilavuzu/icerik/3456/tr\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
-      "Yabancı Öğrenciler Uyum Sınıfları — MEB Hayat Boyu Öğrenme Genel Müdürlüğü genelgeleri (2019/15 ve 2020/7) ve PIKTES projesi. <a href=\"https://piktes.gov.tr/Haberler/Details/208\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
+      "Yabancı Öğrenciler Uyum Sınıfları Genelgesi (2025/62), Millî Eğitim Bakanlığı. <a href=\"https://www.lexpera.com.tr/mevzuat/genelgeler/yabanci-ogrenciler-uyum-siniflari-genelgesi-2025-62\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
       "Türkiye’nin BM Engelli Haklarına İlişkin Sözleşme’yi onayı — T.C. Dışişleri Bakanlığı, 29 Eylül 2009 tarihli açıklama. <a href=\"https://www.mfa.gov.tr/no_-167_-29-september-2009_-press-release-regarding-turkey_s-ratification-for-the-united-nations-convention-on-the-rights-of-persons-with-disabilities.en.mfa\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
     ],
     },
@@ -10606,16 +10606,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Opplysninger om barn har forsterket vern, og samtykke fra foresatte er påkrevd.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Opplysninger om barn har forsterket vern (GDPR art. 8). Bygger en nettjeneste på samtykke, må foresatte gi det for barn under den nasjonale aldersgrensen; skolen må alltid ha et behandlingsgrunnlag.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Sjekk hvor verktøyet lagrer data — europeiske servere, servere utenfor Europa, anonymisert eller ikke.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Skriv aldri inn fulle navn, adresser, fødselsnummer eller kliniske diagnoser i generativ KI.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skill mellom institusjonell bruk (skolen inngår avtale) og lærerens private bruk (individuelt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Følelsesgjenkjenning er <strong>forbudt</strong> i utdanningssammenheng — på alle nivåer, fysisk eller på nett, uansett elevenes alder. Det eneste unntaket er bruk av medisinske eller sikkerhetsmessige grunner (art. 5 nr. 1 bokstav f).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Fire skolebruk er klassifisert som <strong>høy risiko</strong>: opptak, vurdering av læringsresultater, avgjørelse om hvilket utdanningsnivå en elev får tilgang til, og overvåking av forbudt atferd under prøver. Pliktene gjelder fra 2. desember 2027 (vedlegg III punkt 3): den opprinnelige fristen, 2. august 2026, ble utsatt av EUs Digital Omnibus-pakke, vedtatt i juni 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "I EU er følelsesgjenkjenning <strong>forbudt</strong> i utdanningssammenheng — på alle nivåer, fysisk eller på nett, uansett elevenes alder. Det eneste unntaket er bruk av medisinske eller sikkerhetsmessige grunner (art. 5 nr. 1 bokstav f). KI-forordningen er ennå ikke gjennomført i norsk rett; en norsk KI-lov er under arbeid.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Fire skolebruk er klassifisert som <strong>høy risiko</strong>: opptak, vurdering av læringsresultater, avgjørelse om hvilket utdanningsnivå en elev får tilgang til, og overvåking av forbudt atferd under prøver. Pliktene gjelder fra 2. desember 2027 (vedlegg III punkt 3): den opprinnelige fristen, 2. august 2026, ble utsatt av forordning (EU) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Åpenhet: den som samhandler med et KI-system, skal få vite det, og KI-generert innhold skal merkes som sådan (art. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Skolen er <em>ibruktaker</em>: den må treffe tiltak for å støtte utviklingen av personalets KI-kompetanse (art. 4) — uten å måtte garantere et bestemt nivå for hver enkelt — og for høyrisikoverktøy gjennomføre en konsekvensvurdering for grunnleggende rettigheter (art. 27), i tillegg til personvernkonsekvensvurderingen som GDPR krever (art. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Når reglene blir norsk rett, vil skolen være <em>ibruktaker</em>: den må da treffe tiltak for å støtte utviklingen av personalets KI-kompetanse (art. 4) — uten å måtte garantere et bestemt nivå for hver enkelt — og for høyrisikoverktøy gjennomføre en konsekvensvurdering for grunnleggende rettigheter (art. 27). Kravet om personvernkonsekvensvurdering etter GDPR (art. 35) gjelder allerede.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Systemer trent på overveiende engelskspråklige data kan fungere svakere på norsk og i norsk sammenheng.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -10652,7 +10652,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 min:</strong> Ramme — utfordringen med sammensatte klasser, og hvorfor mer av det samme ikke virker.",
-        "<strong>10–25 min:</strong> Profilkart — de seks Farol-kortene presenteres med reelle (anonymiserte) eksempler.",
+        "<strong>10–25 min:</strong> Profilkart — de sju Farol-kortene presenteres med reelle (anonymiserte) eksempler.",
         "<strong>25–45 min:</strong> Praktisk demonstrasjon — tre verktøy, tre bruksområder, tre ulike profiler.",
         "<strong>45–75 min:</strong> Pararbeid — hvert par tilpasser et eksisterende materiell til en bestemt profil.",
         "<strong>75–85 min:</strong> Rask deling — hvert par viser sitt produkt på ett minutt.",
@@ -10674,7 +10674,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "<strong>Opplæringslova</strong> (LOV-2023-06-09-30) ble vedtatt i juni 2023 og har gjeldt siden <strong>1. august 2024</strong>, og erstatter loven fra 1998.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Loven fjerner ordet <em>spesialundervisning</em> med hensikt: begrepet ble vurdert som stigmatiserende og som noe som bidrar til utestengning.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "I stedet står tre ting — <strong>individuelt tilrettelagt opplæring</strong>, <strong>fysisk tilrettelegging</strong> og <strong>personleg assistanse</strong>.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "I stedet står tre ting — <strong>individuelt tilrettelagt opplæring</strong>, <strong>fysisk tilrettelegging</strong> og <strong>personlig assistanse</strong>.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Kapittel 11 regulerer dette, og skriver for første gang mandatet til PP-tjenesten inn i loven selv.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
       ]},
       { items: [
@@ -10737,7 +10737,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "Når tilpasningen i klasserommet ikke lenger strekker til og eleven fortsatt ikke får tilgang til læreplanen, er det et tegn på at det kan trengs spesialisert hjelp.",
-        "Tilpasset opplæring erstatter ikke skolens støttetiltak (rådgivningstjeneste, terapeuter, spesialundervisning) — den er det som skjer i det ordinære klasserommet ved siden av dem."
+        "Tilpasset opplæring erstatter ikke skolens støttetiltak (rådgivningstjeneste, terapeuter, individuelt tilrettelagt opplæring) — den er det som skjer i det ordinære klasserommet ved siden av dem."
       ]},
     ],
     },
@@ -10831,7 +10831,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Aðskildu lestur og greind strax í upphafi: „hún skilur mjög vel þegar hún heyrir það — vandinn snýr að lestrinum“.",
         "Hafðu í huga að lesblinda er að stórum hluta arfgeng: annað foreldrið kann að vera með ógreinda lesblindu, og samtalið getur vakið erfiðar minningar úr eigin skólagöngu.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Forðastu að leggja fram blöð full af rauðum leiðréttingum án samhengis — sýndu fyrst það sem nemandinn ræður þegar við.",
-        "Vertu áþreifanleg um aðlaganir sem þegar eru í gangi og um það sem heimilið getur gert: texta sem hljóð, upplestur án tímapressu.",
+        "Ræddu á áþreifanlegan hátt um aðlaganir sem þegar eru í gangi og um það sem heimilið getur gert: texta sem hljóð, upplestur án tímapressu.",
       ]},
       { items: [
         "Versnandi sjálfsmynd í námi („ég er heimsk“, „ég get þetta ekki“).",
@@ -10853,7 +10853,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>Þetta er ekki</strong> að „vera léleg í stærðfræði“ eða að æfa sig ekki: þetta er sértæk námsröskun með taugalíffræðilegan grunn, rétt eins og lesblinda er það fyrir lestur.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
-        "<strong>Þetta er ekki</strong> stærðfræðikvíði, þótt hvort tveggja nærist á hinu: kvíði versnar frammistöðuna, en reiknblinda er til óháð honum.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Þetta er ekki</strong> stærðfræðikvíði, þótt hvort tveggja nærist á hinu: kvíði gerir frammistöðuna verri, en reiknblinda er til óháð honum.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>Þetta hverfur ekki</strong> við fleiri eins dæmi: það batnar við skýra og skipulagða vinnu með talnaskyn, ekki við að endurtaka það sem þegar hefur brugðist.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
@@ -10874,7 +10874,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Viðvarandi munur á almennri röksemdafærslu og frammistöðu í stærðfræði án formlegs mats — vísaðu í skólaþjónustuna.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Skarast oft við lesblindu — hljóðkerfis- og talnaskerðingin fara saman — og við ADHD, þar sem yfirhlaðið vinnsluminni versnar reikninginn. Bregðist bæði lestur og tölur, þurfa aðlaganirnar að ná yfir hvort tveggja en ekki velja annað.",
+        "Skarast oft við lesblindu — hljóðkerfis- og talnaskerðingin fara saman — og við ADHD, þar sem yfirhlaðið vinnsluminni gerir reikninginn enn erfiðari. Bregðist bæði lestur og tölur, þurfa aðlaganirnar að ná yfir hvort tveggja en ekki velja annað.",
       ]},
     ],
     },
@@ -11042,16 +11042,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Upplýsingar um börn njóta aukinnar verndar og samþykki forsjáraðila er skilyrði.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Upplýsingar um börn njóta aukinnar verndar. Ef netþjónusta byggist á samþykki veita forsjáraðilar það fyrir börn undir aldursmörkum hvers lands; skólinn þarf alltaf að hafa lagaheimild.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kannaðu hvar verkfærið geymir gögnin — evrópskir netþjónar, netþjónar utan Evrópu, ópersónugreind eða ekki.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Sláðu aldrei inn full nöfn, heimilisföng, kennitölur eða klínískar greiningar í mállíkön.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Aðgreindu notkun á vegum stofnunar (skólinn gerir samning) frá einkanotkun kennarans (ábyrgð einstaklings).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Tilfinningagreining er <strong>bönnuð</strong> í skólastarfi — á öllum skólastigum, í staðnámi eða fjarnámi, óháð aldri nemenda. Eina undantekningin er notkun af læknisfræðilegum eða öryggisástæðum (5. gr. 1. mgr. f-liður).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Fjórar notkunartegundir í skólum eru flokkaðar sem <strong>áhættumiklar</strong>: innritun, mat á námsárangri, ákvörðun um það skólastig sem nemandi fær aðgang að, og eftirlit með bannaðri hegðun í prófum. Skyldurnar gilda frá 2. desember 2027 (III. viðauki, 3. liður): upphaflegum fresti, 2. ágúst 2026, var frestað með Digital Omnibus-pakka ESB, sem samþykktur var í júní 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Í ESB er tilfinningagreining <strong>bönnuð</strong> í skólastarfi — á öllum skólastigum, í staðnámi eða fjarnámi, óháð aldri nemenda. Eina undantekningin er notkun af læknisfræðilegum eða öryggisástæðum (5. gr. 1. mgr. f-liður). Reglugerðin hefur ekki enn tekið gildi á Íslandi.<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Fjórar notkunartegundir í skólum eru flokkaðar sem <strong>áhættumiklar</strong>: innritun, mat á námsárangri, ákvörðun um það skólastig sem nemandi fær aðgang að, og eftirlit með bannaðri hegðun í prófum. Skyldurnar gilda frá 2. desember 2027 (III. viðauki, 3. liður): upphaflegum fresti, 2. ágúst 2026, var frestað með reglugerð (ESB) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Gagnsæi: þeim sem á í samskiptum við gervigreindarkerfi skal tilkynnt um það, og efni sem gervigreind býr til skal merkt sem slíkt (50. gr.).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Skólinn er <em>innleiðandi</em>: hann verður að gera ráðstafanir til að styðja við þróun gervigreindarlæsis starfsfólks (4. gr.) — án þess að þurfa að tryggja tiltekið stig hverjum og einum — og, fyrir áhættumikil verkfæri, framkvæma mat á áhrifum á grundvallarréttindi (27. gr.), samhliða mati á áhrifum á persónuvernd sem persónuverndarreglugerðin krefst (35. gr.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Þegar reglurnar taka gildi hér á landi verður skólinn <em>innleiðandi</em>: hann þarf þá að gera ráðstafanir til að styðja við þróun gervigreindarlæsis starfsfólks (4. gr.) — án þess að þurfa að tryggja tiltekið stig hverjum og einum — og, fyrir áhættumikil verkfæri, framkvæma mat á áhrifum á grundvallarréttindi (27. gr.). Krafan um mat á áhrifum á persónuvernd samkvæmt persónuverndarreglugerðinni (35. gr.) gildir nú þegar.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Kerfi sem þjálfuð eru á aðallega enskum gögnum geta staðið sig verr á íslensku og í íslensku samhengi.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -11061,7 +11061,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Markmiðið er að auka sjálfstæði nemandans, ekki að leysa af hólmi þá vitsmunavinnu sem þroskar það.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
         "Aðgreindu <strong>aðgengisverkfæri</strong> (upplestur fyrir nemanda með lesblindu) frá <strong>staðgengilsverkfæri</strong> (mállíkan sem skrifar ritgerðina).<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
-        "Metðu reglulega: er nemandinn að þroska færni, eða er hún að þroska ósjálfstæði gagnvart verkfærinu?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
+        "Metðu reglulega: er nemandinn að þroska færni, eða er hann að þroska ósjálfstæði gagnvart verkfærinu?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
         "<strong>1.</strong> Ryður verkfærið raunverulegri hindrun úr vegi, eða býr það til skammleið sem sneiðir hjá náminu?<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
@@ -11088,7 +11088,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 mín:</strong> Rammi — áskorunin við fjölbreytta bekki og af hverju meira af því sama dugar ekki.",
-        "<strong>10–25 mín:</strong> Svipmyndakort — spjöldin sex kynnt með raunverulegum (ópersónugreindum) dæmum.",
+        "<strong>10–25 mín:</strong> Svipmyndakort — spjöldin sjö kynnt með raunverulegum (ópersónugreindum) dæmum.",
         "<strong>25–45 mín:</strong> Verkleg sýning — þrjú verkfæri, þrjú notkunardæmi, þrjár ólíkar svipmyndir.",
         "<strong>45–75 mín:</strong> Paravinna — hvert par lagar fyrirliggjandi efni að tiltekinni svipmynd.",
         "<strong>75–85 mín:</strong> Snögg deiling — hvert par sýnir afurð sína á einni mínútu.",
@@ -11109,7 +11109,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     legislacao: { sections: [
       { items: [
         "<strong>Lög um grunnskóla nr. 91/2008</strong> gera skólaskyldu að reglu frá sex til sextán ára aldurs og setja skóla án aðgreiningar sem umgjörð.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "<strong>Reglugerð nr. 585/2010</strong> um nemendur með sérþarfir í grunnskóla á við nemendur sem þurfa sérstakan stuðning samkvæmt mati á stuðningsþörf; yfirlýst markmið hennar er jafnrétti til náms.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "<strong>Reglugerð nr. 585/2010</strong> um stuðning við nemendur með sérþarfir í grunnskóla á við nemendur sem þurfa sérstakan stuðning samkvæmt mati á stuðningsþörf; yfirlýst markmið hennar er jafnrétti til náms.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Nemendur sem eiga erfitt með nám vegna sértækra námsörðugleika, tilfinninga- eða félagslegra erfiðleika og/eða fötlunar — þar á meðal nemendur með lesblindu og langveikir nemendur — eiga rétt á sérstökum stuðningi í samræmi við metna þörf.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "<strong>Skóli án aðgreiningar</strong> er leiðarstefið á öllum skólastigum, frá leikskóla til framhaldsskóla.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -11121,7 +11121,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "Samkvæmt reglugerð nr. 585/2010 gerir <strong>sérkennarinn</strong> einstaklingsnámskrána og skipuleggur kennsluna <strong>í samvinnu við forsjáraðila</strong>.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Áætlanir eru endurskoðaðar að minnsta kosti árlega.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
-        "Þetta gildir á leikskóla-, grunnskóla- og framhaldsskólastigi og í sérdeildum innan skóla.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
+        "Reglugerðin gildir um grunnskóla, einnig sérdeildir; um leikskóla og framhaldsskóla gilda sérstakar reglur.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
         "Greining er í höndum fagfólks með réttindi, ekki skólans; hlutverk kennarans er að fylgjast með og vísa áfram.",
       ]},
       { items: [
@@ -11142,7 +11142,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ],
     references: [
       "Lög um grunnskóla nr. 91/2008 — Alþingi. <a href=\"https://www.althingi.is/lagas/nuna/2008091.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
-      "Reglugerð nr. 585/2010 um nemendur með sérþarfir í grunnskóla. <a href=\"https://island.is/reglugerdir/nr/0585-2010\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
+      "Reglugerð nr. 585/2010 um stuðning við nemendur með sérþarfir í grunnskóla. <a href=\"https://island.is/reglugerdir/nr/0585-2010\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
       "Ísland: löggjöf og stefna — European Agency for Special Needs and Inclusive Education. <a href=\"https://www.european-agency.org/country-information/iceland/legislation-and-policy\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
       "Ísland: stuðningskerfi og sérhæfð þjónusta — European Agency for Special Needs and Inclusive Education. <a href=\"https://www.european-agency.org/country-information/iceland/systems-of-support-and-specialist-provision\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
       "Lög nr. 86/2021 um samþættingu þjónustu í þágu farsældar barna — OECD-umfjöllun. <a href=\"https://www.oecd.org/en/publications/well-being-knowledge-exchange-platform-kep_93d45d63-en/iceland-s-act-on-the-integration-of-services-in-the-interest-of-children-s-prosperity-prosperity-act_63070721-en.html\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
@@ -11167,8 +11167,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Þyngdarstig: búðu til útgáfur af sama efni með meiri eða minni málstuðningi, með eða án dæma, með eða án myndrænna vísbendinga.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
-        "Metðu hvað nemandinn kann, ekki hvernig hún skrifar. Nemandi með lesblindu getur sýnt hugtakaskilning munnlega eða með tæknistuðningi.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Skýr viðmið sem deilt er fyrir verkefnið gera nemandanum kleift að vita hvað er ætlast til, óháð því formi sem hún velur.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
+        "Metðu hvað nemandinn kann, ekki hvernig hann skrifar. Nemandi með lesblindu getur sýnt hugtakaskilning munnlega eða með tæknistuðningi.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Skýr viðmið sem deilt er fyrir verkefnið gera nemandanum kleift að vita hvað er ætlast til, óháð því formi sem hann velur.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Ferilmappa eða mat út frá mörgum verkum leyfir nemandanum að sýna framfarir yfir tíma, ekki bara á einni próstund.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
       ]},
       { items: [
@@ -11186,8 +11186,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       { items: [
         "<strong>Útgöngumiði</strong>: í lok tímans svarar nemandinn einni spurningu á tveimur mínútum — kennarinn sér strax hver skildi og hver ekki.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>Umferðarljós</strong>: grænt (skildi), gult (óviss), rautt (skildi ekki) — spjöld, límmiðar eða stafrænt.",
-        "<strong>Hugsa–para–deila</strong>: nemandinn hugsar ein, ræðir við sessunaut og deilir svo með bekknum — það dregur úr kvíða við að svara beint.",
-        "<strong>Við dyrnar</strong>: áður en nemandinn fer segir hún eitt sem hún lærði og eina spurningu sem hún situr enn með.",
+        "<strong>Hugsa–para–deila</strong>: nemandinn hugsar einn, ræðir við sessunaut og deilir svo með bekknum — það dregur úr kvíða við að svara beint.",
+        "<strong>Við dyrnar</strong>: áður en nemandinn fer segir hann eitt sem hann lærði og eina spurningu sem hann situr enn með.",
       ]},
       { items: [
         "Áhrifarík endurgjöf er nákvæm, framkvæmanleg og kemur í tæka tíð: „á blaðsíðu 2 missir röksemdin fótanna af því að tenginguna við heimildina vantar“ er gagnlegt; „þetta hefði mátt vera betra“ er það ekki.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-4\">4</a></sup>",
@@ -11421,7 +11421,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     },
     plnm: { sections: [
       { items: [
-        "Разуме много мање него што изгледа — говорни језик развија се много пре наставног, па ученик може деловати течно а да не прати садржај.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Разуме много мање него што изгледа — говорни језик развија се много пре наставног, па ученик може деловати као да течно говори а да не прати садржај.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Наизглед слаб успех, често несразмеран стварним способностима.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Ћутање на часу — може бити уобичајен „тихи период“ у усвајању језика, а не незаинтересованост.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Може бити исцрпљен на крају дана од обраде језика у реалном времену.",
@@ -11478,16 +11478,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Подаци о деци уживају појачану заштиту, а сагласност родитеља је обавезна.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Подаци о деци уживају појачану заштиту. Када се онлајн услуга заснива на пристанку, за дете испод законске старосне границе даје га родитељ; школа увек мора имати правни основ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверите где алатка чува податке — европски сервери, сервери ван Европе, анонимизовано или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Никада не уносите пуна имена, адресе, матичне бројеве ни клиничке дијагнозе у генеративне моделе.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разликујте институционалну употребу (школа склапа уговор) од личне употребе наставника (појединачна одговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Препознавање емоција је <strong>забрањено</strong> у образовном контексту — на свим нивоима, уживо или онлајн, без обзира на узраст ученика. Једини изузетак је употреба из медицинских или безбедносних разлога (чл. 5(1)(ф)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Четири школске примене сврставају се у <strong>висок ризик</strong>: упис, вредновање исхода учења, одлука о нивоу образовања коме ученик има приступ и надзор над забрањеним понашањем током тестова. Обавезе се примењују од 2. децембра 2027. (Анекс III, тачка 3): првобитни рок, 2. августа 2026., одложен је пакетом Digital Omnibus ЕУ, усвојеним у јуну 2026.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "У Европској унији је препознавање емоција <strong>забрањено</strong> у образовном контексту — на свим нивоима, уживо или онлајн, без обзира на узраст ученика. Једини изузетак је употреба из медицинских или безбедносних разлога (чл. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Четири школске примене сврставају се у <strong>висок ризик</strong>: упис, вредновање исхода учења, одлука о нивоу образовања коме ученик има приступ и надзор над забрањеним понашањем током тестова. Обавезе се примењују од 2. децембра 2027. (Анекс III, тачка 3): првобитни рок, 2. августа 2026., одложен је Уредбом (ЕУ) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Транспарентност: онај ко комуницира са системом вештачке интелигенције мора о томе бити обавештен, а садржај који генерише вештачка интелигенција мора бити означен као такав (чл. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Школа је <em>субјекат који уводи систем</em>: мора предузети мере за подршку развоју писмености запослених у области вештачке интелигенције (чл. 4) — без обавезе да свакој особи гарантује одређени ниво — и, за алате високог ризика, спровести процену утицаја на основна права (чл. 27), уз процену утицаја на заштиту података коју захтева ГДПР (чл. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "По том акту, који у Србији није на снази, школа је <em>субјекат који уводи систем</em>: мора предузети мере за подршку развоју писмености запослених у области вештачке интелигенције (чл. 4) — без обавезе да свакој особи гарантује одређени ниво — и, за алате високог ризика, спровести процену утицаја на основна права (чл. 27), уз процену утицаја на заштиту података (чл. 35 ГДПР).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Системи обучени претежно на подацима на енглеском могу слабије радити на српском и у српском контексту.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -11524,7 +11524,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 мин:</strong> Оквир — проблем хетерогеног одељења и зашто више истога не помаже.",
-        "<strong>10–25 мин:</strong> Мапа профила — шест Farol картица уз стварне (анонимизоване) примере.",
+        "<strong>10–25 мин:</strong> Мапа профила — седам Farol картица уз стварне (анонимизоване) примере.",
         "<strong>25–45 мин:</strong> Практичан приказ — три алатке, три примера употребе, три различита профила.",
         "<strong>45–75 мин:</strong> Рад у паровима — сваки пар прилагођава постојећи материјал одређеном профилу.",
         "<strong>75–85 мин:</strong> Брза размена — сваки пар показује свој рад за један минут.",
@@ -11544,7 +11544,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     },
     legislacao: { sections: [
       { items: [
-        "<strong>Закон о основама система образовања и васпитања</strong> усвојен је 2009. и више пута мењан, укључујући измене из 2017. и 2025.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Важећи <strong>Закон о основама система образовања и васпитања</strong> донет је 2017. („Службени гласник РС“, бр. 88/2017) и више пута мењан, последњи пут 2025. (бр. 19/2025); нацрт нових измена био је на јавној расправи у августу 2026.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Закон обавезује систем на инклузију и на разумно прилагођавање у складу са индивидуалним образовним планом, у основном, средњем и високом образовању.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Дијагностика припада стручњацима одговарајуће струке, а не школи; улога наставника је посматрање и упућивање.",
         "Настава се изводи и на језицима националних мањина; када се изводи на језику и писму мањине, школа је дужна да ученику организује и наставу српског језика.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
@@ -11570,7 +11570,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Тамо где мањине живе традиционално или у знатном броју, држава настоји да обезбеди могућност учења мањинског језика или наставе на том језику када има довољно захтева.<sup class=\"cite\"><a href=\"#ref-6\">6</a></sup>",
       ]},
       { items: [
-        "Основни пропис: Закон о основама система образовања и васпитања (2009, са изменама).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Основни пропис: Закон о основама система образовања и васпитања (2017, са изменама).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "План: ИОП1 прилагођени · ИОП2 измењени исходи · ИОП3 обогаћени, за изузетне способности.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Предлаже: школски тим за инклузивно образовање, уз родитеље; између система: интерресорна комисија.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-2\">2</a></sup>",
         "Језик наставе: учење српског за оне који га не знају и за ученике у мањинској настави.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
@@ -11655,14 +11655,14 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Може да се хиперфокусира на она што го интересира, што создава погрешен впечаток дека „може кога сака“; всушност учинокот варира со интересот и наградата.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
-        "<strong>Не е</strong> лошо воспитување, мрзеливост ниту слабост на карактерот: таквите претстави стигматизираат и го одложуваат поддржувањето.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>Не е</strong> лошо воспитување, мрзеливост ниту слабост на карактерот: таквите претстави стигматизираат и ја одложуваат поддршката.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>Не е</strong> секогаш видлива хиперактивност — постои претежно невнимателна форма, почеста кај девојчињата и често непрепознаена.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-5\">5</a></sup>",
         "<strong>Не се решава</strong> со тоа ученикот „повеќе да се потруди“: тешкотијата е во невролошката саморегулација, а не во волјата.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
         "Разложете ги упатствата: едно по едно, запишано на таблата, со определено време — тоа го намалува оптоварувањето на работната меморија.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Дозволете оправдано движење (делење материјали, бришење на таблата, носење порака).",
-        "Намалете ги конкурентните надразнувачи (место подалеку од прозорецот, вратата и најбучната група).",
+        "Намалете ги конкурентните дразби (место подалеку од прозорецот, вратата и најбучната група).",
         "Непосредна и честа позитивна повратна информација: кај АДХД чувствителноста на наградата е изменета (нетрпеливост на чекање), па непосредните награди делуваат подобро од одложените.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
       ]},
       { items: [
@@ -11858,7 +11858,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     },
     plnm: { sections: [
       { items: [
-        "Разбира многу помалку отколку што изгледа — говорниот јазик се развива многу пред наставниот, па ученикот може да изгледа течно без да ја следи содржината.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Разбира многу помалку отколку што изгледа — говорниот јазик се развива многу пред наставниот, па ученикот може да остава впечаток дека зборува течно без да ја следи содржината.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Навидум слаб успех, често несразмерен со вистинските способности.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "Молчење на часот — тоа може да биде вообичаен „тивок период“ во усвојувањето јазик, а не незаинтересираност.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "Може да биде исцрпен на крајот од денот од обработката на јазикот во реално време.",
@@ -11915,16 +11915,16 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
     ] },
     etica: { sections: [
       { items: [
-        "Податоците за деца уживаат засилена заштита, а согласноста на родителот е задолжителна.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Податоците за деца уживаат засилена заштита. Кога онлајн услугата се заснова на согласност, за дете под законската возрасна граница ја дава родителот; училиштето секогаш мора да има правна основа.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверете каде алатката ги чува податоците — европски сервери, сервери надвор од Европа, анонимизирано или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Никогаш не внесувајте полни имиња, адреси, матични броеви ниту клинички дијагнози во генеративни модели.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разликувајте институционална употреба (училиштето склучува договор) од лична употреба на наставникот (поединечна одговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
-        "Препознавањето емоции е <strong>забрането</strong> во образовен контекст — на сите нивоа, со физичко присуство или онлајн, без оглед на возраста на учениците. Единствен исклучок е употребата од медицински или безбедносни причини (чл. 5(1)(ѓ)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
-        "Четири училишни примени се класифицирани како <strong>висок ризик</strong>: запишување, оценување на резултатите од учењето, одлука за образовното ниво до кое ученикот има пристап и надзор над забрането однесување за време на тестови. Обврските се применуваат од 2 декември 2027 година (Анекс III, точка 3): првичниот рок, 2 август 2026 година, беше одложен со пакетот Digital Omnibus на ЕУ, усвоен во јуни 2026 година.<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
+        "Во Европската Унија препознавањето емоции е <strong>забрането</strong> во образовен контекст — на сите нивоа, со физичко присуство или онлајн, без оглед на возраста на учениците. Единствен исклучок е употребата од медицински или безбедносни причини (чл. 5(1)(f)).<sup class=\"cite\"><a href=\"#ref-6\">6</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Четири училишни примени се класифицирани како <strong>висок ризик</strong>: запишување, оценување на резултатите од учењето, одлука за образовното ниво до кое ученикот има пристап и надзор над забрането однесување за време на тестови. Обврските се применуваат од 2 декември 2027 година (Анекс III, точка 3): првичниот рок, 2 август 2026 година, беше одложен со Регулативата (ЕУ) 2026/1744 (Digital Omnibus).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
         "Транспарентност: оној што комуницира со систем со вештачка интелигенција мора да биде известен за тоа, а содржината создадена со вештачка интелигенција мора да биде означена како таква (чл. 50).<sup class=\"cite\"><a href=\"#ref-7\">7</a></sup>",
-        "Школата е <em>субјект што го воведува системот</em>: мора да преземе мерки за поддршка на развојот на писменоста за вештачка интелигенција кај персоналот (чл. 4) — без обврска да му гарантира одредено ниво на секое лице — и, за алатки со висок ризик, да спроведе процена на влијанието врз основните права (чл. 27), покрај процената на влијанието врз заштитата на податоците што ја бара ГДПР (чл. 35).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
+        "Според тој акт, кој не е на сила во Северна Македонија, училиштето е <em>субјект што го воведува системот</em>: мора да преземе мерки за поддршка на развојот на писменоста за вештачка интелигенција кај персоналот (чл. 4) — без обврска да му гарантира одредено ниво на секое лице — и, за алатки со висок ризик, да спроведе процена на влијанието врз основните права (чл. 27), покрај процената на влијанието врз заштитата на податоците (чл. 35 од ГДПР).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-7\">7</a></sup>",
       ]},
       { items: [
         "Системите обучени претежно на податоци на англиски може послабо да работат на македонски и во македонски контекст.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>",
@@ -11937,7 +11937,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Проценувајте редовно: развива ли ученикот вештина или зависност од алатката?<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",
       ]},
       { items: [
-        "<strong>1.</strong> Отстранува ли алатката вистинска пречка или создава кратенка што го заобиколува учењето?<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "<strong>1.</strong> Отстранува ли алатката вистинска пречка или создава полесен пат што го заобиколува учењето?<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
         "<strong>2.</strong> Заштитени ли се внесените податоци и постои ли согласност?",
         "<strong>3.</strong> Ќе го провери ли резултатот од алатката човек пред да стигне до ученикот?<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>",
         "<strong>4.</strong> Постои ли решение без вештачка интелигенција што работи подеднакво добро?",
@@ -11961,7 +11961,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
       { items: [
         "<strong>0–10 мин:</strong> Рамка — проблемот со разнородното одделение и зошто повеќе од истото не помага.",
-        "<strong>10–25 мин:</strong> Мапа на профилите — шесте Farol картички со вистински (анонимизирани) примери.",
+        "<strong>10–25 мин:</strong> Мапа на профилите — седумте Farol картички со вистински (анонимизирани) примери.",
         "<strong>25–45 мин:</strong> Практичен приказ — три алатки, три примери на употреба, три различни профили.",
         "<strong>45–75 мин:</strong> Работа во парови — секој пар приспособува постоен материјал на определен профил.",
         "<strong>75–85 мин:</strong> Брза размена — секој пар ја покажува својата работа за една минута.",
@@ -11998,8 +11998,8 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ученик со сложени потреби што следи изменета програма може да се запише во училиште со ресурсен центар — по избор на ученикот или родителите и со стручна препорака. Тоа е избор, а не распоредување.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
       { items: [
-        "Северна Македонија нема посебен закон за учениците со исклучителни способности; за нив важат истите механизми на индивидуализирана поддршка.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Индивидуалниот образовен план е инструментот преку кој наставата може да се продлабочи и обогати за ученик што напредува побрзо.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
+        "Нема посебен закон, но член 34 од Законот за основното образование ги уредува надарените и талентираните ученици, а во ноември 2026 година е донесена Концепција за откривање и работа со талентирани и надарени ученици во основното образование.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
+        "Работата со нив се одвива пред сè во редовната настава, а ја координира училишен тим за талентирани и надарени ученици.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
         "Наставата се изведува на македонски, а исто така и на албански, турски, српски и босански јазик.<sup class=\"cite\"><a href=\"#ref-5\">5</a></sup>",

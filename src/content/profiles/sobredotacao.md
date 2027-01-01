@@ -9,7 +9,7 @@ sections:
   - label: "Como se manifesta na sala"
     items:
       - "Termina as tarefas em minutos enquanto a turma demora a aula inteira."
-      - "Faz perguntas que saem do âmbito da matéria — ou desafia activamente o que está a ser ensinado."
+      - "Faz perguntas que saem do âmbito da matéria — ou desafia ativamente o que está a ser ensinado."
       - "Pode aparentar desinteresse, indisciplina ou apatia — muitas vezes sinais de tédio crónico e de subdesempenho.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
       - "Sensibilidade emocional acentuada; pode ser ansioso ou perfeccionista — os fatores psicossociais são determinantes no desenvolvimento do talento.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
       - "Risco real de subdesempenho — pode aprender a esconder a capacidade para não se destacar socialmente.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"

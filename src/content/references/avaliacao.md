@@ -31,8 +31,8 @@ sections:
       - "Sobredotação: evitar avaliações de mera reprodução de conteúdo — incluir questões de análise, síntese e criação."
   - label: "Quando referenciar"
     items:
-      - "Quando, mesmo com adaptações de avaliação, o aluno não consegue demonstrar aprendizagem, é sinal de que pode haver uma barreira mais profunda a investigar com o SPO."
-      - "Padrões persistentes (meses, não dias) de dificuldade específica numa área devem ser sinalizados formalmente."
+      - "Quando, mesmo com adaptações de avaliação, o aluno não consegue demonstrar aprendizagem, é sinal de que pode haver uma barreira mais profunda: fale com o psicólogo da escola (SPO) e apresente a situação ao coordenador da EMAEI, a equipa multidisciplinar de apoio à educação inclusiva."
+      - "Padrões persistentes (meses, não dias) de dificuldade específica numa área devem ser sinalizados formalmente ao coordenador da EMAEI, com a descrição do que observou."
 references:
   - "Black, P., & Wiliam, D. (1998). Assessment and classroom learning. <em>Assessment in Education: Principles, Policy & Practice</em>, 5(1), 7–74. <a href=\"https://doi.org/10.1080/0969595980050102\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"
   - "Hattie, J., & Timperley, H. (2007). The power of feedback. <em>Review of Educational Research</em>, 77(1), 81–112. <a href=\"https://doi.org/10.3102/003465430298487\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"
