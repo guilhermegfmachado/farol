@@ -37,7 +37,7 @@ sections:
       - "Discrepância persistente entre o raciocínio geral e o desempenho matemático sem avaliação formal — apresentar a situação ao coordenador da EMAEI, que pode envolver o psicólogo da escola.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "Perfis sobrepostos"
     items:
-      - "Sobrepõe-se com frequência à dislexia — os défices fonológico e numérico coexistem — e à TDAH, em que a memória de trabalho sobrecarregada agrava o cálculo. Quando a leitura e os números falham em conjunto, as adaptações devem cobrir as duas frentes, não escolher uma."
+      - "Sobrepõe-se com frequência à dislexia — os défices fonológico e numérico coexistem — e à PHDA, em que a memória de trabalho sobrecarregada agrava o cálculo. Quando a leitura e os números falham em conjunto, as adaptações devem cobrir as duas frentes, não escolher uma."
 related: ["dislexia", "tdah"]
 references:
   - "American Psychiatric Association. (2013). <em>Diagnostic and Statistical Manual of Mental Disorders</em> (5th ed.), Specific Learning Disorder. Arlington, VA: American Psychiatric Publishing."

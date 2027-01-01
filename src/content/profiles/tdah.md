@@ -1,10 +1,10 @@
 ---
 kind: "profile"
 order: 1
-title: "TDAH"
+title: "PHDA"
 category: "Perfil"
 subtitle: "Perturbação de Hiperatividade e Défice de Atenção"
-desc: "Défice de atenção, hiperatividade, ou ambos. Inquieto, impulsivo, distrai-se com facilidade."
+desc: "Défice de atenção, hiperatividade, ou ambos (também conhecida por TDAH). Inquieto, impulsivo, distrai-se com facilidade."
 sections:
   - label: "Como se manifesta na sala"
     items:
@@ -23,21 +23,21 @@ sections:
       - "Fragmentar as instruções: uma de cada vez, por escrito no quadro, com tempo definido — reduz a carga sobre a memória de trabalho.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
       - "Permitir movimento legítimo (distribuir materiais, apagar o quadro, levar recados)."
       - "Reduzir estímulos competitivos (lugar afastado da janela, da porta, do grupo mais barulhento)."
-      - "Reforço positivo imediato e frequente: na TDAH a sensibilidade à recompensa está alterada (aversão à espera), pelo que recompensas imediatas funcionam melhor do que as diferidas.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>"
+      - "Reforço positivo imediato e frequente: na PHDA a sensibilidade à recompensa está alterada (aversão à espera), pelo que recompensas imediatas funcionam melhor do que as diferidas.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>"
   - label: "Como comunicar com o EE"
     items:
       - "Começar pelo que o aluno faz bem — a reunião não pode abrir como uma lista de queixas, ou o EE fecha-se defensivamente."
-      - "Descrever comportamentos observados, não diagnósticos: \"quando há mais do que dois passos seguidos, perde o fio\" em vez de \"tem TDAH\"."
+      - "Descrever comportamentos observados, não diagnósticos: \"quando há mais do que dois passos seguidos, perde o fio\" em vez de \"tem PHDA\"."
       - "Antecipar a reação \"em casa não é assim\" — explicar que o contexto de grupo e a exigência de atenção prolongada na sala tornam os sintomas mais visíveis."
       - "Se sugerir avaliação, apresentá-la como recurso, não como punição: \"há apoio que o/a pode ajudar muito\" em vez de \"precisa de ser avaliado/a\"."
   - label: "Sinais de alerta para referenciação"
     items:
-      - "Falha disciplinar persistente apesar das adaptações na sala."
+      - "Dificuldades persistentes no comportamento ou nas aprendizagens apesar das adaptações na sala."
       - "Sinais de exclusão social pelos pares."
-      - "Sinais de comorbilidade (ansiedade, depressão, perturbação de oposição) — frequentes na TDAH e que justificam encaminhamento.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
+      - "Sinais de comorbilidade (ansiedade, depressão, perturbação de oposição) — frequentes na PHDA e que justificam encaminhamento.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
   - label: "Perfis sobrepostos"
     items:
-      - "A TDAH raramente vem sozinha: é frequente coexistir com perturbações da aprendizagem, incluindo dificuldades de leitura.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup> Na prática: quando as adaptações de atenção não chegam, procurar um padrão específico na leitura ou no cálculo antes de concluir que é “falta de esforço”."
+      - "A PHDA raramente vem sozinha: é frequente coexistir com perturbações da aprendizagem, incluindo dificuldades de leitura.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup> Na prática: quando as adaptações de atenção não chegam, procurar um padrão específico na leitura ou no cálculo antes de concluir que é “falta de esforço”."
 related: ["dislexia", "discalculia", "autismo", "dispraxia", "sobredotacao"]
 references:
   - "American Psychiatric Association. (2013). <em>Diagnostic and Statistical Manual of Mental Disorders</em> (5th ed.), Attention-Deficit/Hyperactivity Disorder. Arlington, VA: American Psychiatric Publishing."

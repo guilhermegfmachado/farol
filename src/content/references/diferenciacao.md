@@ -21,7 +21,7 @@ sections:
       - "Escolha controlada: oferecer 2–3 opções de formato de resposta (texto escrito, oral, desenho esquemático) — todos respondem ao mesmo conteúdo.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
       - "Andaime (scaffolding): fornecer um guião estruturado para alunos com mais dificuldade; retirar o guião progressivamente à medida que a autonomia cresce.<sup class=\"cite\"><a href=\"#ref-4\">4</a></sup>"
       - "Agrupamento flexível: grupos por interesse, por nível de domínio, ou mistos — rotacionar para evitar grupos fixos que se tornam identidades.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
-      - "Ajustes de tempo: mais tempo não significa menos rigor. Para alunos com TDAH ou dispraxia, dividir a tarefa em segmentos com pausas programadas."
+      - "Ajustes de tempo: mais tempo não significa menos rigor. Para alunos com PHDA ou dispraxia, dividir a tarefa em segmentos com pausas programadas."
       - "Nível de complexidade: para o mesmo tema, criar versões com mais ou menos suporte linguístico, com ou sem exemplos, com ou sem pistas visuais.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
   - label: "Avaliação diferenciada"
     items:

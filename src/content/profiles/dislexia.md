@@ -37,7 +37,7 @@ sections:
       - "Discrepância marcada entre desempenho oral e escrito sem diagnóstico formal — apresentar a situação ao coordenador da EMAEI, que pode envolver o psicólogo da escola.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "Perfis sobrepostos"
     items:
-      - "Coocorre com frequência com TDAH, discalculia e dispraxia — as perturbações da aprendizagem raramente vêm isoladas. Se as dificuldades ultrapassarem claramente a leitura e a escrita (atenção, cálculo, coordenação), alargar a observação em vez de atribuir tudo à dislexia."
+      - "Coocorre com frequência com PHDA, discalculia e dispraxia — as perturbações da aprendizagem raramente vêm isoladas. Se as dificuldades ultrapassarem claramente a leitura e a escrita (atenção, cálculo, coordenação), alargar a observação em vez de atribuir tudo à dislexia."
 related: ["tdah", "dispraxia", "discalculia", "plnm"]
 references:
   - "Lyon, G. R., Shaywitz, S. E., & Shaywitz, B. A. (2003). A definition of dyslexia. <em>Annals of Dyslexia</em>, 53, 1–14. <a href=\"https://doi.org/10.1007/s11881-003-0001-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"

@@ -37,7 +37,7 @@ sections:
       - "Subdesempenho académico súbito num aluno previamente identificado como capaz.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
   - label: "Perfis sobrepostos"
     items:
-      - "Sobredotação não exclui necessidades: a dupla excecionalidade (com autismo, TDAH ou dislexia) é precisamente a coexistência das duas. O aluno pode compensar durante anos e \"não parecer\" nem uma coisa nem outra — notas médias com raciocínio excecional são um sinal, não uma contradição."
+      - "Sobredotação não exclui necessidades: a dupla excecionalidade (com autismo, PHDA ou dislexia) é precisamente a coexistência das duas. O aluno pode compensar durante anos e \"não parecer\" nem uma coisa nem outra — notas médias com raciocínio excecional são um sinal, não uma contradição."
 related: ["tdah", "autismo"]
 references:
   - "Subotnik, R. F., Olszewski-Kubilius, P., & Worrell, F. C. (2011). Rethinking giftedness and gifted education: a proposed direction forward based on psychological science. <em>Psychological Science in the Public Interest</em>, 12(1), 3–54. <a href=\"https://doi.org/10.1177/1529100611418056\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"
