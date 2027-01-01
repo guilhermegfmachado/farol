@@ -81,8 +81,8 @@ export const countryLegal: Record<string, CountryLegal> = {
         label: 'Was ohne Verfahren möglich ist',
         items: [
           `Innere Differenzierung, Sitzordnung, gestufte Aufgaben, mehr Zeit und mündliche statt schriftlicher Nachweise brauchen weder Bescheid noch Gutachten — sie sind gewöhnliche Unterrichtsgestaltung.`,
-          `<strong>Nachteilsausgleich</strong> gleicht die Bedingungen aus, unter denen geprüft wird (Zeit, Form, Hilfsmittel), und verändert das Anforderungsniveau nicht.${c(4)}`,
-          `Bei Schularbeiten werden Inhalt, Ausdruck, Sprachrichtigkeit und Schreibrichtigkeit beurteilt; eine schwache Schreibrichtigkeit kann durch die übrigen Bereiche ausgeglichen werden — die Grundlage für den Umgang mit Lese-Rechtschreib-Schwäche (§ 16 LBV).${c(4)}`,
+          `<strong>Ausgleichende Maßnahmen</strong> (oft „Nachteilsausgleich“ genannt) passen bei Behinderung die Bedingungen der Leistungsfeststellung an (Zeit, Form, Hilfsmittel), ohne die Anforderungen zu senken; Näheres regelt das Rundschreiben Nr. 3/2026.${c(4)}`,
+          `Bei Schularbeiten werden Inhalt, Ausdruck, Sprachrichtigkeit und Schreibrichtigkeit beurteilt; eine schwache Schreibrichtigkeit kann durch die übrigen Bereiche ausgeglichen werden — die Grundlage für den Umgang mit Lese-Rechtschreib-Schwäche (§ 16 LBVO).${c(4)}`,
         ],
       },
       {
@@ -107,8 +107,8 @@ export const countryLegal: Record<string, CountryLegal> = {
         label: 'Deutsch als Zweitsprache',
         items: [
           `Der Sprachstand wird mit <strong>MIKA-D</strong> erhoben; das Ergebnis entscheidet über den ordentlichen oder außerordentlichen Status.${c(7)}`,
-          `Bei außerordentlichem Status besuchen Schülerinnen und Schüler Deutschförderklassen (15 Wochenstunden in der Primarstufe, 20 in der Sekundarstufe) oder Deutschförderkurse.${c(7)}`,
-          `Seit der Weiterentwicklung der Deutschförderung können Schulen zwischen autonomer Deutschförderung und dem Modell der Deutschförderklassen wählen.${c(7)}`,
+          `Im Standardmodell besuchen außerordentliche Schülerinnen und Schüler Deutschförderklassen (15 Wochenstunden in der Primarstufe, 20 in der Sekundarstufe) oder Deutschförderkurse (6 Wochenstunden).${c(7)}`,
+          `Seit dem Schuljahr 2026/27 können Schulen mit einem Sprachförderkonzept die Deutschförderung stattdessen schulautonom gestalten; MIKA-D ist nur noch einmal pro Schuljahr verpflichtend, am Ende des Sommersemesters.${c(7)}`,
           `Ein außerordentlicher Status betrifft die Unterrichtssprache, nicht die Begabung — Sprachbarriere und Lernstörung sind getrennt zu prüfen.`,
         ],
       },
@@ -116,7 +116,7 @@ export const countryLegal: Record<string, CountryLegal> = {
         label: 'Zum Nachschlagen',
         items: [
           `SPF-Feststellung: § 8 Schulpflichtgesetz 1985, zuständig ist die Bildungsdirektion.${c(1)}`,
-          `Nachteilsausgleich und Beurteilung: § 16 Leistungsbeurteilungsverordnung.${c(4)}`,
+          `Ausgleichende Maßnahmen: § 18 Abs. 6 SchUG, § 2 Abs. 4 und § 11 Abs. 8 LBVO; Beurteilung von Schularbeiten: § 16 LBVO.${c(4)}`,
           `Überspringen von Schulstufen: §§ 26 und 26a Schulunterrichtsgesetz.${c(6)}`,
           `Deutschförderung und Sprachstandsfeststellung: MIKA-D und Deutschförderklassen.${c(7)}`,
           `Erste Anlaufstelle: Schulpsychologie–Bildungsberatung der zuständigen Bildungsdirektion.${c(5)}`,
@@ -128,7 +128,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       `Schulpflichtgesetz 1985, § 8 (Schulbesuch bei sonderpädagogischem Förderbedarf), Bundesrecht konsolidiert.${srcDe(risSchPflG8)}`,
       `Übereinkommen über die Rechte von Menschen mit Behinderungen (UN-Behindertenrechtskonvention), BGBl. III Nr. 155/2008, in Kraft seit 26. Oktober 2008.${srcDe(risUnBrk)}`,
       `Nationaler Aktionsplan Behinderung 2022–2030, Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz.${srcDe('https://www.sozialministerium.gv.at/Themen/Soziales/Menschen-mit-Behinderungen/UN-Behindertenrechtskonvention.html')}`,
-      `Verordnung über die Leistungsbeurteilung (LBV), § 16 — Beurteilung von Schularbeiten nach Inhalt, Ausdruck, Sprachrichtigkeit und Schreibrichtigkeit.`,
+      `Leistungsbeurteilungsverordnung (LBVO), §§ 2, 11 und 16, sowie Rundschreiben Nr. 3/2026 „Leistungsfeststellung und Leistungsbeurteilung“, Bundesministerium für Bildung, gültig seit 23. November 2026.${srcDe('https://rundschreiben-db.bmb.gv.at/rundschreiben/?id=3')}`,
       `Schulpsychologie–Bildungsberatung der Bildungsdirektionen — Beratungsstellen in allen Bildungsregionen, kostenlos und vertraulich.`,
       `Schulunterrichtsgesetz, §§ 26 und 26a (Begabungsförderung — Überspringen von Schulstufen).${srcDe('https://www.jusline.at/gesetz/schug/paragraf/26')}`,
       `Deutschförderklassen und Deutschförderkurse sowie MIKA-D zur Feststellung des (außer-)ordentlichen Status, Bundesministerium für Bildung / IQS.${srcDe('https://www.iqs.gv.at/themen/nationale-kompetenzerhebung/mika-d')}`,
@@ -150,7 +150,7 @@ export const countryLegal: Record<string, CountryLegal> = {
           `Het vertrekt van het recht op kwaliteitsvol inclusief onderwijs voor elk kind.${c(1)}`,
           `Een specifieke onderwijsbehoefte wordt niet als een persoonlijk gebrek gezien (medisch deficitdenken), maar als een <strong>afstemmingsprobleem</strong> tussen de klas- en schoolcontext en de behoeften van de leerling.${c(1)}`,
           `Leersteuncentra ondersteunen leerlingen met specifieke onderwijsbehoeften in het gewoon onderwijs; de ondersteuning richt zich op de leerling, de leraar én het schoolteam.${c(1)}`,
-          `De leersteuncentra zijn vanaf het schooljaar 2025-2026 definitief erkend; er zijn er maximaal 47, en de leersteuners kregen voor het eerst een vaste benoeming.`,
+          `De leersteuncentra zijn vanaf het schooljaar 2025-2026 definitief erkend. Het Onderwijspact van december 2026 plant om hun werking grotendeels in de schoolteams onder te brengen; tot het decreet is aangepast, blijft de huidige regeling gelden.`,
         ],
       },
       {
@@ -173,7 +173,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Anderstalige nieuwkomers',
         items: [
-          `<strong>OKAN</strong> (onthaalonderwijs voor anderstalige nieuwkomers) bestaat sinds 1995 en vangt leerlingen op die het Nederlands nog niet kennen.${c(3)}`,
+          `<strong>OKAN</strong> (onthaalonderwijs voor anderstalige nieuwkomers) vangt in het secundair onderwijs leerlingen op die het Nederlands nog niet kennen; in het basisonderwijs komen sinds 1 september 2026 <strong>taalheldklassen</strong> in de plaats. Controleer vanaf welk leerjaar dat voor uw school geldt.${c(3)}`,
           `Scholen werken met een individueel leertraject tijdens het onthaaljaar én bij de overgang naar het gewoon onderwijs.${c(3)}`,
           `Nieuwkomers blijven vaker zitten en zijn oververtegenwoordigd in bso en tso — beoordeel taalbarrière en leerstoornis apart.${c(3)}`,
         ],
@@ -191,7 +191,7 @@ export const countryLegal: Record<string, CountryLegal> = {
           `Leersteun en verslagen: Leersteundecreet, van kracht sinds 1 september 2023.${c(1)}`,
           `Fasen van zorg en STICORDI/ReDiCoDis: het zorgcontinuüm.${c(2)}`,
           `Eerste stap buiten de school: het CLB.${c(2)}`,
-          `Anderstalige nieuwkomers: OKAN.${c(3)}`,
+          `Anderstalige nieuwkomers: OKAN (secundair) en taalheldklassen (basisonderwijs).${c(3)}`,
         ],
       },
     ],
@@ -199,7 +199,7 @@ export const countryLegal: Record<string, CountryLegal> = {
     references: [
       `Decreet leersteun (Leersteundecreet), goedgekeurd op 3 mei 2023, in werking sinds 1 september 2023 — Onderwijs Vlaanderen.${srcNl('https://onderwijs.vlaanderen.be/nl/leerlingen-met-specifieke-onderwijsbehoeften-in-het-secundair-onderwijs')}`,
       `Het zorgcontinuüm: brede basiszorg, verhoogde zorg en uitbreiding van zorg — Prodia.${srcNl('https://prodiagnostiek.be/het-zorgcontinuum/brede-basiszorg/')}`,
-      `Onthaalonderwijs voor anderstalige nieuwkomers (OKAN) — Onderwijs Vlaanderen.${srcNl('https://onderwijs.vlaanderen.be/nl/okan')}`,
+      `Onthaalonderwijs voor anderstalige nieuwkomers (OKAN) — Onderwijs Vlaanderen; voor het basisonderwijs: Taalheldendecreet, stuk 799 (2025-2026), Belgisch Staatsblad van 29 juni 2026.${srcNl('https://onderwijs.vlaanderen.be/nl/okan')}`,
       `Ondersteuningsbeleid cognitief sterk functionerende leerlingen — Onderwijs Vlaanderen.${srcNl('https://onderwijs.vlaanderen.be/oproep-ondersteuningsbeleid-cognitief-sterk-functionerende-leerlingen')}`,
     ],
   },
@@ -247,15 +247,15 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Élèves primo-arrivants',
         items: [
-          `Le <strong>DASPA</strong> (dispositif d’accueil et de scolarisation des élèves primo-arrivants), voté le 18 mai 2012, organise l’accueil, l’orientation et l’intégration.${c(4)}`,
-          `La durée en DASPA va d’une semaine à un an, prolongeable de six mois au maximum sur décision du conseil d’intégration.${c(4)}`,
+          `Le <strong>DASPA</strong> (dispositif d’accueil et de scolarisation des élèves primo-arrivants et assimilés), régi par le décret du 7 février 2019, organise l’accueil, l’orientation et l’intégration.${c(4)}`,
+          `La durée en DASPA va d’une semaine à un an, prolongeable de six mois (jusqu’à un an pour un élève non alphabétisé) sur décision du conseil d’intégration et avec l’accord des responsables légaux.${c(4)}`,
           `La barrière linguistique n’est pas un trouble d’apprentissage: les deux s’évaluent séparément.`,
         ],
       },
       {
         label: 'À retenir',
         items: [
-          `Aménagements raisonnables: décret du 7 décembre 2017.${c(1)}`,
+          `Aménagements raisonnables: décret du 7 décembre 2017, intégré au Code de l’enseignement (art. 1.7.8-1 et suivants).${c(1)}`,
           `Appui à l’école ordinaire: pôle territorial rattaché à une école siège.${c(2)}`,
           `Premier relais hors de l’équipe éducative: le CPMS.${c(1)}`,
           `Primo-arrivants: DASPA.${c(4)}`,
@@ -267,7 +267,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       `Décret du 7 décembre 2017 relatif à l’accueil, à l’accompagnement et au maintien dans l’enseignement ordinaire fondamental et secondaire des élèves présentant des besoins spécifiques.${srcFr('https://gallilex.cfwb.be/textes-normatifs/44807')}`,
       `Pôles territoriaux — Pacte pour un Enseignement d’excellence, Fédération Wallonie-Bruxelles.${srcFr('https://pactepourunenseignementdexcellence.cfwb.be/actualites/pacte-enseignement-excellence-poles-territoriaux-ecole-inclusive-besoins-specifiques/')}`,
       `Les aménagements raisonnables — enseignement.be, Fédération Wallonie-Bruxelles.${srcFr('https://www.enseignement.be/index.php?page=27781')}`,
-      `Décret du 18 mai 2012 visant à mettre en place un dispositif d’accueil et de scolarisation des élèves primo-arrivants (DASPA).`,
+      `Décret du 7 février 2019 visant à l’accueil, la scolarisation et l’accompagnement des élèves qui ne maîtrisent pas la langue de l’enseignement (DASPA et FLA).${srcFr('https://gallilex.cfwb.be/textes-normatifs/46275')}`,
     ],
   },
 
@@ -307,7 +307,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Laufende Reform',
         items: [
-          `Die Förderschulen beider Schulnetze — das ZFP und die Pater-Damian-Fördergrundschule — werden strukturell zusammengeführt; das neue <strong>Zentrum für inklusive Pädagogik</strong> (ZiP) soll 2026 seine Arbeit aufnehmen.${c(5)}`,
+          `Das Sonderdekret vom 22. April 2024 hat den institutionellen Rahmen für das <strong>Zentrum für inklusive Pädagogik</strong> (ZiP) geschaffen, in dem das ZFP und die Pater-Damian-Fördergrundschule aufgehen sollen; Aufgaben und Finanzierung muss noch ein ordentliches Dekret regeln (Stand Juli 2026).${c(5)}`,
           `Prüfen Sie bei konkreten Verfahren daher stets den aktuellen Stand bei der zuständigen Stelle.`,
         ],
       },
@@ -327,7 +327,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       `Dekret vom 11. Mai 2009 über das Zentrum für Förderpädagogik.${srcDe('https://zfp.be/index.php?id=76')}`,
       `Dekret vom 25. Juni 2012 über die Schulinspektion, die Schulentwicklungsberatung und die Schulberatung für Inklusion und Integration.`,
       `Pädagogische Förderung und Beratung in der Deutschsprachigen Gemeinschaft — Eurydice.${srcDe('https://eurydice.eacea.ec.europa.eu/de/national-education-systems/belgium-german-speaking-community/paedagogische-foerderung-und-beratung')}`,
-      `Reform im Bereich der Förderpädagogik: Zusammenführung von ZFP und Pater-Damian-Fördergrundschule zum Zentrum für inklusive Pädagogik (ZiP) ab 2026.${srcDe('https://lydiaklinkenberg.be/reform-im-bereich-der-foerderpaedagogik/')}`,
+      `Reform im Bereich der Förderpädagogik: Zusammenführung von ZFP und Pater-Damian-Fördergrundschule zum Zentrum für inklusive Pädagogik (ZiP), Sonderdekret vom 22. April 2024.${srcDe('https://lydiaklinkenberg.be/reform-im-bereich-der-foerderpaedagogik/')}`,
     ],
   },
   'el-cy': {
@@ -344,7 +344,7 @@ export const countryLegal: Record<string, CountryLegal> = {
         items: [
           `Ο περί Αγωγής και Εκπαίδευσης Παιδιών με Ειδικές Ανάγκες Νόμος 113(Ι)/1999 εφαρμόζεται από τον Σεπτέμβριο του 2001, μαζί με τους αντίστοιχους Κανονισμούς του 2001.${c(1)}`,
           `Κατοχυρώνει το <strong>δικαίωμα φοίτησης στη γενική εκπαίδευση</strong> και θεσπίζει μηχανισμό εντοπισμού, αξιολόγησης και επαναξιολόγησης του παιδιού, με διασφαλισμένη συμμετοχή των γονέων στη λήψη αποφάσεων.${c(1)}`,
-          `Ο νόμος έχει τροποποιηθεί με τους Νόμους 69(Ι)/2001, 87(Ι)/2014 και 166(Ι)/2020 — ελέγχετε πάντα την ισχύουσα ενοποιημένη μορφή.${c2(1, 2)}`,
+          `Ο νόμος έχει τροποποιηθεί με τους Νόμους 69(Ι)/2001, 87(Ι)/2014, 166(Ι)/2020 και 131(Ι)/2025 (δυνατότητα παράτασης της φοίτησης έως τα 22 έτη)· νέο τροποποιητικό νομοσχέδιο συζητείται στη Βουλή (Δεκέμβριος 2026) — ελέγχετε πάντα την ισχύουσα ενοποιημένη μορφή.${c2(1, 2)}`,
         ],
       },
       {
@@ -365,7 +365,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Για γρήγορη αναφορά',
         items: [
-          `Κεντρικός νόμος: 113(Ι)/1999, όπως τροποποιήθηκε (69(Ι)/2001, 87(Ι)/2014, 166(Ι)/2020).${c(1)}`,
+          `Κεντρικός νόμος: 113(Ι)/1999, όπως τροποποιήθηκε (69(Ι)/2001, 87(Ι)/2014, 166(Ι)/2020, 131(Ι)/2025).${c(1)}`,
           `Αποφασιστικό όργανο: Επαρχιακή Επιτροπή Ειδικής Αγωγής και Εκπαίδευσης, μετά από πολυθεματική αξιολόγηση.${c(1)}`,
           `Πρώτη επαφή για το σχολείο: Υπηρεσία Εκπαιδευτικής Ψυχολογίας.${c(3)}`,
         ],
@@ -374,7 +374,7 @@ export const countryLegal: Record<string, CountryLegal> = {
     refsLabel: 'Παραπομπές',
     references: [
       `Ο περί Αγωγής και Εκπαίδευσης Παιδιών με Ειδικές Ανάγκες Νόμος του 1999 (113(Ι)/1999), ενοποιημένο κείμενο.${srcEl('https://www.cylaw.org/nomoi/enop/non-ind/1999_1_113/full.html')}`,
-      `Τροποποιητικοί νόμοι 69(Ι)/2001, 87(Ι)/2014 και 166(Ι)/2020.${srcEl('https://www.cylaw.org/nomoi/indexes/1999_1_113.html')}`,
+      `Τροποποιητικοί νόμοι 69(Ι)/2001, 87(Ι)/2014, 166(Ι)/2020 και 131(Ι)/2025.${srcEl('https://www.cylaw.org/nomoi/indexes/1999_1_113.html')}`,
       `Συνεργασία της Υπηρεσίας Εκπαιδευτικής Ψυχολογίας με τα σχολεία — Υπουργείο Παιδείας, εγκύκλιος.${srcEl('https://enimerosi.moec.gov.cy/archeia/1/ypp18857a')}`,
     ],
   },
@@ -391,9 +391,9 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Loi du 20 juillet 2018 — le texte central',
         items: [
-          `La loi du 20 juillet 2018 crée les <strong>centres de compétences en psycho-pédagogie spécialisée</strong> en faveur de l’inclusion scolaire, ainsi que le <strong>Service national de l’éducation inclusive</strong> (SNEI).${c(1)}`,
+          `La loi du 20 juillet 2018 crée les <strong>centres de compétences en psycho-pédagogie spécialisée</strong> en faveur de l’inclusion scolaire; la loi du 30 juin 2023 y a ajouté le <strong>Service national de l’éducation inclusive</strong> (SNEI).${c(1)}`,
           `Huit centres de compétences et une agence répondent aux besoins spécifiques que les élèves peuvent présenter.${c(2)}`,
-          `Parmi eux: le centre pour le développement socio-émotionnel, le Centre pour le développement des apprentissages Grande-Duchesse Maria Teresa (dyslexie, dyscalculie, dyspraxie) et le centre pour enfants et jeunes intellectuellement précoces.${c(2)}`,
+          `Parmi eux: le centre pour le développement socio-émotionnel, le Centre pour le développement des apprentissages Grande-Duchesse Maria Teresa (dyslexie, dyscalculie, dyspraxie) et le Centre pour enfants et jeunes à haut potentiel (CEJHP).${c(2)}`,
         ],
       },
       {
@@ -414,16 +414,16 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'À retenir',
         items: [
-          `Texte central: loi du 20 juillet 2018 (centres de compétences + SNEI).${c(1)}`,
+          `Texte central: loi modifiée du 20 juillet 2018 (centres de compétences + SNEI).${c(1)}`,
           `Décision sur les mesures: Commission nationale d’inclusion, après accord parental.${c(1)}`,
           `Premier relais dans l’école: équipe ESEB ou commission d’inclusion; I-EBS pour l’accompagnement spécialisé.${c(2)}`,
-          `Haut potentiel: centre dédié aux enfants et jeunes intellectuellement précoces.${c(2)}`,
+          `Haut potentiel: Centre pour enfants et jeunes à haut potentiel (CEJHP).${c(2)}`,
         ],
       },
     ],
     refsLabel: 'Références',
     references: [
-      `Loi du 20 juillet 2018 portant création 1° de Centres de compétences en psycho-pédagogie spécialisée en faveur de l’inclusion scolaire; 2° du Service national de l’éducation inclusive — Journal officiel du Grand-Duché de Luxembourg.${srcFr('https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/07/20/a664/jo/fr/html/eli-etat-leg-loi-2018-07-20-a664-jo-fr-html.html')}`,
+      `Loi du 20 juillet 2018 portant création 1° de Centres de compétences en psycho-pédagogie spécialisée en faveur de l’inclusion scolaire; 2° du Service national de l’éducation inclusive (modifiée par la loi du 30 juin 2023) — Journal officiel du Grand-Duché de Luxembourg.${srcFr('https://data.legilux.public.lu/filestore/eli/etat/leg/loi/2018/07/20/a664/jo/fr/html/eli-etat-leg-loi-2018-07-20-a664-jo-fr-html.html')}`,
       `Centres de compétences en psychopédagogie spécialisée — Ministère de l’Éducation nationale, de l’Enfance et de la Jeunesse.${srcFr('https://men.public.lu/fr/systeme-educatif/eleves-besoins-specifiques/centres-competences.html')}`,
     ],
   },
@@ -442,7 +442,7 @@ export const countryLegal: Record<string, CountryLegal> = {
       {
         label: 'Schulgesetz — die zentrale Grundlage',
         items: [
-          `Das <strong>Schulgesetz</strong> (Art. 15) und die Verordnung über schulische Fördermassnahmen sehen vor, dass Kinder mit besonderem Bildungsbedarf so gefördert werden, dass sie <strong>in der Klasse verbleiben</strong> oder in eine Regelklasse integriert werden können.${c(1)}`,
+          `Das <strong>Schulgesetz</strong> und die Verordnung über schulische Fördermassnahmen sehen vor, dass Kinder mit besonderem Bildungsbedarf so gefördert werden, dass sie <strong>in der Klasse verbleiben</strong> oder in eine Regelklasse integriert werden können.${c(1)}`,
           `Der Grundsatz ist damit die Integration: für die meisten Kinder mit besonderem Bildungsbedarf werden die Massnahmen in der heilpädagogischen Früherziehung und in der Regelschule getroffen.${c(3)}`,
         ],
       },
@@ -457,16 +457,16 @@ export const countryLegal: Record<string, CountryLegal> = {
         label: 'Wohin sich die Schule wendet',
         items: [
           `Der <strong>Schulpsychologische Dienst</strong> des Schulamts unterstützt Schülerinnen und Schüler, Eltern und Lehrpersonen bei Lern- und Verhaltensschwierigkeiten.${c(2)}`,
-          `Das <strong>Heilpädagogische Zentrum</strong> (HPZ) in Schaan führt eine heilpädagogische Tagesschule für Kinder und Jugendliche mit Entwicklungsbeeinträchtigungen.${c(4)}`,
+          `Das <strong>Heilpädagogische Zentrum</strong> (HPZ) in Schaan führt die Sonderpädagogische Tagesschule für Kinder und Jugendliche mit Entwicklungsbeeinträchtigungen.${c(4)}`,
           `Die Diagnose liegt bei den Fachdiensten, nicht bei der Schule; die Aufgabe der Lehrperson ist die Beobachtung und die Meldung.`,
         ],
       },
       {
         label: 'Auf einen Blick',
         items: [
-          `Zentrale Grundlage: Schulgesetz, Art. 15, und Verordnung über schulische Fördermassnahmen.${c(1)}`,
+          `Zentrale Grundlage: Schulgesetz und Verordnung über schulische Fördermassnahmen.${c(1)}`,
           `Erste Anlaufstelle der Schule: Schulpsychologischer Dienst des Schulamts.${c(2)}`,
-          `Tagesschule für Kinder mit Entwicklungsbeeinträchtigungen: HPZ Schaan.${c(4)}`,
+          `Sonderpädagogische Tagesschule für Kinder mit Entwicklungsbeeinträchtigungen: HPZ Schaan.${c(4)}`,
           `Leitlinie: Verbleib in der Klasse beziehungsweise Integration in die Regelklasse.${c(1)}`,
         ],
       },

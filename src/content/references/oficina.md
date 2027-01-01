@@ -9,11 +9,11 @@ sections:
   - label: "Objetivo"
     items:
       - "Capacitar colegas para a integração responsável de IA no ensino de língua estrangeira, com produção de materiais adaptáveis a múltiplos perfis de aprendizagem.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
-      - "Não é uma apresentação — é uma co-construção. Cada participante sai com pelo menos um recurso pronto a testar.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
+      - "Não é uma apresentação — é uma coconstrução. Cada participante sai com pelo menos um recurso pronto a testar.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "Estrutura proposta (90 min)"
     items:
       - "<strong>0–10 min:</strong> Enquadramento — o problema da turma heterogénea e porque é que mais do mesmo não funciona."
-      - "<strong>10–25 min:</strong> Mapa dos perfis — apresentação dos seis cartões do Farol, com casos reais (anonimizados)."
+      - "<strong>10–25 min:</strong> Mapa dos perfis — apresentação dos sete cartões do Farol, com casos reais (anonimizados)."
       - "<strong>25–45 min:</strong> Demonstração prática — três ferramentas, três casos de uso, três perfis distintos."
       - "<strong>45–75 min:</strong> Trabalho em pares — cada par adapta um material existente para um perfil específico."
       - "<strong>75–85 min:</strong> Partilha rápida — cada par mostra o seu produto em 1 minuto."

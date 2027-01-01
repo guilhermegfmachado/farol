@@ -16,7 +16,7 @@ sections:
   - label: "O que não é"
     items:
       - "<strong>Não é</strong> uma escala linear (\"mais\" ou \"menos\" autista) — é um perfil multidimensional, com perfis de apoio diferentes em cada domínio.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
-      - "<strong>Não é</strong> falta de empatia: as dificuldades de compreensão mútua são bidirecionais — também as pessoas não-autistas têm dificuldade em ler as autistas (o \"problema da dupla empatia\").<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
+      - "<strong>Não é</strong> falta de empatia: as dificuldades de compreensão mútua são bidirecionais — também as pessoas não autistas têm dificuldade em ler as autistas (o \"problema da dupla empatia\").<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
       - "<strong>Não é</strong> mau comportamento quando uma rotina é quebrada — é uma resposta neurológica real à perda de previsibilidade.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "Estratégias sem IA"
     items:

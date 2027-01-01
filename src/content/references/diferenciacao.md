@@ -26,11 +26,11 @@ sections:
   - label: "Avaliação diferenciada"
     items:
       - "Avaliar o que o aluno sabe, não como escreve. Um aluno com dislexia pode demonstrar domínio conceptual oralmente ou com suporte tecnológico.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
-      - "Rúbricas claras e partilhadas antes da tarefa permitem ao aluno saber o que é esperado independentemente do formato escolhido.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
+      - "Rubricas claras e partilhadas antes da tarefa permitem ao aluno saber o que é esperado independentemente do formato escolhido.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
       - "Portfolio ou avaliação por evidências permite ao aluno mostrar progressos ao longo do tempo, não apenas num momento de teste.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
   - label: "Quando referenciar"
     items:
-      - "Quando a diferenciação na sala deixa de ser suficiente e o aluno continua sem aceder ao currículo, é sinal de que pode ser necessário apoio especializado."
+      - "Quando a diferenciação na sala deixa de ser suficiente e o aluno continua sem aceder ao currículo, é sinal de que pode ser necessário apoio especializado: apresente a situação ao coordenador da EMAEI."
       - "A diferenciação não substitui medidas de suporte da escola (SPO, terapeutas, educação especial) — é o que acontece na sala regular em complemento."
 references:
   - "CAST. (2018). <em>Universal Design for Learning Guidelines version 2.2</em>. Wakefield, MA: Author. <a href=\"https://udlguidelines.cast.org/\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"

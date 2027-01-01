@@ -27,14 +27,14 @@ sections:
   - label: "Como comunicar com o EE"
     items:
       - "Separar explicitamente leitura de inteligência logo no início: \"compreende muito bem quando ouve — a dificuldade é específica à leitura\"."
-      - "Ter presente que a dislexia tem forte componente hereditária: um dos progenitores pode ter dislexia não diagnosticada, e a conversa pode reactivar memórias difíceis da própria escolaridade.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
+      - "Ter presente que a dislexia tem forte componente hereditária: um dos progenitores pode ter dislexia não diagnosticada, e a conversa pode reativar memórias difíceis da própria escolaridade.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
       - "Evitar mostrar fichas cheias de correções a vermelho sem contexto — apresentar primeiro o que o aluno já consegue fazer."
       - "Ser concreto nas adaptações já em curso e nas que o EE pode replicar em casa: textos em áudio, leitura em voz alta sem pressão de tempo."
   - label: "Sinais de alerta para referenciação"
     items:
-      - "Auto-conceito académico em deterioração (\"sou burro\", \"não consigo\")."
+      - "Autoconceito académico em deterioração (\"sou burro\", \"não consigo\")."
       - "Evitamento sistemático de tarefas de leitura/escrita ao ponto de comprometer outras disciplinas."
-      - "Discrepância marcada entre desempenho oral e escrito sem diagnóstico formal — encaminhar para avaliação psicopedagógica.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
+      - "Discrepância marcada entre desempenho oral e escrito sem diagnóstico formal — apresentar a situação ao coordenador da EMAEI, que pode envolver o psicólogo da escola.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "Perfis sobrepostos"
     items:
       - "Coocorre com frequência com TDAH, discalculia e dispraxia — as perturbações da aprendizagem raramente vêm isoladas. Se as dificuldades ultrapassarem claramente a leitura e a escrita (atenção, cálculo, coordenação), alargar a observação em vez de atribuir tudo à dislexia."

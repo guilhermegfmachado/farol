@@ -29,7 +29,7 @@ sections:
       - "Explicar o que é a dispraxia em linguagem simples, sem assumir que o termo é conhecido: “é uma dificuldade neurológica na coordenação dos movimentos, não é descuido nem falta de esforço”."
       - "A caligrafia ilegível é o ponto de maior atrito com os EE — mostrar que a avaliação passou a valorizar o conteúdo e não a forma ajuda a aliviar a ansiedade de ambos os lados."
       - "Sugerir ferramentas práticas para casa: ditado por voz no telemóvel para apontamentos, teclado para trabalhos escritos extensos."
-      - "Se houver histórico de \"é preguiçoso/a\" ou \"não se esforça\" em anos anteriores, nomear isso directamente: \"eu sei que já ouviu isso antes — a minha leitura é diferente\"."
+      - "Se houver histórico de \"é preguiçoso/a\" ou \"não se esforça\" em anos anteriores, nomear isso diretamente: \"eu sei que já ouviu isso antes — a minha leitura é diferente\"."
   - label: "Sinais de alerta para referenciação"
     items:
       - "Recusa total de produção escrita."
