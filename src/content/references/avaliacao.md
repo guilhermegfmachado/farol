@@ -20,12 +20,12 @@ sections:
   - label: "Feedback eficaz"
     items:
       - "Feedback eficaz é específico, acionável e dado a tempo: 'na página 2, o argumento perde-se porque falta a ligação à evidência' é útil; 'podia estar melhor' não é.<sup class=\"cite\"><a href=\"#ref-2\">2</a>,<a href=\"#ref-4\">4</a></sup>"
-      - "Para alunos com TDAH: feedback imediato é mais eficaz do que diferido. Não esperar pelo fim da tarefa.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
+      - "Para alunos com PHDA: feedback imediato é mais eficaz do que diferido. Não esperar pelo fim da tarefa.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
       - "Para alunos com dislexia: feedback oral ou em áudio pode ser mais acessível do que comentários escritos extensos."
       - "Evitar comparar alunos entre si — comparar o aluno com a sua própria progressão anterior.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
   - label: "Adaptações por perfil"
     items:
-      - "TDAH: avaliação em múltiplos momentos curtos em vez de um único teste longo. Reduzir estímulos distratores no ambiente de avaliação."
+      - "PHDA: avaliação em múltiplos momentos curtos em vez de um único teste longo. Reduzir estímulos distratores no ambiente de avaliação."
       - "Dislexia: permitir respostas orais, tempo extra, ou uso de texto-para-voz. Avaliar o conteúdo, não a ortografia."
       - "Autismo: avaliações com instruções escritas claras e sem ambiguidade. Avisar com antecedência sobre mudanças no formato."
       - "Sobredotação: evitar avaliações de mera reprodução de conteúdo — incluir questões de análise, síntese e criação."

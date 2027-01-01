@@ -70,7 +70,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "If you suggest an assessment, present it as a resource, not a punishment: \"there is support that could help them a lot\" rather than \"they need to be assessed\".",
       ]},
       { items: [
-        "Persistent disciplinary failure despite classroom adaptations.",
+        "Persistent difficulties with behaviour or schoolwork despite classroom adaptations.",
         "Signs of social exclusion by peers.",
         "Signs of comorbidity (anxiety, depression, oppositional defiant disorder) — common in ADHD and warranting referral.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -502,7 +502,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Si se sugiere una evaluación, presentarla como un recurso, no como un castigo: «hay un apoyo que puede ayudarle mucho» en lugar de «necesita ser evaluado/a».",
       ]},
       { items: [
-        "Fracaso escolar persistente (suspensos reiterados) a pesar de las adaptaciones en el aula.",
+        "Dificultades persistentes de conducta o de aprendizaje a pesar de las adaptaciones en el aula.",
         "Señales de exclusión social por parte de los compañeros.",
         "Señales de comorbilidad (ansiedad, depresión, trastorno negativista desafiante): frecuentes en el TDAH y que justifican la derivación.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -934,7 +934,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Si l'on suggère un bilan, le présenter comme une ressource et non comme une punition : « il existe un accompagnement qui peut beaucoup l'aider » plutôt que « il/elle doit être évalué(e) ».",
       ]},
       { items: [
-        "Échec scolaire persistant malgré les aménagements en classe.",
+        "Difficultés persistantes de comportement ou d'apprentissage malgré les aménagements en classe.",
         "Signes d'exclusion sociale par les pairs.",
         "Signes de comorbidité (anxiété, dépression, trouble oppositionnel) : fréquents dans le TDAH et qui justifient une orientation.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -1366,7 +1366,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Se si suggerisce una valutazione, presentarla come una risorsa, non come una punizione: «c'è un sostegno che può aiutarlo/a molto» anziché «deve essere valutato/a».",
       ]},
       { items: [
-        "Insuccesso scolastico persistente nonostante gli adattamenti in classe.",
+        "Difficoltà persistenti nel comportamento o nell'apprendimento nonostante gli adattamenti in classe.",
         "Segnali di esclusione sociale da parte dei pari.",
         "Segnali di comorbilità (ansia, depressione, disturbo oppositivo provocatorio): frequenti nell'ADHD e tali da giustificare l'invio a uno specialista.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -1799,7 +1799,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Wenn Sie eine Abklärung vorschlagen, stellen Sie sie als Ressource dar, nicht als Strafe: „Es gibt Unterstützung, die ihm oder ihr sehr helfen kann“ statt „muss abgeklärt werden“.",
       ]},
       { items: [
-        "Anhaltende Verstöße gegen Regeln trotz Anpassungen im Klassenraum.",
+        "Anhaltende Schwierigkeiten im Verhalten oder beim Lernen trotz Anpassungen im Klassenraum.",
         "Anzeichen sozialer Ausgrenzung durch Gleichaltrige.",
         "Anzeichen von Komorbidität (Angst, Depression, Störung mit oppositionellem Trotzverhalten) — bei ADHS häufig und ein Grund für eine Überweisung.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -2228,7 +2228,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Als u een onderzoek voorstelt, presenteer het dan als een hulpmiddel, niet als een straf: „er is ondersteuning die hem of haar veel kan helpen” in plaats van „moet onderzocht worden”.",
       ]},
       { items: [
-        "Aanhoudend overtreden van regels ondanks aanpassingen in de klas.",
+        "Aanhoudende problemen met gedrag of leren ondanks aanpassingen in de klas.",
         "Tekenen van sociale uitsluiting door leeftijdsgenoten.",
         "Tekenen van comorbiditeit (angst, depressie, oppositioneel-opstandige gedragsstoornis) — vaak bij ADHD en een reden voor doorverwijzing.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -2656,7 +2656,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Jeśli proponujesz ocenę specjalistyczną, przedstaw ją jako wsparcie, a nie karę: „jest pomoc, która może mu/jej bardzo pomóc” zamiast „musi zostać zbadany/a”.",
       ]},
       { items: [
-        "Utrzymujące się trudności z dyscypliną mimo dostosowań w klasie.",
+        "Utrzymujące się trudności w zachowaniu lub w nauce mimo dostosowań w klasie.",
         "Oznaki wykluczenia społecznego przez rówieśników.",
         "Oznaki współwystępujących zaburzeń (lęk, depresja, zaburzenie opozycyjno-buntownicze) — częste w ADHD i uzasadniające skierowanie.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -3084,7 +3084,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Dacă sugerați o evaluare, prezentați-o ca pe o resursă, nu ca pe o pedeapsă: „există un sprijin care îl/o poate ajuta mult” în loc de „trebuie să fie evaluat/ă”.",
       ]},
       { items: [
-        "Eșec școlar persistent (corigențe repetate) în pofida adaptărilor din clasă.",
+        "Dificultăți persistente de comportament sau de învățare în pofida adaptărilor din clasă.",
         "Semne de excludere socială din partea colegilor.",
         "Semne de comorbiditate (anxietate, depresie, tulburare opozițională): frecvente în ADHD și care justifică trimiterea spre evaluare.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -3517,7 +3517,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ako predlažete procjenu, predstavite je kao podršku, a ne kao kaznu: „postoji podrška koja mu/joj može mnogo pomoći“ umjesto „mora biti pregledan/a“.",
       ]},
       { items: [
-        "Ustrajne disciplinske poteškoće unatoč prilagodbama u razredu.",
+        "Ustrajne teškoće u ponašanju ili učenju unatoč prilagodbama u razredu.",
         "Znakovi socijalne isključenosti od strane vršnjaka.",
         "Znakovi komorbiditeta (anksioznost, depresija, poremećaj s prkošenjem i suprotstavljanjem) — česti kod ADHD-a i opravdavaju upućivanje.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -3947,7 +3947,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Pokud navrhujete vyšetření, představte ho jako pomoc, ne jako trest: „existuje podpora, která mu/jí může hodně pomoci“ místo „musí být vyšetřen/a“.",
       ]},
       { items: [
-        "Přetrvávající kázeňské problémy navzdory úpravám ve třídě.",
+        "Přetrvávající obtíže v chování nebo učení navzdory úpravám ve třídě.",
         "Známky sociálního vyloučení ze strany vrstevníků.",
         "Známky komorbidity (úzkost, deprese, opoziční vzdorovité chování) — u ADHD časté a odůvodňující odeslání k odborníkovi.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -4376,7 +4376,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Om du föreslår en utredning, presentera den som en resurs, inte som ett straff: ”det finns stöd som kan hjälpa hen mycket” i stället för ”behöver utredas”.",
       ]},
       { items: [
-        "Ihållande regelbrott trots anpassningar i klassrummet.",
+        "Ihållande svårigheter med beteende eller skolarbete trots anpassningar i klassrummet.",
         "Tecken på utfrysning från jämnåriga.",
         "Tecken på samsjuklighet (ångest, depression, trotssyndrom) — vanliga vid ADHD och som motiverar remiss.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -4805,7 +4805,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Hvis du foreslår en udredning, så fremlæg den som en ressource, ikke som en straf: „der findes støtte, som kan hjælpe ham eller hende meget“ i stedet for „skal udredes“.",
       ]},
       { items: [
-        "Vedvarende regelbrud trods tilpasninger i klassen.",
+        "Vedvarende vanskeligheder med adfærd eller læring trods tilpasninger i klassen.",
         "Tegn på social udelukkelse fra jævnaldrende.",
         "Tegn på komorbiditet (angst, depression, oppositionel adfærdsforstyrrelse) — de er hyppige ved ADHD og begrunder henvisning.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -5234,7 +5234,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Jos ehdotat arviointia, esitä se voimavarana, ei rangaistuksena: „on tukea, joka voi auttaa häntä paljon“ eikä „hänet on arvioitava“.",
       ]},
       { items: [
-        "Jatkuvat kurinpitorikkomukset luokassa tehdyistä mukautuksista huolimatta.",
+        "Jatkuvat käyttäytymisen tai oppimisen vaikeudet luokassa tehdyistä mukautuksista huolimatta.",
         "Vertaisten taholta tulevan sosiaalisen syrjäytymisen merkit.",
         "Liitännäissairauksien merkit (ahdistus, masennus, uhmakkuushäiriö) — yleisiä ADHD:ssä ja perustelevat lähetteen.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -5663,7 +5663,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ak navrhujete vyšetrenie, predstavte ho ako pomoc, nie ako trest: „existuje podpora, ktorá mu/jej môže veľmi pomôcť“ namiesto „musí byť vyšetrený/á“.",
       ]},
       { items: [
-        "Pretrvávajúce disciplinárne problémy napriek úpravám v triede.",
+        "Pretrvávajúce ťažkosti v správaní alebo učení napriek úpravám v triede.",
         "Známky sociálneho vylúčenia zo strany rovesníkov.",
         "Známky komorbidity (úzkosť, depresia, opozičné vzdorovité správanie) — pri ADHD časté a odôvodňujúce odoslanie k odborníkovi.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -6090,7 +6090,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ha vizsgálatot javasol, mutassa be erőforrásként, ne büntetésként: „van olyan támogatás, amely sokat segíthet neki” a „ki kell vizsgáltatni” helyett.",
       ]},
       { items: [
-        "Tartós fegyelmi nehézségek a tantermi alkalmazkodások ellenére.",
+        "Tartós magatartási vagy tanulási nehézségek a tantermi alkalmazkodások ellenére.",
         "A társak általi szociális kirekesztés jelei.",
         "A komorbiditás jelei (szorongás, depresszió, oppozíciós zavar) — gyakoriak az ADHD-ban, és indokolják a továbbirányítást.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -6519,7 +6519,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Αν προτείνετε αξιολόγηση, παρουσιάστε την ως πόρο, όχι ως τιμωρία: «υπάρχει υποστήριξη που μπορεί να τον/την βοηθήσει πολύ» αντί για «πρέπει να αξιολογηθεί».",
       ]},
       { items: [
-        "Επίμονες δυσκολίες συμπεριφοράς παρά τις προσαρμογές στην τάξη.",
+        "Επίμονες δυσκολίες συμπεριφοράς ή μάθησης παρά τις προσαρμογές στην τάξη.",
         "Σημάδια κοινωνικού αποκλεισμού από τους συνομηλίκους.",
         "Σημάδια συννοσηρότητας (άγχος, κατάθλιψη, εναντιωματική διαταραχή) — συχνά στη ΔΕΠΥ και τα οποία δικαιολογούν παραπομπή.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -6948,7 +6948,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ако предлагате оценяване, представете го като ресурс, а не като наказание: „има подкрепа, която може много да му/ѝ помогне“ вместо „трябва да бъде оценен/а“.",
       ]},
       { items: [
-        "Постоянни дисциплинарни проблеми въпреки адаптациите в класната стая.",
+        "Постоянни трудности в поведението или ученето въпреки адаптациите в класната стая.",
         "Признаци на социално изключване от страна на връстниците.",
         "Признаци на коморбидност (тревожност, депресия, опозиционно-предизвикателно разстройство) — чести при ADHD и обосноваващи насочване към специалист.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -7376,7 +7376,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Jei siūlomas įvertinimas, pateikti jį kaip pagalbą, o ne kaip bausmę: „yra pagalba, kuri jam (jai) gali labai padėti“, o ne „jį (ją) reikia įvertinti“.",
       ]},
       { items: [
-        "Nuolatiniai drausmės pažeidimai nepaisant pritaikymų klasėje.",
+        "Nuolatiniai elgesio ar mokymosi sunkumai nepaisant pritaikymų klasėje.",
         "Bendraamžių socialinės atskirties požymiai.",
         "Gretutinių sutrikimų požymiai (nerimas, depresija, opozicinis neklusnumas) — dažni sergant ADHD ir pateisinantys nukreipimą specialistui.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -7804,7 +7804,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ja ierosina izvērtēšanu, piedāvāt to kā resursu, nevis kā sodu: „ir atbalsts, kas viņam (viņai) var ļoti palīdzēt“, nevis „viņš (viņa) ir jāizvērtē“.",
       ]},
       { items: [
-        "Pastāvīgi disciplīnas pārkāpumi, neraugoties uz pielāgojumiem klasē.",
+        "Pastāvīgas uzvedības vai mācīšanās grūtības, neraugoties uz pielāgojumiem klasē.",
         "Vienaudžu sociālas atstumšanas pazīmes.",
         "Komorbiditātes pazīmes (trauksme, depresija, opozicionāri izaicinoša uzvedība) — biežas ADHD gadījumā un kas pamato nosūtīšanu.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -8235,7 +8235,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Kui soovitad hindamist, esita see ressursina, mitte karistusena: „on olemas tugi, mis võib teda väga aidata“, mitte „teda tuleb hinnata“.",
       ]},
       { items: [
-        "Püsivad distsipliinirikkumised vaatamata klassis tehtud kohandustele.",
+        "Püsivad käitumis- või õpiraskused vaatamata klassis tehtud kohandustele.",
         "Eakaaslaste poolse sotsiaalse tõrjutuse märgid.",
         "Kaasuvate häirete (ärevus, depressioon, trotslik käitumishäire) märgid — sagedased ATH puhul ja õigustavad suunamist.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -8667,7 +8667,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Če predlagate ocenjevanje, ga predstavite kot pomoč, ne kot kazen: „obstaja podpora, ki mu/ji lahko zelo pomaga“ namesto „mora biti pregledan/a“.",
       ]},
       { items: [
-        "Vztrajne disciplinske težave kljub prilagoditvam v razredu.",
+        "Vztrajne težave z vedenjem ali učenjem kljub prilagoditvam v razredu.",
         "Znaki socialne izključenosti s strani vrstnikov.",
         "Znaki komorbidnosti (anksioznost, depresija, opozicionalno kljubovalna motnja) — pri ADHD pogosti in upravičujejo napotitev.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -9097,7 +9097,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Má mholann tú measúnú, cuir i láthair é mar acmhainn, ní mar phionós: „tá tacaíocht ann a d'fhéadfadh cabhrú go mór leis/léi” in ionad „caithfear measúnú a dhéanamh air/uirthi”.",
       ]},
       { items: [
-        "Teip dhisciplíneach leanúnach in ainneoin na n-oiriúnuithe sa seomra ranga.",
+        "Deacrachtaí leanúnacha iompair nó foghlama in ainneoin na n-oiriúnuithe sa seomra ranga.",
         "Comharthaí eisiaimh shóisialta ó na piaraí.",
         "Comharthaí comhghalrachta (imní, dúlagar, neamhord freasúra) — coitianta in ADHD agus a thugann údar le hatreorú.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -9528,7 +9528,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Jekk tissuġġerixxi evalwazzjoni, ippreżentaha bħala riżorsa, mhux bħala kastig: „hemm appoġġ li jista' jgħinu/jgħinha ħafna” minflok „jeħtieġ li jiġi/tiġi evalwat/a”.",
       ]},
       { items: [
-        "Falliment dixxiplinari persistenti minkejja l-adattamenti fil-klassi.",
+        "Diffikultajiet persistenti fl-imġiba jew fit-tagħlim minkejja l-adattamenti fil-klassi.",
         "Sinjali ta' esklużjoni soċjali mill-pari.",
         "Sinjali ta' komorbidità (ansjetà, dipressjoni, disturb ta' oppożizzjoni) — frekwenti fl-ADHD u li jiġġustifikaw riferiment.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -9926,7 +9926,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Değerlendirme önerecekseniz bunu ceza değil olanak olarak sunun: “değerlendirilmesi gerekiyor” yerine “ona çok yardımı olacak bir destek var”.",
       ]},
       { items: [
-        "Sınıf içi uyarlamalara rağmen süren disiplin sorunları.",
+        "Sınıf içi uyarlamalara rağmen süren davranış veya öğrenme güçlükleri.",
         "Akranları tarafından dışlandığına dair işaretler.",
         "Eşlik eden güçlük belirtileri (kaygı, depresyon, karşıt olma) — DEHB’de sıktır ve yönlendirmeyi gerektirir.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -10363,7 +10363,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Foreslår du utredning, presenter det som en mulighet og ikke en straff: «det finnes hjelp som kan bety mye for henne» framfor «hun må utredes».",
       ]},
       { items: [
-        "Vedvarende disiplinsaker til tross for tilpasninger i klasserommet.",
+        "Vedvarende vansker med atferd eller læring til tross for tilpasninger i klasserommet.",
         "Tegn på at eleven blir holdt utenfor av medelever.",
         "Tegn på tilleggsvansker (angst, depresjon, atferdsvansker) — vanlig ved ADHD og grunn til henvisning.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -10799,7 +10799,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Leggirðu til athugun, kynntu hana sem úrræði en ekki refsingu: „það er til stuðningur sem gæti hjálpað henni mikið“ frekar en „hún þarf að fara í greiningu“.",
       ]},
       { items: [
-        "Viðvarandi agamál þrátt fyrir aðlaganir í stofunni.",
+        "Viðvarandi erfiðleikar í hegðun eða námi þrátt fyrir aðlaganir í stofunni.",
         "Merki um að samnemendur útiloki hana.",
         "Merki um fylgiraskanir (kvíða, þunglyndi, mótþróa) — algengar með ADHD og ástæða til að vísa áfram.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -11235,7 +11235,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ако предлажете процену, представите је као могућност, а не као казну: „постоји подршка која би му много помогла“ уместо „мора на процену“.",
       ]},
       { items: [
-        "Упорни проблеми са дисциплином упркос прилагођавањима у одељењу.",
+        "Упорне тешкоће у понашању или учењу упркос прилагођавањима у одељењу.",
         "Знаци да га вршњаци искључују.",
         "Знаци пратећих тешкоћа (анксиозност, депресија, поремећај пркоса) — чести код АДХД-а и разлог за упућивање.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},
@@ -11672,7 +11672,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Ако предлагате процена, претставете ја како можност, а не како казна: „постои поддршка што многу би му помогнала“ наместо „мора на процена“.",
       ]},
       { items: [
-        "Постојани проблеми со дисциплината и покрај приспособувањата во одделението.",
+        "Постојани тешкотии во однесувањето или учењето и покрај приспособувањата во одделението.",
         "Знаци дека врсниците го исклучуваат.",
         "Знаци на придружни тешкотии (анксиозност, депресија, пркосно однесување) — чести кај АДХД и причина за упатување.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>",
       ]},

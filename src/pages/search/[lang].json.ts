@@ -40,6 +40,7 @@ export const GET: APIRoute = async ({ params }) => {
     const tr = lang === 'pt' ? null : entryTranslations[lang as Exclude<Lang, 'pt'>]?.[slug];
     const title = tr?.title ?? entry.data.title;
     const subtitle = tr?.subtitle ?? entry.data.subtitle ?? '';
+    const desc = tr?.desc ?? entry.data.desc ?? '';
     const cat = categoryTranslations[lang]?.[entry.data.category] ?? entry.data.category;
     const ct = lang === 'pt' ? null : contentTranslations[lang]?.[slug];
     const secs = (ct?.sections ?? entry.data.sections) as { items: string[] }[] | undefined;
@@ -54,7 +55,7 @@ export const GET: APIRoute = async ({ params }) => {
       k: entry.data.category,
       u: `${prefix}${collection}/${slug}/`,
       s: snippet(subtitle || body),
-      x: `${title} ${subtitle} ${body}`.toLowerCase(),
+      x: `${title} ${subtitle} ${desc} ${body}`.toLowerCase(),
     });
   };
 

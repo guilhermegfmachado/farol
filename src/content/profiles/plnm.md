@@ -12,7 +12,7 @@ sections:
       - "Desempenho académico aparentemente baixo, muitas vezes desproporcional à capacidade real.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
       - "Silêncio em sala — pode ser um \"período silencioso\" normal na aquisição de uma língua, não desinteresse.<sup class=\"cite\"><a href=\"#ref-3\">3</a></sup>"
       - "Pode estar exausto ao final do dia por processar a língua em tempo real."
-      - "Risco de subdiagnóstico de necessidades educativas reais (dislexia, TDAH) por se atribuir tudo à barreira linguística.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
+      - "Risco de subdiagnóstico de necessidades educativas reais (dislexia, PHDA) por se atribuir tudo à barreira linguística.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>"
   - label: "O que não é"
     items:
       - "<strong>Não é</strong> falta de inteligência ou de capacidade.<sup class=\"cite\"><a href=\"#ref-2\">2</a></sup>"
@@ -37,7 +37,7 @@ sections:
       - "Sinais de trauma associados a contexto migratório (especialmente refugiados)."
   - label: "Perfis sobrepostos"
     items:
-      - "Não é uma perturbação, mas a barreira linguística pode esconder — ou imitar — dislexia, TDAH ou discalculia. Se as dificuldades persistirem também na língua materna, ou não melhorarem com o progresso na língua de ensino, justifica-se avaliação em vez de continuar à espera."
+      - "Não é uma perturbação, mas a barreira linguística pode esconder — ou imitar — dislexia, PHDA ou discalculia. Se as dificuldades persistirem também na língua materna, ou não melhorarem com o progresso na língua de ensino, justifica-se avaliação em vez de continuar à espera."
 related: ["dislexia"]
 references:
   - "Cummins, J. (1979). Linguistic interdependence and the educational development of bilingual children. <em>Review of Educational Research</em>, 49(2), 222–251. <a href=\"https://doi.org/10.3102/00346543049002222\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir a fonte\">↗</a>"
