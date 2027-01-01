@@ -75,6 +75,9 @@
   function render(q) {
     var toks = q.split(/\s+/).filter(Boolean);
     var hits = index.filter(function (it) { return toks.every(function (tk) { return it.x.indexOf(tk) !== -1; }); });
+    // Cards whose title matches come first; the rest keep index order.
+    var inTitle = function (it) { var t = it.t.toLowerCase(); return toks.every(function (tk) { return t.indexOf(tk) !== -1; }); };
+    hits = hits.filter(inTitle).concat(hits.filter(function (it) { return !inTitle(it); }));
     panel.innerHTML = '';
     if (!hits.length) {
       var p = document.createElement('div'); p.className = 'hdr-search-empty'; p.textContent = emptyMsg;
