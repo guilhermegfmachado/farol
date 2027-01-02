@@ -27,6 +27,9 @@ const toolSchema = z.object({
   desc: z.string(),
   profiles: z.array(z.string()).default([]),
   free: z.boolean().optional(),
+  // Which data-protection notice the card shows (see src/lib/tool-safety.ts).
+  // Required, so a new tool cannot be added without deciding its risk.
+  risk: z.enum(['low', 'generative', 'plans', 'voice', 'text', 'account']),
 });
 
 const profiles   = defineCollection({ type: 'content', schema: entrySchema });

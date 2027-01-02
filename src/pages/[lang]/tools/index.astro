@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { ui, type Lang, allSectionHrefs, PREFIXED_LANGS } from '@/lib/i18n';
 import { toolTranslations } from '@/lib/tool-translations';
+import { toolSafety } from '@/lib/tool-safety';
 import Base from '../../../layouts/Base.astro';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
@@ -33,6 +34,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
   <div class="prompt-section">
     <div class="prompt-label">{t.tools_catalog}</div>
     <h1 class="prompt-question">{t.tools_question}</h1>
+    <p class="tools-note">{toolSafety[lang].listed}</p>
   </div>
 
   <div class="search-bar"><input id="card-search" type="search" class="search-input" placeholder={t.tools_search_placeholder} aria-label={t.tools_search_placeholder} /></div>
@@ -77,6 +79,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 </script>
 
 <style>
+.tools-note { margin: 0.75rem 0 0; max-width: 62ch; font-size: 0.95rem; line-height: 1.6; color: var(--ink-soft); }
 .search-bar { margin-bottom: 0.75rem; }
 .search-input { width: 100%; box-sizing: border-box; font-family: var(--font-sans); font-size: 1rem; padding: 0.7rem 1rem; border: 1px solid var(--field-border); background: var(--bg-elevated); color: var(--ink); outline: none; transition: border-color 0.15s ease; border-radius: var(--radius-sm); }
 .search-input:focus { border-color: var(--accent); }

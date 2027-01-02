@@ -9,9 +9,9 @@
 // section looks exactly like a locale that never had one.
 //
 // So the shape is pinned here. Every card must have the same number of
-// sections in every locale as it does in Portuguese, with one deliberate
-// exception: the legal card carries a section about the Portuguese decree
-// revision that belongs on no other country's card.
+// sections in every locale as it does in Portuguese, with two deliberate
+// exceptions: the legal card has a section about the Portuguese decree revision
+// and the ethics card one about the EduQA guidelines. Both are Portugal only.
 //
 // The same silence applies one level down. Five locales were found short a
 // bullet on three cards — including question 5 of the ethics decision grid,
@@ -22,7 +22,7 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const EXPECTED_SHORT = { legislacao: 1 };   // slug -> sections PT has that locales do not
+const EXPECTED_SHORT = { legislacao: 1, etica: 1 };   // slug -> sections PT has that locales do not
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
@@ -83,7 +83,8 @@ for (const f of pages) {
   if (slug === 'legislacao') continue;
   const mine = shape(f), ref = ptShape[slug];
   if (!mine || !ref) continue;
-  for (let i = 0; i < ref.length; i++) {
+  // A Portugal-only section sits last, so it is the tail that is not compared.
+  for (let i = 0; i < ref.length - allowed; i++) {
     if ((mine[i] ?? 0) < ref[i]) {
       problems.push(`${lang}/${parts[1]}/${slug}: section ${i + 1} has ${mine[i] ?? 0} bullets, ` +
         `Portuguese has ${ref[i]}`);
