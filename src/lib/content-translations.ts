@@ -268,13 +268,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Read the whole result before using it. The tool does not know what is wrong; the teacher does.",
         "Never type names, diagnoses or student data into the request.",
         "Grading, admitting or monitoring students with AI is classified as high risk under European law.",
+        "State the rule for each task before it starts: no AI, AI as support (only at the stages you name), or AI built in (AI is part of the task).",
+        "An AI detector is never proof on its own: it can be wrong. Look at how the work was done and listen to the student's explanation.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Minors' data are subject to reinforced protection (Art. 8 GDPR). Where an online service relies on consent, a parent or guardian must give it below the national age limit (13 to 16); the school must always have a legal basis.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Check where the tool stores data — European servers, non-European, anonymised or not.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Never enter full names, addresses, ID numbers, or clinical diagnoses into generative AI tools.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Never enter full names, addresses, ID numbers, or clinical diagnoses into generative AI tools. Health data, such as a diagnosis, is a special category with stricter protection (Art. 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguish institutional use (the school signs a contract) from a teacher's personal use (individual responsibility).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -302,7 +304,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "European Union. (2016). <em>Regulation (EU) 2016/679 (General Data Protection Regulation)</em>, Art. 8. Official Journal of the European Union, L 119.",
+      "European Union. (2016). <em>Regulation (EU) 2016/679 (General Data Protection Regulation)</em>, Art. 8, 9. Official Journal of the European Union, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Open source\">↗</a>",
@@ -700,13 +702,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lea el resultado entero antes de usarlo. La herramienta no sabe qué está mal; el docente sí.",
         "Nunca escriba nombres, diagnósticos ni datos de alumnos en la petición.",
         "Evaluar, admitir o vigilar a alumnos con IA está clasificado como alto riesgo en la legislación europea.",
+        "Indique la regla de cada tarea antes de empezar: sin IA, IA de apoyo (solo en las etapas que señale) o IA integrada (la IA forma parte de la tarea).",
+        "Un detector de IA nunca es prueba por sí solo: puede equivocarse. Observe el proceso de trabajo y escuche la explicación del alumno.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Los datos de menores están sujetos a una protección reforzada (Art. 8 RGPD). Si un servicio en línea se basa en el consentimiento, por debajo de la edad fijada en cada país (13 a 16 años) deben darlo los tutores legales; el centro siempre necesita una base jurídica.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Comprobar dónde almacena los datos la herramienta: servidores europeos, no europeos, anonimizados o no.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Nunca introducir nombres completos, domicilios, números de identificación ni diagnósticos clínicos en herramientas de IA generativa.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Nunca introducir nombres completos, domicilios, números de identificación ni diagnósticos clínicos en herramientas de IA generativa. Los datos de salud, como un diagnóstico, son una categoría especial con protección reforzada (art. 9 RGPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguir el uso institucional (el centro firma un contrato) del uso personal del docente (responsabilidad individual).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -734,7 +738,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Unión Europea. (2016). <em>Reglamento (UE) 2016/679 (Reglamento general de protección de datos)</em>, art. 8. Diario Oficial de la Unión Europea, L 119.",
+      "Unión Europea. (2016). <em>Reglamento (UE) 2016/679 (Reglamento general de protección de datos)</em>, art. 8, 9. Diario Oficial de la Unión Europea, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Abrir la fuente\">↗</a>",
@@ -1132,13 +1136,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lisez tout le résultat avant de l'utiliser. L'outil ne sait pas ce qui est faux ; l'enseignant, si.",
         "N'écrivez jamais de noms, de diagnostics ou de données d'élèves dans la demande.",
         "Évaluer, admettre ou surveiller des élèves avec l'IA est classé à haut risque par la législation européenne.",
+        "Indiquez la règle de chaque tâche avant de commencer : sans IA, IA d’appui (aux seules étapes que vous indiquez) ou IA intégrée (l’IA fait partie de la tâche).",
+        "Un détecteur d’IA ne constitue jamais une preuve à lui seul : il peut se tromper. Regardez la démarche de travail et écoutez l’explication de l’élève.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Les données des mineurs font l'objet d'une protection renforcée (art. 8 RGPD). Si un service en ligne repose sur le consentement, celui des responsables légaux est requis en dessous de l'âge fixé par chaque pays (13 à 16 ans) ; l'établissement doit toujours disposer d'une base légale.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Vérifier où l'outil stocke les données : serveurs européens, non européens, anonymisés ou non.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Ne jamais saisir de noms complets, d'adresses, de numéros d'identification ni de diagnostics cliniques dans des outils d'IA générative.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Ne jamais saisir de noms complets, d'adresses, de numéros d'identification ni de diagnostics cliniques dans des outils d'IA générative. Les données de santé, comme un diagnostic, forment une catégorie particulière, mieux protégée (art. 9 RGPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguer l'usage institutionnel (l'établissement signe un contrat) de l'usage personnel de l'enseignant (responsabilité individuelle).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -1166,7 +1172,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Union européenne. (2016). <em>Règlement (UE) 2016/679 (règlement général sur la protection des données)</em>, art. 8. Journal officiel de l'Union européenne, L 119.",
+      "Union européenne. (2016). <em>Règlement (UE) 2016/679 (règlement général sur la protection des données)</em>, art. 8, 9. Journal officiel de l'Union européenne, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Ouvrir la source\">↗</a>",
@@ -1564,13 +1570,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Legga tutto il risultato prima di usarlo. Lo strumento non sa cosa è sbagliato; il docente sì.",
         "Non scriva mai nomi, diagnosi o dati degli studenti nella richiesta.",
         "Valutare, ammettere o sorvegliare studenti con l'IA è classificato ad alto rischio dalla normativa europea.",
+        "Indichi la regola di ogni compito prima di iniziare: senza IA, IA di supporto (solo nelle fasi indicate) o IA integrata (l’IA fa parte del compito).",
+        "Un rilevatore di IA non è mai una prova da solo: può sbagliare. Guardi il processo di lavoro e ascolti la spiegazione dello studente.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "I dati dei minori sono soggetti a una protezione rafforzata (art. 8 GDPR). Se un servizio online si basa sul consenso, sotto l'età fissata da ciascun Paese (13-16 anni) serve quello di chi esercita la responsabilità genitoriale; la scuola deve sempre avere una base giuridica.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Verificare dove lo strumento archivia i dati: server europei, non europei, anonimizzati o meno.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Non inserire mai nomi completi, indirizzi, numeri identificativi o diagnosi cliniche negli strumenti di IA generativa.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Non inserire mai nomi completi, indirizzi, numeri identificativi o diagnosi cliniche negli strumenti di IA generativa. I dati sanitari, come una diagnosi, sono una categoria particolare con tutela rafforzata (art. 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distinguere l'uso istituzionale (la scuola firma un contratto) dall'uso personale del docente (responsabilità individuale).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -1598,7 +1606,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Unione europea. (2016). <em>Regolamento (UE) 2016/679 (regolamento generale sulla protezione dei dati)</em>, art. 8. Gazzetta ufficiale dell'Unione europea, L 119.",
+      "Unione europea. (2016). <em>Regolamento (UE) 2016/679 (regolamento generale sulla protezione dei dati)</em>, art. 8, 9. Gazzetta ufficiale dell'Unione europea, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Apri la fonte\">↗</a>",
@@ -1997,13 +2005,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lesen Sie das ganze Ergebnis, bevor Sie es verwenden. Das Werkzeug weiß nicht, was falsch ist; die Lehrkraft schon.",
         "Schreiben Sie nie Namen, Diagnosen oder Schülerdaten in die Anfrage.",
         "Bewerten, Zulassen oder Überwachen von Schülerinnen und Schülern mit KI gilt im europäischen Recht als hochriskant.",
+        "Nennen Sie vor jeder Aufgabe die Regel: ohne KI, KI als Unterstützung (nur in den von Ihnen genannten Schritten) oder integrierte KI (KI ist Teil der Aufgabe).",
+        "Ein KI-Detektor ist für sich allein nie ein Beweis: Er kann sich irren. Sehen Sie sich den Arbeitsprozess an und hören Sie sich die Erklärung der Lernenden an.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Daten Minderjähriger unterliegen einem verstärkten Schutz (Art. 8 DSGVO). Beruht ein Online-Dienst auf Einwilligung, müssen unterhalb der nationalen Altersgrenze (13 bis 16 Jahre) die Erziehungsberechtigten zustimmen; die Schule braucht immer eine Rechtsgrundlage.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Prüfen Sie, wo das Werkzeug die Daten speichert – auf europäischen oder außereuropäischen Servern, anonymisiert oder nicht.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Geben Sie niemals vollständige Namen, Adressen, Identifikationsnummern oder klinische Diagnosen in generative KI-Werkzeuge ein.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Geben Sie niemals vollständige Namen, Adressen, Identifikationsnummern oder klinische Diagnosen in generative KI-Werkzeuge ein. Gesundheitsdaten, etwa eine Diagnose, sind eine besondere Kategorie mit verstärktem Schutz (Art. 9 DSGVO).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Unterscheiden Sie zwischen institutioneller Nutzung (die Schule schließt einen Vertrag ab) und privater Nutzung durch die Lehrkraft (individuelle Verantwortung).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -2031,7 +2041,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Europäische Union. (2016). <em>Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)</em>, Art. 8. Amtsblatt der Europäischen Union, L 119.",
+      "Europäische Union. (2016). <em>Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung)</em>, Art. 8, 9. Amtsblatt der Europäischen Union, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Quelle öffnen\">↗</a>",
@@ -2426,13 +2436,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lees het hele resultaat voordat u het gebruikt. De tool weet niet wat er fout is; de leraar wel.",
         "Typ nooit namen, diagnoses of leerlinggegevens in de vraag.",
         "Beoordelen, toelaten of monitoren van leerlingen met AI geldt in de Europese wetgeving als hoog risico.",
+        "Noem bij elke taak vooraf de regel: zonder AI, AI als ondersteuning (alleen in de stappen die u aangeeft) of geïntegreerde AI (AI is onderdeel van de taak).",
+        "Een AI-detector is op zichzelf nooit bewijs: hij kan zich vergissen. Kijk naar het werkproces en luister naar de uitleg van de leerling.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Gegevens van minderjarigen zijn onderworpen aan verhoogde bescherming (art. 8 AVG). Als een onlinedienst op toestemming berust, moeten onder de nationale leeftijdsgrens (13 tot 16 jaar) de wettelijke vertegenwoordigers die geven; de school heeft altijd een rechtsgrond nodig.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Controleer waar het hulpmiddel gegevens opslaat – op Europese of niet-Europese servers, geanonimiseerd of niet.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Voer nooit volledige namen, adressen, identificatienummers of klinische diagnoses in generatieve AI-hulpmiddelen in.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Voer nooit volledige namen, adressen, identificatienummers of klinische diagnoses in generatieve AI-hulpmiddelen in. Gezondheidsgegevens, zoals een diagnose, zijn een bijzondere categorie met extra bescherming (art. 9 AVG).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Maak onderscheid tussen institutioneel gebruik (de school sluit een contract af) en persoonlijk gebruik door de docent (individuele verantwoordelijkheid).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -2460,7 +2472,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Europese Unie. (2016). <em>Verordening (EU) 2016/679 (Algemene verordening gegevensbescherming)</em>, art. 8. Publicatieblad van de Europese Unie, L 119.",
+      "Europese Unie. (2016). <em>Verordening (EU) 2016/679 (Algemene verordening gegevensbescherming)</em>, art. 8, 9. Publicatieblad van de Europese Unie, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Bron openen\">↗</a>",
@@ -2854,13 +2866,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Przeczytaj cały wynik przed użyciem. Narzędzie nie wie, co jest błędne; nauczyciel wie.",
         "Nigdy nie wpisuj nazwisk, diagnoz ani danych uczniów do polecenia.",
         "Ocenianie, rekrutacja i nadzór nad uczniami z użyciem AI są w prawie europejskim uznane za wysokie ryzyko.",
+        "Przed każdym zadaniem podaj zasadę: bez SI, SI jako wsparcie (tylko na wskazanych etapach) albo SI wbudowana (SI jest częścią zadania).",
+        "Detektor SI nigdy nie jest samodzielnym dowodem: może się mylić. Przyjrzyj się procesowi pracy i wysłuchaj wyjaśnień ucznia.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Dane osób niepełnoletnich podlegają wzmocnionej ochronie (art. 8 RODO). Jeśli usługa internetowa opiera się na zgodzie, poniżej krajowej granicy wieku (13–16 lat) wyrażają ją opiekunowie prawni; szkoła zawsze musi mieć podstawę prawną.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Należy sprawdzić, gdzie narzędzie przechowuje dane — na serwerach europejskich, pozaeuropejskich, w formie zanonimizowanej lub nie.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Nigdy nie wprowadzaj pełnych imion i nazwisk, adresów, numerów identyfikacyjnych ani diagnoz klinicznych do narzędzi generatywnej SI.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Nigdy nie wprowadzaj pełnych imion i nazwisk, adresów, numerów identyfikacyjnych ani diagnoz klinicznych do narzędzi generatywnej SI. Dane o zdrowiu, takie jak diagnoza, to szczególna kategoria objęta wzmożoną ochroną (art. 9 RODO).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Należy odróżniać użytkowanie instytucjonalne (szkoła podpisuje umowę) od osobistego użytkowania przez nauczyciela (odpowiedzialność indywidualna).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -2888,7 +2902,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Unia Europejska. (2016). <em>Rozporządzenie (UE) 2016/679 (ogólne rozporządzenie o ochronie danych)</em>, art. 8. Dziennik Urzędowy Unii Europejskiej, L 119.",
+      "Unia Europejska. (2016). <em>Rozporządzenie (UE) 2016/679 (ogólne rozporządzenie o ochronie danych)</em>, art. 8, 9. Dziennik Urzędowy Unii Europejskiej, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otwórz źródło\">↗</a>",
@@ -3282,13 +3296,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Citiți tot rezultatul înainte de a-l folosi. Instrumentul nu știe ce e greșit; profesorul știe.",
         "Nu scrieți niciodată nume, diagnostice sau date ale elevilor în cerere.",
         "Evaluarea, admiterea sau monitorizarea elevilor cu IA este clasificată drept risc ridicat în legislația europeană.",
+        "Spuneți regula fiecărei sarcini înainte de început: fără IA, IA ca sprijin (doar în etapele indicate) sau IA integrată (IA face parte din sarcină).",
+        "Un detector de IA nu este niciodată o dovadă de sine stătătoare: poate greși. Urmăriți procesul de lucru și ascultați explicația elevului.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Datele minorilor beneficiază de o protecție sporită (art. 8 RGPD). Dacă un serviciu online se bazează pe consimțământ, sub limita națională de vârstă (13–16 ani) acesta este dat de reprezentanții legali; școala trebuie să aibă întotdeauna un temei juridic.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Verificați unde stochează instrumentul datele: servere europene, neeuropene, anonimizate sau nu.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Nu introduceți niciodată nume complete, adrese, numere de identificare sau diagnostice clinice în instrumentele de IA generativă.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Nu introduceți niciodată nume complete, adrese, numere de identificare sau diagnostice clinice în instrumentele de IA generativă. Datele privind sănătatea, cum este un diagnostic, sunt o categorie specială, cu protecție sporită (art. 9 RGPD).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Distingeți utilizarea instituțională (școala semnează un contract) de utilizarea personală a cadrului didactic (răspundere individuală).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -3316,7 +3332,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Uniunea Europeană. (2016). <em>Regulamentul (UE) 2016/679 (Regulamentul general privind protecția datelor)</em>, art. 8. Jurnalul Oficial al Uniunii Europene, L 119.",
+      "Uniunea Europeană. (2016). <em>Regulamentul (UE) 2016/679 (Regulamentul general privind protecția datelor)</em>, art. 8, 9. Jurnalul Oficial al Uniunii Europene, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Deschide sursa\">↗</a>",
@@ -3715,13 +3731,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Pročitajte cijeli rezultat prije upotrebe. Alat ne zna što je pogrešno; nastavnik zna.",
         "Nikada ne upisujte imena, dijagnoze ni podatke učenika u upit.",
         "Ocjenjivanje, upis ili nadzor učenika pomoću umjetne inteligencije u europskom je zakonodavstvu visokorizično.",
+        "Za svaki zadatak unaprijed recite pravilo: bez AI, AI kao podrška (samo u koracima koje navedete) ili ugrađeni AI (AI je dio zadatka).",
+        "AI detektor nikada nije dokaz sam za sebe: može pogriješiti. Pogledajte kako je rad nastao i saslušajte učenikovo objašnjenje.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Podaci maloljetnika podliježu pojačanoj zaštiti (čl. 8. GDPR). Ako se internetska usluga temelji na privoli, ispod nacionalne dobne granice (13 do 16 godina) daju je zakonski zastupnici; škola uvijek mora imati pravnu osnovu.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Provjerite gdje alat pohranjuje podatke — na europskim poslužiteljima, neeuropskim, anonimizirano ili ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "U alate generativne AI nikada ne unosite puna imena, adrese, identifikacijske brojeve ni kliničke dijagnoze.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "U alate generativne AI nikada ne unosite puna imena, adrese, identifikacijske brojeve ni kliničke dijagnoze. Zdravstveni podaci, poput dijagnoze, posebna su kategorija s pojačanom zaštitom (čl. 9. GDPR-a).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Razlikujte institucionalnu uporabu (ugovor sklapa škola) od osobne uporabe nastavnika (individualna odgovornost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -3749,7 +3767,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Europska unija. (2016). <em>Uredba (EU) 2016/679 (Opća uredba o zaštiti podataka)</em>, čl. 8. Službeni list Europske unije, L 119.",
+      "Europska unija. (2016). <em>Uredba (EU) 2016/679 (Opća uredba o zaštiti podataka)</em>, čl. 8. i 9. Službeni list Europske unije, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvori izvor\">↗</a>",
@@ -4145,13 +4163,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Přečtěte si celý výsledek, než ho použijete. Nástroj neví, co je špatně; učitel ano.",
         "Nikdy nepište do zadání jména, diagnózy ani údaje žáků.",
         "Hodnocení, přijímání nebo sledování žáků pomocí AI je v evropské legislativě klasifikováno jako vysoce rizikové.",
+        "U každého úkolu předem řekněte pravidlo: bez AI, AI jako podpora (jen v krocích, které určíte), nebo začleněná AI (AI je součástí úkolu).",
+        "Detektor AI není nikdy sám o sobě důkazem: může se mýlit. Podívejte se na postup práce a vyslechněte vysvětlení žáka.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Údaje nezletilých podléhají zvýšené ochraně (čl. 8 GDPR). Pokud je online služba založena na souhlasu, pod vnitrostátní věkovou hranicí (13 až 16 let) jej dávají zákonní zástupci; škola musí mít vždy právní základ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ověřte, kde nástroj ukládá data — na evropských serverech, mimoevropských, anonymizovaně či nikoli.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Do nástrojů generativní AI nikdy nevkládejte celá jména, adresy, identifikační čísla ani klinické diagnózy.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Do nástrojů generativní AI nikdy nevkládejte celá jména, adresy, identifikační čísla ani klinické diagnózy. Údaje o zdraví, například diagnóza, jsou zvláštní kategorií se zvýšenou ochranou (čl. 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Rozlišujte institucionální využití (smlouvu uzavírá škola) od osobního využití učitele (individuální odpovědnost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -4179,7 +4199,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Evropská unie. (2016). <em>Nařízení (EU) 2016/679 (obecné nařízení o ochraně osobních údajů)</em>, čl. 8. Úřední věstník Evropské unie, L 119.",
+      "Evropská unie. (2016). <em>Nařízení (EU) 2016/679 (obecné nařízení o ochraně osobních údajů)</em>, čl. 8, 9. Úřední věstník Evropské unie, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otevřít zdroj\">↗</a>",
@@ -4574,13 +4594,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Läs hela resultatet innan du använder det. Verktyget vet inte vad som är fel; det gör läraren.",
         "Skriv aldrig namn, diagnoser eller elevuppgifter i frågan.",
         "Att bedöma, anta eller övervaka elever med AI klassas som hög risk i europeisk lagstiftning.",
+        "Ange regeln för varje uppgift innan den börjar: utan AI, AI som stöd (bara i de steg du anger) eller integrerad AI (AI är en del av uppgiften).",
+        "En AI-detektor är aldrig ett bevis i sig: den kan ha fel. Se på arbetsprocessen och lyssna på elevens förklaring.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Uppgifter om minderåriga omfattas av förstärkt skydd (art. 8 GDPR). Om en onlinetjänst bygger på samtycke ska vårdnadshavarna ge det för barn under den nationella åldersgränsen (13–16 år); skolan måste alltid ha en rättslig grund.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollera var verktyget lagrar uppgifter – på europeiska eller icke-europeiska servrar, anonymiserade eller inte.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Ange aldrig fullständiga namn, adresser, identifikationsnummer eller kliniska diagnoser i generativa AI-verktyg.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Ange aldrig fullständiga namn, adresser, identifikationsnummer eller kliniska diagnoser i generativa AI-verktyg. Uppgifter om hälsa, till exempel en diagnos, är en särskild kategori med starkare skydd (artikel 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skilj mellan institutionell användning (skolan tecknar avtal) och lärarens personliga användning (individuellt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -4608,7 +4630,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Europeiska unionen. (2016). <em>Förordning (EU) 2016/679 (allmän dataskyddsförordning)</em>, artikel 8. Europeiska unionens officiella tidning, L 119.",
+      "Europeiska unionen. (2016). <em>Förordning (EU) 2016/679 (allmän dataskyddsförordning)</em>, artikel 8, 9. Europeiska unionens officiella tidning, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Öppna källan\">↗</a>",
@@ -5003,13 +5025,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Læs hele resultatet, før du bruger det. Værktøjet ved ikke, hvad der er forkert; det gør læreren.",
         "Skriv aldrig navne, diagnoser eller elevdata i anmodningen.",
         "At bedømme, optage eller overvåge elever med AI er klassificeret som høj risiko i europæisk lovgivning.",
+        "Oplys reglen for hver opgave, før den begynder: uden AI, AI som støtte (kun i de trin, du nævner) eller integreret AI (AI er en del af opgaven).",
+        "En AI-detektor er aldrig bevis i sig selv: den kan tage fejl. Se på arbejdsprocessen, og lyt til elevens forklaring.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Oplysninger om mindreårige er underlagt forstærket beskyttelse (art. 8 GDPR). Bygger en onlinetjeneste på samtykke, skal forældremyndighedsindehaverne give det under den nationale aldersgrænse (13-16 år); skolen skal altid have et retsgrundlag.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollér, hvor værktøjet lagrer data – på europæiske eller ikke-europæiske servere, anonymiseret eller ej.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Indtast aldrig fulde navne, adresser, identifikationsnumre eller kliniske diagnoser i generative AI-værktøjer.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Indtast aldrig fulde navne, adresser, identifikationsnumre eller kliniske diagnoser i generative AI-værktøjer. Helbredsoplysninger, for eksempel en diagnose, er en særlig kategori med skærpet beskyttelse (artikel 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skeln mellem institutionel brug (skolen indgår en kontrakt) og lærerens personlige brug (individuelt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -5037,7 +5061,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Den Europæiske Union. (2016). <em>Forordning (EU) 2016/679 (generel forordning om databeskyttelse)</em>, artikel 8. Den Europæiske Unions Tidende, L 119.",
+      "Den Europæiske Union. (2016). <em>Forordning (EU) 2016/679 (generel forordning om databeskyttelse)</em>, artikel 8, 9. Den Europæiske Unions Tidende, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åbn kilden\">↗</a>",
@@ -5432,13 +5456,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lue koko tulos ennen käyttöä. Työkalu ei tiedä, mikä on väärin; opettaja tietää.",
         "Älä koskaan kirjoita pyyntöön nimiä, diagnooseja tai oppilastietoja.",
         "Oppilaiden arviointi, valinta tai valvonta tekoälyllä on eurooppalaisessa lainsäädännössä luokiteltu suureksi riskiksi.",
+        "Kerro jokaisen tehtävän sääntö ennen aloitusta: ilman tekoälyä, tekoäly tukena (vain nimeämissäsi vaiheissa) tai tekoäly osana tehtävää.",
+        "Tekoälytunnistin ei koskaan yksin ole todiste: se voi erehtyä. Tarkastele työskentelyprosessia ja kuuntele oppilaan selitys.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Alaikäisten tietoja koskee vahvistettu suoja (GDPR:n 8 artikla). Jos verkkopalvelu perustuu suostumukseen, sen antavat huoltajat, kun lapsi on alle kansallisen ikärajan (13–16 vuotta); koululla on aina oltava oikeusperuste.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Tarkista, missä työkalu säilyttää tietoja – eurooppalaisilla vai Euroopan ulkopuolisilla palvelimilla, anonymisoituina vai ei.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Älä koskaan syötä generatiivisen tekoälyn työkaluihin koko nimiä, osoitteita, henkilötunnuksia tai kliinisiä diagnooseja.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Älä koskaan syötä generatiivisen tekoälyn työkaluihin koko nimiä, osoitteita, henkilötunnuksia tai kliinisiä diagnooseja. Terveystiedot, kuten diagnoosi, ovat erityinen tietoryhmä, jota suojataan tiukemmin (GDPR 9 artikla).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Erota institutionaalinen käyttö (koulu allekirjoittaa sopimuksen) opettajan henkilökohtaisesta käytöstä (yksilöllinen vastuu).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -5466,7 +5492,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Euroopan unioni. (2016). <em>Asetus (EU) 2016/679 (yleinen tietosuoja-asetus)</em>, 8 artikla. Euroopan unionin virallinen lehti, L 119.",
+      "Euroopan unioni. (2016). <em>Asetus (EU) 2016/679 (yleinen tietosuoja-asetus)</em>, 8, 9 artikla. Euroopan unionin virallinen lehti, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Avaa lähde\">↗</a>",
@@ -5861,13 +5887,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Prečítajte si celý výsledok, kým ho použijete. Nástroj nevie, čo je zle; učiteľ áno.",
         "Nikdy nepíšte do zadania mená, diagnózy ani údaje žiakov.",
         "Hodnotenie, prijímanie alebo sledovanie žiakov pomocou AI je v európskej legislatíve klasifikované ako vysoko rizikové.",
+        "Pri každej úlohe vopred povedzte pravidlo: bez AI, AI ako podpora (len v krokoch, ktoré určíte) alebo začlenená AI (AI je súčasťou úlohy).",
+        "Detektor AI nikdy nie je dôkazom sám osebe: môže sa mýliť. Pozrite sa na postup práce a vypočujte si vysvetlenie žiaka.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Údaje maloletých osôb podliehajú zvýšenej ochrane (čl. 8 GDPR). Ak je online služba založená na súhlase, pod vnútroštátnou vekovou hranicou (13 až 16 rokov) ho dávajú zákonní zástupcovia; škola musí mať vždy právny základ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Overte, kde nástroj uchováva údaje — na európskych serveroch, mimoeurópskych, anonymizovane alebo nie.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Do nástrojov generatívnej AI nikdy nevkladajte celé mená, adresy, identifikačné čísla ani klinické diagnózy.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Do nástrojov generatívnej AI nikdy nevkladajte celé mená, adresy, identifikačné čísla ani klinické diagnózy. Údaje o zdraví, napríklad diagnóza, sú osobitnou kategóriou so zvýšenou ochranou (čl. 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Rozlišujte inštitucionálne používanie (zmluvu uzatvára škola) od osobného používania učiteľa (individuálna zodpovednosť).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -5895,7 +5923,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Európska únia. (2016). <em>Nariadenie (EÚ) 2016/679 (všeobecné nariadenie o ochrane údajov)</em>, čl. 8. Úradný vestník Európskej únie, L 119.",
+      "Európska únia. (2016). <em>Nariadenie (EÚ) 2016/679 (všeobecné nariadenie o ochrane údajov)</em>, čl. 8, 9. Úradný vestník Európskej únie, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Otvoriť zdroj\">↗</a>",
@@ -6288,13 +6316,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Olvasd el a teljes eredményt, mielőtt használnád. Az eszköz nem tudja, mi a hibás; a tanár tudja.",
         "Soha ne írj neveket, diagnózisokat vagy tanulói adatokat a kérésbe.",
         "A tanulók MI-vel történő értékelése, felvétele vagy megfigyelése az európai jogban nagy kockázatúnak minősül.",
+        "Minden feladatnál előre mondja meg a szabályt: MI nélkül, MI támogatásként (csak a megadott lépésekben) vagy beépített MI (az MI a feladat része).",
+        "Az MI-detektor önmagában soha nem bizonyíték: tévedhet. Nézze meg a munkafolyamatot, és hallgassa meg a tanuló magyarázatát.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "A kiskorúak adatai fokozott védelem alá esnek (GDPR 8. cikk). Ha egy online szolgáltatás hozzájáruláson alapul, a nemzeti korhatár (13–16 év) alatt azt a gondviselő adja meg; az iskolának mindig rendelkeznie kell jogalappal.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ellenőrizze, hol tárolja az eszköz az adatokat — európai vagy nem európai szervereken, anonimizálva vagy sem.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Soha ne adjon meg teljes neveket, lakcímeket, azonosító számokat vagy klinikai diagnózisokat generatív MI-eszközökben.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Soha ne adjon meg teljes neveket, lakcímeket, azonosító számokat vagy klinikai diagnózisokat generatív MI-eszközökben. Az egészségügyi adatok, például egy diagnózis, különleges kategóriába tartoznak, és fokozott védelmet élveznek (GDPR 9. cikk).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Különböztesse meg az intézményi használatot (az iskola szerződést köt) a pedagógus személyes használatától (egyéni felelősség).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -6322,7 +6352,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Európai Unió. (2016). <em>(EU) 2016/679 rendelet (általános adatvédelmi rendelet)</em>, 8. cikk. Az Európai Unió Hivatalos Lapja, L 119.",
+      "Európai Unió. (2016). <em>(EU) 2016/679 rendelet (általános adatvédelmi rendelet)</em>, 8. és 9. cikk. Az Európai Unió Hivatalos Lapja, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Forrás megnyitása\">↗</a>",
@@ -6717,13 +6747,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Διαβάστε ολόκληρο το αποτέλεσμα πριν το χρησιμοποιήσετε. Το εργαλείο δεν ξέρει τι είναι λάθος· ο εκπαιδευτικός ξέρει.",
         "Μη γράφετε ποτέ ονόματα, διαγνώσεις ή δεδομένα μαθητών στο αίτημα.",
         "Η αξιολόγηση, η εισαγωγή ή η επιτήρηση μαθητών με ΤΝ κατατάσσεται ως υψηλού κινδύνου στην ευρωπαϊκή νομοθεσία.",
+        "Δηλώστε τον κανόνα κάθε εργασίας πριν αρχίσει: χωρίς ΤΝ, ΤΝ ως υποστήριξη (μόνο στα στάδια που ορίζετε) ή ενσωματωμένη ΤΝ (η ΤΝ είναι μέρος της εργασίας).",
+        "Ένας ανιχνευτής ΤΝ δεν αποτελεί ποτέ από μόνος του απόδειξη: μπορεί να κάνει λάθος. Δείτε τη διαδικασία της εργασίας και ακούστε την εξήγηση του μαθητή.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Τα δεδομένα ανηλίκων υπόκεινται σε ενισχυμένη προστασία (Άρθρο 8 ΓΚΠΔ). Όταν μια διαδικτυακή υπηρεσία βασίζεται στη συγκατάθεση, κάτω από το εθνικό όριο ηλικίας (13 έως 16 ετών) τη δίνουν οι κηδεμόνες· το σχολείο χρειάζεται πάντα νομική βάση.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Ελέγξτε πού αποθηκεύει τα δεδομένα το εργαλείο — σε ευρωπαϊκούς ή μη ευρωπαϊκούς διακομιστές, ανωνυμοποιημένα ή όχι.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Μην εισάγετε ποτέ πλήρη ονόματα, διευθύνσεις, αριθμούς ταυτότητας ή κλινικές διαγνώσεις σε εργαλεία παραγωγικής ΤΝ.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Μην εισάγετε ποτέ πλήρη ονόματα, διευθύνσεις, αριθμούς ταυτότητας ή κλινικές διαγνώσεις σε εργαλεία παραγωγικής ΤΝ. Τα δεδομένα υγείας, όπως μια διάγνωση, αποτελούν ειδική κατηγορία με ενισχυμένη προστασία (άρθρο 9 ΓΚΠΔ).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Διακρίνετε τη θεσμική χρήση (το σχολείο υπογράφει σύμβαση) από την προσωπική χρήση του εκπαιδευτικού (ατομική ευθύνη).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -6751,7 +6783,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Ευρωπαϊκή Ένωση. (2016). <em>Κανονισμός (ΕΕ) 2016/679 (Γενικός Κανονισμός για την Προστασία Δεδομένων)</em>, άρθρο 8. Επίσημη Εφημερίδα της Ευρωπαϊκής Ένωσης, L 119.",
+      "Ευρωπαϊκή Ένωση. (2016). <em>Κανονισμός (ΕΕ) 2016/679 (Γενικός Κανονισμός για την Προστασία Δεδομένων)</em>, άρθρο 8, 9. Επίσημη Εφημερίδα της Ευρωπαϊκής Ένωσης, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Άνοιγμα πηγής\">↗</a>",
@@ -7146,13 +7178,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Прочетете целия резултат, преди да го използвате. Инструментът не знае кое е грешно; учителят знае.",
         "Никога не пишете имена, диагнози или данни на ученици в заявката.",
         "Оценяването, приемът или наблюдението на ученици с ИИ е класифицирано като висок риск в европейското законодателство.",
+        "Посочете правилото за всяка задача преди началото: без ИИ, ИИ като подкрепа (само на посочените от вас етапи) или вграден ИИ (ИИ е част от задачата).",
+        "Детекторът на ИИ никога не е самостоятелно доказателство: може да греши. Вижте как е работено и изслушайте обяснението на ученика.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Данните на непълнолетни лица подлежат на засилена защита (чл. 8 от ОРЗД). Когато онлайн услуга се основава на съгласие, под националната възрастова граница (13–16 години) то се дава от лицата, упражняващи родителски права; училището винаги трябва да има правно основание.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверете къде инструментът съхранява данните — на европейски сървъри, на неевропейски, анонимизирани или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Никога не въвеждайте пълни имена, адреси, идентификационни номера или клинични диагнози в инструменти за генеративен ИИ.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Никога не въвеждайте пълни имена, адреси, идентификационни номера или клинични диагнози в инструменти за генеративен ИИ. Данните за здравето, например диагноза, са специална категория със засилена защита (чл. 9 ОРЗД).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разграничавайте институционалната употреба (училището сключва договор) от личната употреба на преподавателя (индивидуална отговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -7180,7 +7214,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Европейски съюз. (2016). <em>Регламент (ЕС) 2016/679 (Общ регламент относно защитата на данните)</em>, чл. 8. Официален вестник на Европейския съюз, L 119.",
+      "Европейски съюз. (2016). <em>Регламент (ЕС) 2016/679 (Общ регламент относно защитата на данните)</em>, чл. 8, 9. Официален вестник на Европейския съюз, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Отвори източника\">↗</a>",
@@ -7574,13 +7608,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Perskaitykite visą rezultatą prieš naudodami. Įrankis nežino, kas neteisinga; mokytojas žino.",
         "Niekada nerašykite užklausoje vardų, diagnozių ar mokinių duomenų.",
         "Mokinių vertinimas, priėmimas ar stebėjimas dirbtiniu intelektu Europos teisėje priskiriamas didelei rizikai.",
+        "Prieš kiekvieną užduotį pasakykite taisyklę: be DI, DI kaip pagalba (tik jūsų nurodytuose etapuose) arba integruotas DI (DI yra užduoties dalis).",
+        "DI detektorius niekada nėra savarankiškas įrodymas: jis gali klysti. Pažiūrėkite, kaip buvo dirbta, ir išklausykite mokinio paaiškinimą.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Nepilnamečių duomenims taikoma sustiprinta apsauga (BDAR 8 straipsnis). Jei internetinė paslauga grindžiama sutikimu, vaikui nesulaukus nacionalinės amžiaus ribos (13–16 metų) jį duoda tėvai ar globėjai; mokykla visada privalo turėti teisinį pagrindą.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Patikrinkite, kur įrankis saugo duomenis – Europos ar ne Europos serveriuose, anonimizuotai ar ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Niekada neįveskite pilnų vardų ir pavardžių, adresų, asmens kodų ar klinikinių diagnozių į generatyvinio DI įrankius.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Niekada neįveskite pilnų vardų ir pavardžių, adresų, asmens kodų ar klinikinių diagnozių į generatyvinio DI įrankius. Sveikatos duomenys, pavyzdžiui, diagnozė, yra ypatinga kategorija, kuriai taikoma griežtesnė apsauga (BDAR 9 str.).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Atskirkite institucinį naudojimą (mokykla pasirašo sutartį) nuo asmeninio mokytojo naudojimo (individuali atsakomybė).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -7608,7 +7644,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Europos Sąjunga. (2016). <em>Reglamentas (ES) 2016/679 (Bendrasis duomenų apsaugos reglamentas)</em>, 8 straipsnis. Europos Sąjungos oficialusis leidinys, L 119.",
+      "Europos Sąjunga. (2016). <em>Reglamentas (ES) 2016/679 (Bendrasis duomenų apsaugos reglamentas)</em>, 8 ir 9 straipsniai. Europos Sąjungos oficialusis leidinys, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Atverti šaltinį\">↗</a>",
@@ -8002,13 +8038,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Izlasiet visu rezultātu, pirms to lietojat. Rīks nezina, kas ir nepareizi; skolotājs zina.",
         "Nekad nerakstiet pieprasījumā vārdus, diagnozes vai skolēnu datus.",
         "Skolēnu vērtēšana, uzņemšana vai uzraudzība ar MI Eiropas tiesību aktos klasificēta kā augsts risks.",
+        "Pirms katra uzdevuma pasakiet noteikumu: bez MI, MI kā atbalsts (tikai jūsu norādītajos posmos) vai iekļauts MI (MI ir uzdevuma daļa).",
+        "MI detektors nekad nav pierādījums pats par sevi: tas var kļūdīties. Aplūkojiet darba gaitu un uzklausiet skolēna skaidrojumu.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Nepilngadīgo dati ir pakļauti pastiprinātai aizsardzībai (VDAR 8. pants). Ja tiešsaistes pakalpojums balstās uz piekrišanu, līdz valstī noteiktajam vecumam (13–16 gadi) to dod vecāki vai aizbildņi; skolai vienmēr ir vajadzīgs tiesisks pamats.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Pārbaudiet, kur rīks glabā datus – Eiropas vai ārpuseiropas serveros, anonimizēti vai ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Nekad neievadiet pilnus vārdus un uzvārdus, adreses, identifikācijas numurus vai klīniskās diagnozes ģeneratīvā MI rīkos.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Nekad neievadiet pilnus vārdus un uzvārdus, adreses, identifikācijas numurus vai klīniskās diagnozes ģeneratīvā MI rīkos. Veselības dati, piemēram, diagnoze, ir īpaša kategorija ar pastiprinātu aizsardzību (VDAR 9. pants).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Nošķiriet institucionālu lietojumu (skola paraksta līgumu) no skolotāja personīga lietojuma (individuāla atbildība).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -8036,7 +8074,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Eiropas Savienība. (2016). <em>Regula (ES) 2016/679 (Vispārīgā datu aizsardzības regula)</em>, 8. pants. Eiropas Savienības Oficiālais Vēstnesis, L 119.",
+      "Eiropas Savienība. (2016). <em>Regula (ES) 2016/679 (Vispārīgā datu aizsardzības regula)</em>, 8. un 9. pants. Eiropas Savienības Oficiālais Vēstnesis, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Atvērt avotu\">↗</a>",
@@ -8433,13 +8471,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lugege kogu tulemus enne kasutamist läbi. Tööriist ei tea, mis on vale; õpetaja teab.",
         "Ärge kunagi kirjutage päringusse nimesid, diagnoose ega õpilaste andmeid.",
         "Õpilaste hindamine, vastuvõtt või jälgimine tehisintellektiga on Euroopa õiguses liigitatud suure riskiga kasutuseks.",
+        "Öelge iga ülesande reegel enne alustamist: ilma tehisintellektita, tehisintellekt toena (ainult teie nimetatud etappides) või lõimitud tehisintellekt (see on ülesande osa).",
+        "Tehisintellekti tuvastaja ei ole kunagi üksi tõend: see võib eksida. Vaadake tööprotsessi ja kuulake õpilase selgitust.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Alaealiste andmetele kohaldatakse tugevdatud kaitset (isikuandmete kaitse üldmääruse artikkel 8). Kui veebiteenus tugineb nõusolekule, annab selle alla riigis kehtestatud vanusepiiri (13–16 aastat) lapse eest vanem või hooldaja; koolil peab alati olema õiguslik alus.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kontrollige, kus tööriist andmeid säilitab – Euroopa või väljaspool Euroopat asuvates serverites, anonüümitult või mitte.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Ärge kunagi sisestage generatiivse tehisintellekti tööriistadesse täisnimesid, aadresse, isikukoode ega kliinilisi diagnoose.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Ärge kunagi sisestage generatiivse tehisintellekti tööriistadesse täisnimesid, aadresse, isikukoode ega kliinilisi diagnoose. Terviseandmed, näiteks diagnoos, on eriliik, mida kaitstakse rangemalt (GDPR art 9).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Eristage institutsioonilist kasutust (kool sõlmib lepingu) õpetaja isiklikust kasutusest (individuaalne vastutus).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -8467,7 +8507,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Euroopa Liit. (2016). <em>Määrus (EL) 2016/679 (isikuandmete kaitse üldmäärus)</em>, artikkel 8. Euroopa Liidu Teataja, L 119.",
+      "Euroopa Liit. (2016). <em>Määrus (EL) 2016/679 (isikuandmete kaitse üldmäärus)</em>, artikkel 8, 9. Euroopa Liidu Teataja, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Ava allikas\">↗</a>",
@@ -8865,13 +8905,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Preberite celoten rezultat, preden ga uporabite. Orodje ne ve, kaj je narobe; učitelj ve.",
         "V zahtevo nikoli ne pišite imen, diagnoz ali podatkov o učencih.",
         "Ocenjevanje, vpis ali nadzor učencev z umetno inteligenco je v evropski zakonodaji uvrščeno med visoko tvegano.",
+        "Pri vsaki nalogi vnaprej povejte pravilo: brez UI, UI kot podpora (le v korakih, ki jih navedete) ali vgrajena UI (UI je del naloge).",
+        "Detektor UI sam po sebi nikoli ni dokaz: lahko se zmoti. Poglejte potek dela in prisluhnite učenčevi razlagi.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Podatki mladoletnikov so predmet okrepljenega varstva (8. člen GDPR). Če spletna storitev temelji na soglasju, ga pod nacionalno starostno mejo (13 do 16 let) dajo zakoniti zastopniki; šola mora vedno imeti pravno podlago.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Preverite, kje orodje shranjuje podatke — na evropskih strežnikih, neevropskih, anonimizirano ali ne.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "V orodja generativne UI nikoli ne vnašajte polnih imen, naslovov, identifikacijskih številk ali kliničnih diagnoz.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "V orodja generativne UI nikoli ne vnašajte polnih imen, naslovov, identifikacijskih številk ali kliničnih diagnoz. Zdravstveni podatki, na primer diagnoza, so posebna vrsta podatkov z okrepljenim varstvom (člen 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Razlikujte med institucionalno uporabo (pogodbo sklene šola) in osebno uporabo učitelja (individualna odgovornost).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -8899,7 +8941,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Evropska unija. (2016). <em>Uredba (EU) 2016/679 (Splošna uredba o varstvu podatkov)</em>, člen 8. Uradni list Evropske unije, L 119.",
+      "Evropska unija. (2016). <em>Uredba (EU) 2016/679 (Splošna uredba o varstvu podatkov)</em>, člen 8, 9. Uradni list Evropske unije, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Odpri vir\">↗</a>",
@@ -9295,13 +9337,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Léigh an toradh iomlán sula n-úsáideann tú é. Níl a fhios ag an uirlis cad atá mícheart; tá a fhios ag an múinteoir.",
         "Ná scríobh riamh ainmneacha, diagnóisí ná sonraí daltaí san iarratas.",
         "Tá grádú, iontráil nó faireachán daltaí le hintleacht shaorga aicmithe mar ardriosca faoi dhlí na hEorpa.",
+        "Abair an riail do gach tasc sula dtosaíonn sé: gan IS, IS mar thacaíocht (sna céimeanna a luann tú amháin) nó IS mar chuid den tasc.",
+        "Ní cruthúnas ann féin é brathadóir IS riamh: is féidir leis a bheith mícheart. Féach ar an bpróiseas oibre agus éist le míniú an dalta.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Tá sonraí mionaoiseach faoi réir cosanta neartaithe (Airteagal 8 RGCS). Má bhíonn seirbhís ar líne ag brath ar thoiliú, is iad na caomhnóirí a thugann é faoi bhun na haoisteorann náisiúnta (13 go 16); ní mór bunús dlí a bheith ag an scoil i gcónaí.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Seiceáil cá stórálann an uirlis sonraí — ar fhreastalaithe Eorpacha nó neamh-Eorpacha, gan ainm nó nach ea.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Ná cuir ainmneacha iomlána, seoltaí, uimhreacha aitheantais ná fáthmheasanna cliniciúla isteach in uirlisí giniúnacha IS riamh.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Ná cuir ainmneacha iomlána, seoltaí, uimhreacha aitheantais ná fáthmheasanna cliniciúla isteach in uirlisí giniúnacha IS riamh. Is catagóir speisialta iad sonraí sláinte, amhail diagnóis, a bhfuil cosaint níos láidre acu (Airteagal 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Déan idirdhealú idir úsáid institiúideach (síníonn an scoil conradh) agus úsáid phearsanta an mhúinteora (freagracht aonair).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -9329,7 +9373,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "An tAontas Eorpach. (2016). <em>Rialachán (AE) 2016/679 (An Rialachán Ginearálta maidir le Cosaint Sonraí)</em>, Airteagal 8. Iris Oifigiúil an Aontais Eorpaigh, L 119.",
+      "An tAontas Eorpach. (2016). <em>Rialachán (AE) 2016/679 (An Rialachán Ginearálta maidir le Cosaint Sonraí)</em>, Airteagal 8, 9. Iris Oifigiúil an Aontais Eorpaigh, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Oscail an fhoinse\">↗</a>",
@@ -9726,13 +9770,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Aqra r-riżultat kollu qabel tużah. L-għodda ma tafx x'inhu ħażin; l-għalliem jaf.",
         "Qatt tikteb ismijiet, dijanjożi jew data tal-istudenti fit-talba.",
         "Il-klassifikazzjoni, l-ammissjoni jew il-monitoraġġ ta' studenti bl-IA huma kklassifikati bħala riskju għoli fil-liġi Ewropea.",
+        "Għid ir-regola ta’ kull kompitu qabel jibda: mingħajr AI, AI bħala appoġġ (biss fl-istadji li ssemmi) jew AI integrata (l-AI hija parti mill-kompitu).",
+        "Ditekter tal-AI qatt mhu prova waħdu: jista’ jiżbalja. Ħares lejn il-proċess tax-xogħol u isma’ l-ispjegazzjoni tal-istudent.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Id-data tal-minorenni hija soġġetta għal protezzjoni msaħħa (Artikolu 8 GDPR). Meta servizz online jiddependi fuq il-kunsens, taħt il-limitu nazzjonali tal-età (13 sa 16-il sena) jagħtuh il-ġenituri jew it-tuturi; l-iskola dejjem irid ikollha bażi legali.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Iċċekkja fejn l-għodda taħżen id-data — fuq servers Ewropej jew mhux Ewropej, anonimizzata jew le.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Qatt iddaħħal ismijiet sħaħ, indirizzi, numri ta' identifikazzjoni jew dijanjożijiet kliniċi f'għodod tal-AI ġenerattiva.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Qatt iddaħħal ismijiet sħaħ, indirizzi, numri ta' identifikazzjoni jew dijanjożijiet kliniċi f'għodod tal-AI ġenerattiva. Id-data dwar is-saħħa, bħal dijanjożi, hija kategorija speċjali bi protezzjoni aktar stretta (Artikolu 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Iddistingwi l-użu istituzzjonali (l-iskola tiffirma kuntratt) mill-użu personali tal-għalliem (responsabbiltà individwali).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -9760,7 +9806,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "L-Unjoni Ewropea. (2016). <em>Regolament (UE) 2016/679 (Regolament Ġenerali dwar il-Protezzjoni tad-Data)</em>, Artikolu 8. Il-Ġurnal Uffiċjali tal-Unjoni Ewropea, L 119.",
+      "L-Unjoni Ewropea. (2016). <em>Regolament (UE) 2016/679 (Regolament Ġenerali dwar il-Protezzjoni tad-Data)</em>, Artikolu 8, 9. Il-Ġurnal Uffiċjali tal-Unjoni Ewropea, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Iftaħ is-sors\">↗</a>",
@@ -10165,13 +10211,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Kullanmadan önce sonucun tamamını okuyun. Araç neyin yanlış olduğunu bilmez; öğretmen bilir.",
         "İsteme asla öğrenci adı, tanı ya da öğrenci verisi yazmayın.",
         "Öğrencileri yapay zekâ ile değerlendirmek, kabul etmek veya izlemek Avrupa mevzuatında yüksek riskli sayılır.",
+        "Her görevin kuralını başlamadan söyleyin: yapay zekâsız, destek olarak yapay zekâ (yalnızca belirttiğiniz aşamalarda) veya görevin parçası olarak yapay zekâ.",
+        "Yapay zekâ dedektörü asla tek başına kanıt değildir: yanılabilir. Çalışma sürecine bakın ve öğrencinin açıklamasını dinleyin.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Çocukların verileri güçlendirilmiş korumaya tabidir. İşleme rızaya dayanıyorsa rızayı veli verir; okulun her zaman hukuki bir dayanağı olmalıdır.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Aracın veriyi nerede sakladığını kontrol edin — Avrupa’daki sunucular, Avrupa dışı sunucular, anonimleştirilmiş ya da değil.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Üretken yapay zekâ araçlarına asla tam ad, adres, kimlik numarası ya da klinik tanı girmeyin.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Üretken yapay zekâ araçlarına asla tam ad, adres, kimlik numarası ya da klinik tanı girmeyin. Tanı gibi sağlık verileri, daha sıkı korunan özel nitelikli verilerdir (GDPR madde 9).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Kurumsal kullanımı (okulun sözleşme imzaladığı) öğretmenin kişisel kullanımından (bireysel sorumluluk) ayırın.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -10199,7 +10247,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Avrupa Birliği. (2016). <em>Genel Veri Koruma Tüzüğü (AB) 2016/679</em>, madde 8. Avrupa Birliği Resmî Gazetesi, L 119.",
+      "Avrupa Birliği. (2016). <em>Genel Veri Koruma Tüzüğü (AB) 2016/679</em>, madde 8, 9. Avrupa Birliği Resmî Gazetesi, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Kaynağı aç\">↗</a>",
@@ -10602,13 +10650,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Les hele resultatet før du bruker det. Verktøyet vet ikke hva som er feil; det gjør læreren.",
         "Skriv aldri navn, diagnoser eller elevdata i forespørselen.",
         "Å vurdere, ta opp eller overvåke elever med KI er klassifisert som høy risiko i europeisk lovgivning.",
+        "Oppgi regelen for hver oppgave før den starter: uten KI, KI som støtte (bare i trinnene du nevner) eller integrert KI (KI er en del av oppgaven).",
+        "En KI-detektor er aldri bevis alene: den kan ta feil. Se på arbeidsprosessen og lytt til elevens forklaring.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Opplysninger om barn har forsterket vern (GDPR art. 8). Bygger en nettjeneste på samtykke, må foresatte gi det for barn under den nasjonale aldersgrensen; skolen må alltid ha et behandlingsgrunnlag.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Sjekk hvor verktøyet lagrer data — europeiske servere, servere utenfor Europa, anonymisert eller ikke.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Skriv aldri inn fulle navn, adresser, fødselsnummer eller kliniske diagnoser i generativ KI.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Skriv aldri inn fulle navn, adresser, fødselsnummer eller kliniske diagnoser i generativ KI. Helseopplysninger, for eksempel en diagnose, er en særlig kategori med sterkere vern (art. 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Skill mellom institusjonell bruk (skolen inngår avtale) og lærerens private bruk (individuelt ansvar).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -10636,7 +10686,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Den europeiske union. (2016). <em>Forordning (EU) 2016/679 (personvernforordningen)</em>, art. 8. Den europeiske unions tidende, L 119.",
+      "Den europeiske union. (2016). <em>Forordning (EU) 2016/679 (personvernforordningen)</em>, art. 8, 9. Den europeiske unions tidende, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Åpne kilden\">↗</a>",
@@ -11038,13 +11088,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Lestu alla niðurstöðuna áður en þú notar hana. Tólið veit ekki hvað er rangt; kennarinn veit það.",
         "Skrifaðu aldrei nöfn, greiningar eða gögn nemenda í beiðnina.",
         "Að meta, taka inn eða fylgjast með nemendum með gervigreind telst áhættumikið í evrópskri löggjöf.",
+        "Segðu regluna fyrir hvert verkefni áður en það hefst: án gervigreindar, gervigreind til stuðnings (aðeins í þeim skrefum sem þú nefnir) eða gervigreind sem hluti af verkefninu.",
+        "Gervigreindarskynjari er aldrei sönnun einn og sér: honum getur skjátlast. Skoðaðu vinnuferlið og hlustaðu á útskýringu nemandans.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Upplýsingar um börn njóta aukinnar verndar. Ef netþjónusta byggist á samþykki veita forsjáraðilar það fyrir börn undir aldursmörkum hvers lands; skólinn þarf alltaf að hafa lagaheimild.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Kannaðu hvar verkfærið geymir gögnin — evrópskir netþjónar, netþjónar utan Evrópu, ópersónugreind eða ekki.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Sláðu aldrei inn full nöfn, heimilisföng, kennitölur eða klínískar greiningar í mállíkön.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Sláðu aldrei inn full nöfn, heimilisföng, kennitölur eða klínískar greiningar í mállíkön. Heilsufarsupplýsingar, svo sem greining, eru sérstakur flokkur með strangari vernd (9. gr. GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Aðgreindu notkun á vegum stofnunar (skólinn gerir samning) frá einkanotkun kennarans (ábyrgð einstaklings).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -11072,7 +11124,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Evrópusambandið. (2016). <em>Reglugerð (ESB) 2016/679 (almenna persónuverndarreglugerðin)</em>, 8. gr. Stjórnartíðindi Evrópusambandsins, L 119.",
+      "Evrópusambandið. (2016). <em>Reglugerð (ESB) 2016/679 (almenna persónuverndarreglugerðin)</em>, 8. og 9. gr. Stjórnartíðindi Evrópusambandsins, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Opna heimild\">↗</a>",
@@ -11474,13 +11526,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Прочитајте цео резултат пре употребе. Алат не зна шта је погрешно; наставник зна.",
         "Никада не уписујте имена, дијагнозе ни податке ученика у захтев.",
         "Оцењивање, упис или надзор ученика помоћу вештачке интелигенције у европском законодавству спада у висок ризик.",
+        "За сваки задатак унапред реците правило: без вештачке интелигенције, с њом као подршком (само у корацима које наведете) или с њом као делом задатка.",
+        "Детектор вештачке интелигенције никада није доказ сам по себи: може да погреши. Погледајте како је рад настао и саслушајте учениково објашњење.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Подаци о деци уживају појачану заштиту. Када се онлајн услуга заснива на пристанку, за дете испод законске старосне границе даје га родитељ; школа увек мора имати правни основ.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверите где алатка чува податке — европски сервери, сервери ван Европе, анонимизовано или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Никада не уносите пуна имена, адресе, матичне бројеве ни клиничке дијагнозе у генеративне моделе.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Никада не уносите пуна имена, адресе, матичне бројеве ни клиничке дијагнозе у генеративне моделе. Здравствени подаци, попут дијагнозе, посебна су врста података с појачаном заштитом (члан 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разликујте институционалну употребу (школа склапа уговор) од личне употребе наставника (појединачна одговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -11508,7 +11562,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Европска унија. (2016). <em>Уредба (ЕУ) 2016/679 (Општа уредба о заштити података)</em>, члан 8. Службени лист Европске уније, L 119.",
+      "Европска унија. (2016). <em>Уредба (ЕУ) 2016/679 (Општа уредба о заштити података)</em>, члан 8, 9. Службени лист Европске уније, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Отвори извор\">↗</a>",
@@ -11911,13 +11965,15 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
         "Прочитајте го целиот резултат пред да го користите. Алатката не знае што е погрешно; наставникот знае.",
         "Никогаш не пишувајте имиња, дијагнози или податоци за ученици во барањето.",
         "Оценувањето, запишувањето или надзорот над учениците со вештачка интелигенција во европското законодавство се смета за висок ризик.",
+        "За секоја задача однапред кажете го правилото: без вештачка интелигенција, со неа како поддршка (само во чекорите што ќе ги наведете) или со неа како дел од задачата.",
+        "Детектор за вештачка интелигенција никогаш не е доказ сам по себе: може да згреши. Погледнете како е работено и сослушајте го објаснувањето на ученикот.",
       ]},
     ] },
     etica: { sections: [
       { items: [
         "Податоците за деца уживаат засилена заштита. Кога онлајн услугата се заснова на согласност, за дете под законската возрасна граница ја дава родителот; училиштето секогаш мора да има правна основа.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
         "Проверете каде алатката ги чува податоците — европски сервери, сервери надвор од Европа, анонимизирано или не.<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
-        "Никогаш не внесувајте полни имиња, адреси, матични броеви ниту клинички дијагнози во генеративни модели.<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
+        "Никогаш не внесувајте полни имиња, адреси, матични броеви ниту клинички дијагнози во генеративни модели. Здравствените податоци, како дијагноза, се посебна категорија со засилена заштита (член 9 GDPR).<sup class=\"cite\"><a href=\"#ref-1\">1</a>,<a href=\"#ref-3\">3</a></sup>",
         "Разликувајте институционална употреба (училиштето склучува договор) од лична употреба на наставникот (поединечна одговорност).<sup class=\"cite\"><a href=\"#ref-1\">1</a></sup>",
       ]},
       { items: [
@@ -11945,7 +12001,7 @@ export const contentTranslations: Partial<Record<string, ContentLang>> = {
       ]},
     ],
     references: [
-      "Европска Унија. (2016). <em>Регулатива (ЕУ) 2016/679 (Општа регулатива за заштита на податоците)</em>, член 8. Службен весник на Европската Унија, L 119.",
+      "Европска Унија. (2016). <em>Регулатива (ЕУ) 2016/679 (Општа регулатива за заштита на податоците)</em>, член 8, 9. Службен весник на Европската Унија, L 119.",
       "UNESCO. (2021). <em>Recommendation on the Ethics of Artificial Intelligence</em>. Paris: UNESCO.",
       "Miao, F., & Holmes, W. (2023). <em>Guidance for Generative AI in Education and Research</em>. Paris: UNESCO.",
       "Baker, R. S., & Hawn, A. (2022). Algorithmic bias in education. <em>International Journal of Artificial Intelligence in Education</em>, 32, 1052–1092. <a href=\"https://doi.org/10.1007/s40593-021-00285-9\" target=\"_blank\" rel=\"noopener\" class=\"ref-doi\" aria-label=\"Отвори извор\">↗</a>",

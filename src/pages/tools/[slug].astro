@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { ui, allLangHrefs } from '@/lib/i18n';
+import { toolSafety } from '@/lib/tool-safety';
 import Base from '../../layouts/Base.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -15,9 +16,11 @@ export async function getStaticPaths() {
 }
 
 const { tool } = Astro.props;
-const { name, url, category, desc, profiles, free } = tool.data;
+const { name, url, category, desc, profiles, free, risk } = tool.data;
 const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 const t = ui['pt'];
+const safety = toolSafety['pt'];
+const isVoice = risk === 'voice';
 const slug = tool.id.replace(/\.md$/, '');
 
 const allProfiles = await getCollection('profiles');
@@ -66,9 +69,16 @@ const profileTitles = new Map(allProfiles.map((p) => [p.id.replace(/\.md$/, ''),
       </section>
     )}
 
+    <section class:list={['card-section', { 'tool-alert': isVoice }]}>
+      <h2 class="card-section-label">{isVoice ? safety.voiceTitle : t.tools_data_label}</h2>
+      <p class="tool-desc">{safety[risk as keyof typeof safety]}</p>
+      {free && risk !== 'low' && <p class="tool-desc">{safety.free}</p>}
+    </section>
+
     <section class="card-section">
-      <h2 class="card-section-label">{t.tools_data_label}</h2>
-      <p class="tool-desc">{t.tools_data_notice}</p>
+      <h2 class="card-section-label">{safety.checkTitle}</h2>
+      <p class="tool-desc">{safety.listed}</p>
+      <p class="tool-desc">{safety.check}</p>
     </section>
   </article>
 
@@ -83,4 +93,7 @@ const profileTitles = new Map(allProfiles.map((p) => [p.id.replace(/\.md$/, ''),
 .tool-profiles { display: flex; gap: 0.5rem; flex-wrap: wrap; }
 .tool-profile-tag { font-family: var(--font-sans); font-size: 0.875rem; color: var(--accent); border: 1px solid var(--accent); padding: 0.2rem 0.6rem; text-decoration: none; letter-spacing: 0; transition: background 0.15s ease; border-radius: 999px; }
 .tool-profile-tag:hover { background: var(--accent-bg); }
+.tool-alert { border-left: 3px solid var(--warning); padding-left: 1rem; }
+.tool-alert .card-section-label { color: var(--warning); }
+.tool-desc + .tool-desc { margin-top: 0.75rem; }
 </style>

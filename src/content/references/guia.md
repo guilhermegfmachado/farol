@@ -26,4 +26,6 @@ sections:
       - "Leia o resultado inteiro antes de o usar. A ferramenta não sabe o que está errado; o docente sabe."
       - "Nunca escreva nomes, diagnósticos ou dados de alunos no pedido."
       - "Avaliar, admitir ou vigiar alunos com IA é classificado como alto risco na legislação europeia."
+      - "Diga em cada tarefa, antes de começar, qual é a regra: sem IA, IA de apoio (só nas etapas que indicar) ou IA integrada (a IA faz parte da tarefa)."
+      - "Um detetor de IA nunca serve de prova única: pode errar. Veja o processo de trabalho e ouça a explicação do aluno."
 ---
